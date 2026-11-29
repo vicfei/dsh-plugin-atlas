@@ -9737,6 +9737,7 @@ meihaoyidian/life-workbench
 meimiaoji-creator/meow-vision
 meisijiya/dsh-hindsight-memory
 meisijiya/omp-memory-dsh
+meka-im/google-trends-for-agent
 mekos2772/dsh-plugin-mimi
 melandlabs/opencontext
 melo7up/dsh-git-change
@@ -10840,6 +10841,7 @@ renat3u/tonghuashun-webui
 renchengxiang/dsh-web-search-tavily
 renjianbuchai/dsh-session-attention
 renjie2026/dsh-theme-gallery
+renjiegod/dsh-godbot
 renpengfei1027/dsh-web-notify
 rentaoyan0628-collab/dsh-bili-danmaku-lite
 researchrepo-backup/dsh-countup-pomodoro
@@ -10890,6 +10892,7 @@ rocker2018-droid/dsh-longtask-orchestrator
 roclee2692/dsh-model-groups
 rogerdigital/dsh-searxng
 rogerdigital/dsh-vet
+rogersgalih80/plugin-boutique-carbon-electra
 rohitg00/agentmemory
 romany-saad/dsh-plugins
 rongxingda/dsh-prompt-enhance

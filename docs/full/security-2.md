@@ -1,4 +1,4 @@
-# Security & Permissions — 1172 entries (part 2/2)
+# Security & Permissions — 1171 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
@@ -67,14 +67,13 @@
 - [Kiol-V/dsh-agent-tool-filter](https://github.com/Kiol-V/dsh-agent-tool-filter) — Per-agent tool filter for the main agent (orchestrator) in DeepSeek Harness — minimal toolset for the orchestrator, full toolset for subagen · ⭐0
 - [KKUCODES/deepseek-harness-mobile](https://github.com/KKUCODES/deepseek-harness-mobile) — DeepSeek Harness Mobile (DSHM): Android chat and remote client for DeepSeek Harness. Continue conversations, follow tasks, and handle approv · ⭐0
 - [klT45/dsh-config-vault](https://github.com/klT45/dsh-config-vault) — 配置保险箱：为 DeepSeek Harness (dsh) 配置创建快照、对比差异并安全回滚，恢复前自动安全快照，凭据默认排除。Snapshots, diffs and safe rollback for DSH configuration. · ⭐0
-- [KNGLOKIKO/dsh-plugin-approval-zh](https://github.com/KNGLOKIKO/dsh-plugin-approval-zh) — DSH 权限确认窗口（审批面板）中文化插件：接管 conversation.composer 用中文重绘审批卡片，翻译授权原因与命令明细 — 本地词表优先 + model-router 兜底 | Chinese localization for the DeepSeek Harn · ⭐0
+- [KNGLOKIKO/dsh-plugin-approval-zh](https://github.com/KNGLOKIKO/dsh-plugin-approval-zh) 💤 — DSH 权限确认窗口（审批面板）中文化插件：接管 conversation.composer 用中文重绘审批卡片，翻译授权原因与命令明细 — 本地词表优先 + model-router 兜底 | Chinese localization for the DeepSeek Harn · ⭐0
 - [KSF1216/chinese-script-policy](https://github.com/KSF1216/chinese-script-policy) 💤 — Harness-neutral Traditional Chinese enforcer and offline converter (skill / DSH bundle / CLI). Checks one script axis one way at a time plus · ⭐0
 - [KumarZX/dsh-memory-wrap](https://github.com/KumarZX/dsh-memory-wrap) 💤 — DSH plugins: idle memory wrap-up sidebar plus vault search, distill, and rules. · ⭐0
 - [laoer/dsh-whitelist-auto-approval](https://github.com/laoer/dsh-whitelist-auto-approval) — Per-command sandbox allow-list for the DSH bash tool: allow-listed CLIs (lark-cli, gh, ...) run under a home-writable sandbox instead of pro · ⭐0
 - [leinasi2014/dsh-rlm](https://github.com/leinasi2014/dsh-rlm) 💤 — DeepSeek Harness plugin: persistent per-Session Python kernel for rlm_eval - managed context, bounded subagent queries, snapshot recovery, s · ⭐0
 - [Leo-Ayh-Oday/dsh-orcana](https://github.com/Leo-Ayh-Oday/dsh-orcana) 💤 — Runtime governance for DeepSeek Harness: progress governor, evidence freshness, completion guard, capability router (Same model. Same DSH. O · ⭐0
 - [lesca/dsh-sandbox](https://github.com/lesca/dsh-sandbox) — A sandbox implement for Deepseek Harness within VS Code · ⭐0
-- [lifecoder1988/dsh-secrets-manager](https://github.com/lifecoder1988/dsh-secrets-manager) — Project secret management for the DeepSeek Harness: monorepo .env discovery, comment-preserving edits, and a DSH_ENV_FILES pointer your shel · ⭐0
 - [lijiawei255/dsh-status-chime](https://github.com/lijiawei255/dsh-status-chime) — Spoken status alerts for DeepSeek Harness where clip LENGTH encodes urgency: a 2s approval chime vs an 8s failure announcement. Eight scenes · ⭐0
 - [lincoo2019/dsh-trae-vault](https://github.com/lincoo2019/dsh-trae-vault) — DeepSeek Harness plugin bundle: Trae SKILL.md skill provider, a project-local conversation vault, publishing archives as resumable DSH sessi · ⭐0
 - [L-ingqin12/dsh-redaction](https://github.com/L-ingqin12/dsh-redaction) 💤 — In-place redaction and prevention policy for DeepSeek Harness session logs - two Cordis plugins plus the platform research behind them · ⭐0
@@ -109,7 +108,7 @@
 - [moozhu/dsh-obsidian](https://github.com/moozhu/dsh-obsidian) 💤 — DeepSeek Harness (DSH) web UI integration for Obsidian. One isolated AI workspace per vault. · ⭐0
 - [muen-collective/muen-plugins](https://github.com/muen-collective/muen-plugins) — Muen-authored plugins for the DeepSeek Harness market — published as GitHub Release tarballs and installed with `dsh plugin add`. Generic, w · ⭐0
 - [my-dsh-plugin/readonly-security-audit](https://github.com/my-dsh-plugin/readonly-security-audit) 💤 — DeepSeek Harness 只读安全审计模式 · Read-only security audit mode for DeepSeek Harness · ⭐0
-- [MyRemme/dsh-loop-guard](https://github.com/MyRemme/dsh-loop-guard) — 多智能体监工：一个独立模型实时审阅推理文本与工具调用，检测死循环 / 空转 / 偷懒，并按 WARN / BLOCK / STOP 三档落地。DSH 宿主插件 + 浏览器设置界面。 · ⭐0
+- [MyRemme/dsh-loop-guard](https://github.com/MyRemme/dsh-loop-guard) 💤 — 多智能体监工：一个独立模型实时审阅推理文本与工具调用，检测死循环 / 空转 / 偷懒，并按 WARN / BLOCK / STOP 三档落地。DSH 宿主插件 + 浏览器设置界面。 · ⭐0
 - [nanshang328/dsh-desk-card](https://github.com/nanshang328/dsh-desk-card) — Bottom-right native Windows cards for DeepSeek Harness: approve a permission request, know a question is waiting, and get a summary when a t · ⭐0
 - [nicecx/dsh-auto-approver](https://github.com/nicecx/dsh-auto-approver) 💤 — Configurable auto-approval for DeepSeek Harness: intercepts approval/request and answers allowed-once/rejected by policy (allow-all/allowlis · ⭐0
 - [nicecx/dsh-task-queue](https://github.com/nicecx/dsh-task-queue) 💤 — Tiered task queue for DSH↔Hermes: queue.json single source of truth, lease/claim model, concurrency-1; Hermes-side cron consumes, DSH-side e · ⭐0
@@ -200,7 +199,7 @@
 - [Ukashi0/dsh-memory-guardian](https://github.com/Ukashi0/dsh-memory-guardian) — Local-first memory governance for DeepSeek Harness: scoped recall, provenance, conflict review, and a Web dashboard. · ⭐0
 - [unStone/dsh-xray-plugin](https://github.com/unStone/dsh-xray-plugin) 💤 — Ask what a DeepSeek Harness plugin can actually do, from inside your agent. Companion to dsh-xray. · ⭐0
 - [v93013520/dsh-abba-secret-chat](https://github.com/v93013520/dsh-abba-secret-chat) — Right-sidebar two-person password chat for DeepSeek Harness; messages never touch disk. · ⭐0
-- [valing1837/dsh-plugin-github](https://github.com/valing1837/dsh-plugin-github) — Host-only GitHub integration for DeepSeek Harness: 29 agent tools for repositories, pull requests, issues and reviews, a write-approval gate · ⭐0
+- [valing1837/dsh-plugin-github](https://github.com/valing1837/dsh-plugin-github) 💤 — Host-only GitHub integration for DeepSeek Harness: 29 agent tools for repositories, pull requests, issues and reviews, a write-approval gate · ⭐0
 - [vclike/dsh-github-companion](https://github.com/vclike/dsh-github-companion) — DeepSeek Harness 插件：AI 操作 GitHub 的完整集成——33 个 REST/GraphQL 工具 + 进程内权限门 + 成本纪律 companion skill — DeepSeek Harness plugin: complete GitHub inte · ⭐0
 - [Very12345/dsh-computer-use-windows](https://github.com/Very12345/dsh-computer-use-windows) — Windows desktop computer use for DSH: bound windows, observations, verified input, native approvals and stop controls · ⭐0
 - [vinokok/dsh-external-access-guide](https://github.com/vinokok/dsh-external-access-guide) 💤 — 远程 VPS 上部署 DSH 并通过 HTTPS 安全开放外网访问 | Deploy DSH on a remote VPS and expose it securely over HTTPS · ⭐0

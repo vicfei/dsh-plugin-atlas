@@ -9334,6 +9334,7 @@ liyown/dshx
 liyu34/dsh-wsl-tray
 liyupi/dsh-kun-like-pet
 liyupi/memecub
+liyupi/vibefather
 liyuxuan20111101/dsh-ui-stronger
 liyy996/dsh-theme-windowsxp
 lizhiyao/oh-my-knowledge
@@ -9680,6 +9681,7 @@ mario03690/dsh-netcafe
 mario841859784/dsh-expert-orchestrator
 mario841859784/dsh-onebot
 mars-area/dsh-chat-trash
+marsken88/dsh-studio
 marsma-101/dsh-qoder-connect
 marsma-101/dsh-trae-connect
 martinbear1/dsh-realtime-voice

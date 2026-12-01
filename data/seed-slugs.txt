@@ -1238,6 +1238,7 @@ ChinRinhan/dsh-token-wall
 Chinesezjc/dsh-interconnect
 ChisaAlter/Deepseek-Harness-Desktop
 ChisaAlter/WhaleIsle
+ChisaAlter/Wisle
 Chlyz621/dsh-unstuck
 Choco-Zz/dsh-image-amnesia
 ChocoLZS/dsh-plugin-chat-menu
@@ -1517,6 +1518,7 @@ Dubai1210/dsh-session-delete
 DucLong06/dsh-vietnam
 DumplingHuman/dsh-plugin-tutorial
 Duoasa/DSH-to-Figma
+Dushiqi1987/dsh-sweeper
 Duskriver/dsh-opencode-go
 Dylan37670/dsh-plugin-panel
 DylanMerigaud/dsh-internals
@@ -9089,6 +9091,7 @@ liaangliaang-de/dsh-devkit
 liancha22/dsh-puzzle-mode
 liang-today/dsh-liangxiang
 liangbai250/DSH-Whale-Balance-Widget
+liangdabiao/dsh-amazon-image-studio
 liangdabiao/dsh-plugin-developer-skill
 liangdabiao/dsh-realman-studio
 liangl1985/work-personal-secretary
@@ -10844,6 +10847,7 @@ renchengxiang/dsh-web-search-tavily
 renjianbuchai/dsh-session-attention
 renjie2026/dsh-theme-gallery
 renjiegod/dsh-godbot
+renjiegod/godbot
 renpengfei1027/dsh-web-notify
 rentaoyan0628-collab/dsh-bili-danmaku-lite
 researchrepo-backup/dsh-countup-pomodoro
@@ -13050,6 +13054,7 @@ ymck-x/dsh-session-continuity
 ymck-x/dsh-skill-starter
 ymh0000123/dsh-theme-endfield
 yminghua/dsh-plugin-compare
+ynymhrb/long-horizon-runtime
 yogsoth-ai/de-anthropocentric-research-engine
 yoiizesdev-crypto/DSH-Balance-display
 yoke233/dsh-openai-codex-auth

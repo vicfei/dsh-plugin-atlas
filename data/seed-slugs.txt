@@ -2896,6 +2896,7 @@ Letter2025/dsh-tool-search
 LeuJasYoh/PCL-DSH-Go
 LeuJasYoh/dsh-chaoxing
 LeuJasYoh/dsh-xuexi
+Lex669/LumericalFDTD-skill
 LexFlowApp/LexFlow
 LexVolkov/dsh-ledger-kitty
 Lgv-H/dsh-maibot-plugin-writer
@@ -7452,6 +7453,7 @@ fenglangyj/dsh-account-hub
 fenglin-ai/dsh-funasr-voice
 fenglufa/dsh-board
 fengs2021/dsh-narrow-screen-fix
+fengshenx/dsh-leader-agent
 fengshenx/dsh-remind
 fengt8291-lab/dsh-first-principles
 fengxiforcy/dsh-surrogate-guard
@@ -10388,6 +10390,7 @@ orangeofcarl0-sys/dsh-fresh-start
 orangeofcarl0-sys/dsh-large-proj-perf
 orangeshinee/dsh-mem0
 oranskyx/dsh-tingxue
+orca-zhang/filens
 orfeomorello/dsh-websearch-stack
 oriliz/agent-crop
 oriliz/dsh-mcp-apps-host
@@ -12323,6 +12326,7 @@ wlllyj/dsh-prompt-forge
 wloops/dsh-git-worktree
 wly8691-jpg/dsh-office-com
 wly8691-jpg/knowlp-rag
+wm-1688/dsh-workbench
 wmengxiang/dsh-any-skills
 wmengxiang/dsh-prompt-optimizer
 wmk66ds/dsh-vision-unlock
@@ -12345,6 +12349,7 @@ woody-dx/dsh-pdf-bookmarks
 woolsen/dsh-surface
 woosh2010/dsh-usage-dashboard
 worksAssistant/dsh-quickref
+world-geniuses/dsh-plugin-shop-accounts
 wormggmm/dsh-booster
 woshi-Tom/dsh-status-plugin
 woshipixiu1234/dsh-invest-bundle

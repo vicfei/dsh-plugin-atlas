@@ -1,7 +1,10 @@
-# Security & Permissions — 1171 entries (part 2/2)
+# Security & Permissions — 1173 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [Elaina-real/dsh-tiered-approval](https://github.com/Elaina-real/dsh-tiered-approval) 💤 — Tiered auto-review for DeepSeek Harness: static-rule safety net + LLM reviewer + human fallback — auto-allow safe actions, deny irreversible · ⭐0
+- [elegant01/dsh-honey-guard](https://github.com/elegant01/dsh-honey-guard) — (no description) · ⭐0
+- [emiltsoi/dsh-fleet-mesh](https://github.com/emiltsoi/dsh-fleet-mesh) — Session-aware mesh relay for DSH agents — Ed25519-signed receive route, delivery policy, outbound tools, and registry client libraries. · ⭐0
 - [EricFL1998/dsh-subscription-oauth](https://github.com/EricFL1998/dsh-subscription-oauth) — Use your Kimi Code / Grok (X Premium) / Google Antigravity / GLM (BigModel) subscriptions as DeepSeek Harness LLM providers - OAuth sign-in, · ⭐0
 - [fan56/dsh-vault](https://github.com/fan56/dsh-vault) — dsh-plugin: encrypted backup / restore / migration of the dsh home config through a private GitHub repo · ⭐0
 - [feely0208/dsh-agent-scope](https://github.com/feely0208/dsh-agent-scope) — Agent 权限边界：查 agent 的工具/文件/网络权限有没有声明、是不是过宽。 · ⭐0
@@ -61,7 +64,7 @@
 - [JW53222/faultseed](https://github.com/JW53222/faultseed) 💤 — Nine deterministic hooks that block a coding agent from weakening tests, swallowing errors, or stubbing type checks — each backed by a plant · ⭐0
 - [JWE24-code/dsh-pii-anonymizer](https://github.com/JWE24-code/dsh-pii-anonymizer) — Deterministic, one-way PII anonymizer at the start of the DeepSeek Harness agent loop · ⭐0
 - [kaixinbaba/dsh-git-workbench](https://github.com/kaixinbaba/dsh-git-workbench) 💤 — DSH git development workbench: branch/worktree environment picker, git context injection, /git commands, worktree manager, merge & cleanup p · ⭐0
-- [Kaizin0226/dsh-supergrok](https://github.com/Kaizin0226/dsh-supergrok) — Native SuperGrok OAuth provider and Grok engineering preset for DeepSeek Harness: live models, quota, tools and images. Unofficial developer · ⭐0
+- [Kaizin0226/dsh-supergrok](https://github.com/Kaizin0226/dsh-supergrok) 💤 — Native SuperGrok OAuth provider and Grok engineering preset for DeepSeek Harness: live models, quota, tools and images. Unofficial developer · ⭐0
 - [kennethfan/dsh-sandbox-tune](https://github.com/kennethfan/dsh-sandbox-tune) — DSH 沙箱调优插件：让 go build / npm install 等开发命令在沙箱内跑通，减少重复的提权审批弹窗 · ⭐0
 - [kinocode-jp/dsh-mobile](https://github.com/kinocode-jp/dsh-mobile) — DeepSeek Harness plugin for the DSH Mobile Android app: QR pairing, DSH on your phone, answer approvals from notifications. · ⭐0
 - [Kiol-V/dsh-agent-tool-filter](https://github.com/Kiol-V/dsh-agent-tool-filter) — Per-agent tool filter for the main agent (orchestrator) in DeepSeek Harness — minimal toolset for the orchestrator, full toolset for subagen · ⭐0
@@ -147,7 +150,6 @@
 - [ruanhaodong-tt/dsh-security-guard](https://github.com/ruanhaodong-tt/dsh-security-guard) 💤 — DSH runtime security guard plugin - loader import confinement, HTTP Host header validation (QVD-2026-52631/57410). AI-assisted. · ⭐0
 - [rugose-learnedprofession58/pi-dsh](https://github.com/rugose-learnedprofession58/pi-dsh) — Build a crash-consistent Pi coding-agent runtime with durable sessions, causal history, and approval-gated tool mounting. · ⭐0
 - [RUI-debug769/dsh-dotclaude](https://github.com/RUI-debug769/dsh-dotclaude) — Run a Claude Code project's .claude/ assets inside DeepSeek Harness: project slash commands with argument expansion, and permissions.deny en · ⭐0
-- [running-grass/dsh-nix-dev-shell](https://github.com/running-grass/dsh-nix-dev-shell) — DeepSeek Harness plugin: runs bash commands inside the workspace's Nix dev shell when a flake.nix is present · ⭐0
 - [runseal-labs/dsh-tool-runseal](https://github.com/runseal-labs/dsh-tool-runseal) — RunSeal 沙箱插件：为 dsh 提供 OS 原生策略执行边界（Windows/macOS/Linux） | RunSeal sandbox provider for DeepSeek Harness — OS-native policy-enforced command e · ⭐0
 - [RyensX/dsh-remote-gateway](https://github.com/RyensX/dsh-remote-gateway) 💤 — 提供安全的反向代理，使DeepSeek Harness可以远程访问，随时随地和AI对话。/ Provides a secure reverse proxy, enabling DeepSeek Harness to be accessed remotely and to conv · ⭐0
 - [RyeSama/dsh-plugin-guard](https://github.com/RyeSama/dsh-plugin-guard) — Security governance and admission layer for DSH plugins: one-command scan, dsh.permissions spec, trust index, runtime audit adapter. · ⭐0
@@ -233,7 +235,7 @@
 - [Xin-kon/dsh-lang-guard](https://github.com/Xin-kon/dsh-lang-guard) — DeepSeek Harness (DSH) plugin that pins zh-CN thinking and replies into the system prompt. Zero runtime deps, single file, capability probin · ⭐0
 - [Xinlong-Wu/dsh-auto-review](https://github.com/Xinlong-Wu/dsh-auto-review) 💤 — adds an auto-review permission preset to DeepSeek Harness. Same Codex auto review · ⭐0
 - [xiyiyiru/dsh-state](https://github.com/xiyiyiru/dsh-state) 💤 — dsh plugin: session-state notebook + task stack — add/read/compact_state over log events, zero auto-injection (npm: @xiyiyiru/dsh-state) · ⭐0
-- [xs1023/dsh-memory-vault](https://github.com/xs1023/dsh-memory-vault) — DSH 外置记忆库插件（修复分支）— SQLite 长期记忆、分层压缩、搜索与归档 · ⭐0
+- [xs1023/dsh-memory-vault](https://github.com/xs1023/dsh-memory-vault) 💤 — DSH 外置记忆库插件（修复分支）— SQLite 长期记忆、分层压缩、搜索与归档 · ⭐0
 - [xswt442-cmd/dsh-unsandboxed-winbash](https://github.com/xswt442-cmd/dsh-unsandboxed-winbash) — 让 dsh 在 Windows 上使用用户自安装的 Git Bash，并绕过其沙箱限制 | Enable dsh to use a user-installed Git Bash on Windows by bypassing its sandbox restrictions. · ⭐0
 - [xt765/dsh-context-window](https://github.com/xt765/dsh-context-window) — Manual context window selector & adaptive compaction guard plugin for DeepSeek Harness (上下文窗口手动配置与自适应压缩防失败守卫插件) · ⭐0
 - [xt765/dsh-milestone-guard](https://github.com/xt765/dsh-milestone-guard) — Milestone progress soft-enforcement guard plugin for DeepSeek Harness (阶段性结论软强制守卫插件) · ⭐0

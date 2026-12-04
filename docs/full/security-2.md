@@ -1,7 +1,9 @@
-# Security & Permissions — 1173 entries (part 2/2)
+# Security & Permissions — 1174 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [DYF-zs/dsh-qboson-ising-solver](https://github.com/DYF-zs/dsh-qboson-ising-solver) — QBoson plugin for DeepSeek Harness with Kaiwu QUBO/Ising modeling, KPP energy-model training, SPQC hardware solving, Python environment setu · ⭐0
+- [eightHundreds/dsh-plannotator](https://github.com/eightHundreds/dsh-plannotator) 💤 — Review DeepSeek Harness plans in Plannotator — annotate, approve, or send them back. · ⭐0
 - [Elaina-real/dsh-tiered-approval](https://github.com/Elaina-real/dsh-tiered-approval) 💤 — Tiered auto-review for DeepSeek Harness: static-rule safety net + LLM reviewer + human fallback — auto-allow safe actions, deny irreversible · ⭐0
 - [elegant01/dsh-honey-guard](https://github.com/elegant01/dsh-honey-guard) — (no description) · ⭐0
 - [emiltsoi/dsh-fleet-mesh](https://github.com/emiltsoi/dsh-fleet-mesh) — Session-aware mesh relay for DSH agents — Ed25519-signed receive route, delivery policy, outbound tools, and registry client libraries. · ⭐0
@@ -138,7 +140,7 @@
 - [Qidianyan/dshctl](https://github.com/Qidianyan/dshctl) 💤 — Command DeepSeek Harness (dsh) from the terminal — sessions, tasks, models, modes, workspaces, approvals over its HTTP API. No web UI needed · ⭐0
 - [qingyou002/dsh-auto-handoff](https://github.com/qingyou002/dsh-auto-handoff) 💤 — DSH plugin: hands a long session over to a fresh session in the same workspace on /handoff or at a token threshold, carrying the preset, mod · ⭐0
 - [QWE13-ART/dsh-tool-folder](https://github.com/QWE13-ART/dsh-tool-folder) 💤 — Fold the DSH tool surface per request + ChainGuard firewall (high-risk block + exfil-chain detection + anti-obfuscation) + BM25/bge-m3 hybri · ⭐0
-- [RafaGonzalezDev/dsh-codex-oauth](https://github.com/RafaGonzalezDev/dsh-codex-oauth) — DeepSeek Harness plugin that connects a ChatGPT plan through Sign in with ChatGPT and the official OpenAI Responses API. · ⭐0
+- [RafaGonzalezDev/dsh-codex-oauth](https://github.com/RafaGonzalezDev/dsh-codex-oauth) 💤 — DeepSeek Harness plugin that connects a ChatGPT plan through Sign in with ChatGPT and the official OpenAI Responses API. · ⭐0
 - [rand0wn/dsh-malware-audit](https://github.com/rand0wn/dsh-malware-audit) — DeepSeek Harness (dsh) plugin: real AST-based scan of installed plugins for malicious-intent patterns, with an optional periodic schedule an · ⭐0
 - [raomaiping-hash/dsh-rgate](https://github.com/raomaiping-hash/dsh-rgate) 💤 — Remote access login gate for DeepSeek Harness Web: password wall, /api gating, session cookies, Remote Access settings. · ⭐0
 - [realDGD/dsh-macos-notify](https://github.com/realDGD/dsh-macos-notify) — Native interactive macOS notifications, approvals and full question forms for DeepSeek Harness Desktop · ⭐0
@@ -165,7 +167,7 @@
 - [shuxue6662-a11y/dsh-risk-guard](https://github.com/shuxue6662-a11y/dsh-risk-guard) 💤 — Zero-interruption audit + fuse blocking plugin for DeepSeek Harness / 零打扰 Agent 审计与保险丝拦截插件 · ⭐0
 - [siberiah2o/dsh-plugin-remote](https://github.com/siberiah2o/dsh-plugin-remote) 💤 — Remote access gateway for the DeepSeek Harness Web GUI: login auth + HTTP/WebSocket reverse proxy to the loopback DSH server. · ⭐0
 - [SilasSolivagus/dsh-kanban](https://github.com/SilasSolivagus/dsh-kanban) — The native task board for DeepSeek Harness: four columns, approvals, blockers, attachments and durable Host storage. Not an iframe. · ⭐0
-- [sjh9714/dsh-retry-guard](https://github.com/sjh9714/dsh-retry-guard) — Observe identical tool failures and optionally pause the next model step in DeepSeek Harness. · ⭐0
+- [sjh9714/dsh-retry-guard](https://github.com/sjh9714/dsh-retry-guard) 💤 — Observe identical tool failures and optionally pause the next model step in DeepSeek Harness. · ⭐0
 - [SLAPaper/dsh-self-checking-profile](https://github.com/SLAPaper/dsh-self-checking-profile) 💤 — A drop-in dsh web profile that adds the **Self Checking** sandbox mode to DeepSeek Harness (dsh) · ⭐0
 - [snailium/dsh-repeat-tool-breaker](https://github.com/snailium/dsh-repeat-tool-breaker) — Hard break on repeated identical tool calls in DeepSeek Harness (DSH): a synchronous monotonic ctx.tools.guard gate that denies the 2nd iden · ⭐0
 - [soberkeen/dsh-vault](https://github.com/soberkeen/dsh-vault) — DSH（DeepSeek Harness）加密全量备份与恢复插件 —— 配置/会话/插件/工作区/Hindsight 记忆打包成加密分卷，带自包含还原器与 GFS 滚动保留，零外部依赖 · ⭐0
@@ -241,7 +243,6 @@
 - [xt765/dsh-milestone-guard](https://github.com/xt765/dsh-milestone-guard) — Milestone progress soft-enforcement guard plugin for DeepSeek Harness (阶段性结论软强制守卫插件) · ⭐0
 - [xtt-xt/dsh-custom-tool-studio](https://github.com/xtt-xt/dsh-custom-tool-studio) — DSH bundle plugin: author Python tools in the Web UI or through agent tools, register them as first-class DSH tools, gate dangerous runs thr · ⭐0
 - [XucroYuri/dsh-llm-oauth-ui](https://github.com/XucroYuri/dsh-llm-oauth-ui) 💤 — OAuth login status and future Web UI support for DeepSeek Harness. · ⭐0
-- [Xxsttb/dsh-model-endpoint](https://github.com/Xxsttb/dsh-model-endpoint) — DeepSeek Harness plugin: exposes the model you selected in chat (or in Settings) through a standalone OpenAI-compatible HTTP API, reachable  · ⭐0
 - [xychendave/dsh-hardware-guard](https://github.com/xychendave/dsh-hardware-guard) 💤 — Safety and audit guard for physical hardware tools in DeepSeek Harness · ⭐0
 - [yangbobo2021/relay-dsh-plugin-monitor-author](https://github.com/yangbobo2021/relay-dsh-plugin-monitor-author) 💤 — DSH Skill for discovering and safely authoring Relay Monitor Bundles. · ⭐0
 - [yangdongzhen590/dsh-knj-session-management](https://github.com/yangdongzhen590/dsh-knj-session-management) — Session management for DeepSeek Harness: archive/restore/delete persisted sessions, per-workspace retention policy and a size governance pan · ⭐0

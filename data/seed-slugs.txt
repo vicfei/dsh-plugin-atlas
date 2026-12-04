@@ -2964,6 +2964,7 @@ LittleBlackTong/dsh-plugin-heartbeat
 LittleBlackTong/dsh-plugin-memory
 LittleBlackTong/dsh-plugin-superpowers
 LittleChenLiya/dsh-superagent
+LittleChenLiya/teamlead
 Liu-Bot24/dsh-trace-insight
 Liu-Bot24/dsh-tunnel-client
 Liu-ZA-81/dsh-theme-firefly
@@ -7455,6 +7456,7 @@ fenglufa/dsh-board
 fengs2021/dsh-narrow-screen-fix
 fengshenx/dsh-leader-agent
 fengshenx/dsh-remind
+fengshiyangrouguan/dsh-closure-pet
 fengt8291-lab/dsh-first-principles
 fengxiforcy/dsh-surrogate-guard
 fengyungithub/dsh-short-video-studio
@@ -11518,6 +11520,7 @@ superdesigndev/superdesign-skill
 superdesigndev/treg
 superfish058/dsh-llm-proxy
 supergameboy/dsh-chat-focus
+superj0107/dsh-pojia
 supersealwqas/dsh-custom-provider-settings
 superslash-rico/dsh-plugin-slashx-gateway
 supersyh-sss/dsh-voice-assistant
@@ -12607,6 +12610,7 @@ xiaoso456/dsh-run-config
 xiaoso456/dsh-workflow-lite
 xiaosu19/dsh-codex-mode
 xiaosurongjia/dsh-improved-inline-edit
+xiaotianya14/apk-reverse-skill
 xiaotuchu/dsh-file-tree
 xiaotuchu/dsh-theme-eye-care
 xiaowei2025cqu23phy/dsh-desktop

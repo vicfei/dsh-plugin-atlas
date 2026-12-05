@@ -1824,6 +1824,7 @@ Frog755/dsh-prompt-vault
 Frog755/dsh-wallpaper
 FrogFlaying/dsh-desktop-organizer
 Frost-Reed/blocker-notify
+FtShare-Lab/dsh_kline
 FuRongJun-1999/dsh-memory
 FuSheng-cs/Trae2api-dsh
 Fucaplos/dsh-local-library
@@ -3385,6 +3386,7 @@ Moosphan/dsh-qq-farm
 Moowningstar/gitnexus-plus
 MorGogh/widget-dock
 MoreanP2003/dsh-speed-gauge
+MorenLendan/dsh-moren-unlimited
 Moresyl/dsh-studio
 Morgiana-V3/dsh-feed-the-seek
 MoriTang/dsh-plugins
@@ -3551,6 +3553,7 @@ NelsonLongxiang/dsh-taste-loop
 Neo65536-engineer/dsh-agent-log
 NeoHotaru/dsh-knowledge-canvas
 NeoHotaru/dsh-read-animation
+NeoJubao/dsh-fde
 NeoMei/dsh-roundtable
 NeoXider/deepseek-capability-hub
 NeoXider/neoxider-agent-deck
@@ -6290,6 +6293,7 @@ bruc3van/dsh-desktop
 bruc3van/dsh-desktop-pro
 bruc3van/dsh-desktop-safe-market
 bruc3van/dsh-doctor
+bruc3van/dsh-market-pro
 brunhildzhou/dsh-all-warmup
 brunhildzhou/dsh-context-zip
 brunozhang416/dsh-eva-unit-01-skin
@@ -10368,6 +10372,7 @@ open-dsh-plugins/dsh-open-in-app
 open-dshai/dsh-employee
 openAGFS/dsh-agfs
 openBitFun/OpenBitFun
+openartifactsai/open-artifacts
 openbkn-ai/bkn-dsh
 opencamel/dsh-wb-archive
 opencamel/dsh-wx-archive

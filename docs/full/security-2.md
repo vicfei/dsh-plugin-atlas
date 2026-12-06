@@ -1,8 +1,7 @@
-# Security & Permissions — 1175 entries (part 2/2)
+# Security & Permissions — 1173 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
-- [DingZhiQi5596/dsh-plugin-guard](https://github.com/DingZhiQi5596/dsh-plugin-guard) 💤 — DSH 插件安全防护：启动崩溃自我修复 + 八项安全验证 + 写完插件自动提示。 Self-repairs plugin load crashes, runs 8-point safety checks, and prompts you the moment you edit a · ⭐0
 - [dkvkvk/dsh-clinepass-guard](https://github.com/dkvkvk/dsh-clinepass-guard) — Cline Pass 上游守卫 for DeepSeek Harness：按模型钉住上游 + 回读真实路由 + 漂移告警 + 缓存与 token 用量观测 · ⭐0
 - [dshoneys/dsh-docker](https://github.com/dshoneys/dsh-docker) 💤 — 隔离的 DeepSeek Harness 插件安装沙箱，并对本机 MCP 口做防御性探测。 · ⭐0
 - [dsh-plugin-evaluation/dsh-agent-observe](https://github.com/dsh-plugin-evaluation/dsh-agent-observe) 💤 — DSH plugin for agent observability and security evaluation · ⭐0
@@ -106,12 +105,12 @@
 - [mafeis/dsh-image-guard](https://github.com/mafeis/dsh-image-guard) 💤 — DSH plugin: trims historical images to the provider image budget before sending, learns the image cap from HTTP 400 responses, and retries w · ⭐0
 - [MagicTangOps/dsh-insurance-advisor](https://github.com/MagicTangOps/dsh-insurance-advisor) — Insurance advisor agent preset for DeepSeek Harness: suitability matching, policy ledger and sales-recording checks for individual agents (个 · ⭐0
 - [Making-acid/dsh-approval-preflight](https://github.com/Making-acid/dsh-approval-preflight) — Plan-first permission preflight for DeepSeek Harness: batch-grant coarse permission classes once, resolve covered approvals instantly, and l · ⭐0
-- [maozhuoshushu/dsh-local-host-guard](https://github.com/maozhuoshushu/dsh-local-host-guard) — DSH 宿主内哨兵：同步调用打点 + 主线程卡死取证 + 内存三闸（写闸 / 冷回填闸 / 闲置会话下放）+ 队列哨兵。零依赖，全中文。 · ⭐0
+- [maozhuoshushu/dsh-local-host-guard](https://github.com/maozhuoshushu/dsh-local-host-guard) 💤 — DSH 宿主内哨兵：同步调用打点 + 主线程卡死取证 + 内存三闸（写闸 / 冷回填闸 / 闲置会话下放）+ 队列哨兵。零依赖，全中文。 · ⭐0
 - [MaRi23333/dsh-serverchan-watchdog](https://github.com/MaRi23333/dsh-serverchan-watchdog) — DeepSeek Harness 的 Server酱推送插件：审批、计划评审或问答超时未处理时，发送微信/Server酱³ App 提醒。第三方非官方项目。 · ⭐0
 - [Mark-mph/dsh-kb-curator](https://github.com/Mark-mph/dsh-kb-curator) — Bundles the kb-curator skill: a local three-layer knowledge base engine for DeepSeek Harness that refuses to index anything you have not app · ⭐0
 - [marsma-101/dsh-qoder-connect](https://github.com/marsma-101/dsh-qoder-connect) — Bring Qoder CN desktop-app models into DeepSeek Harness: decrypt the OSCrypt local sign-in, sign requests with the COSY scheme, and register · ⭐0
 - [maxid/dsh-github-aide](https://github.com/maxid/dsh-github-aide) — DeepSeek Harness plugin: publish a workspace or project directory to GitHub — read-only preflight, secret scan, .gitignore generation, repos · ⭐0
-- [mikazuhe13-ui/dsh-hook](https://github.com/mikazuhe13-ui/dsh-hook) — DSH (DeepSeek Harness) lifecycle hooks settings panel plugin — 7-event coverage, guard rules with live toggles, run status. dsh-plugin · ⭐0
+- [mikazuhe13-ui/dsh-hook](https://github.com/mikazuhe13-ui/dsh-hook) 💤 — DSH (DeepSeek Harness) lifecycle hooks settings panel plugin — 7-event coverage, guard rules with live toggles, run status. dsh-plugin · ⭐0
 - [mmw-devs/mmw-tools](https://github.com/mmw-devs/mmw-tools) — DSH plugin: connect a DeepSeek Harness agent to a single GitHub repo via OAuth Device Flow, follow AGENTS.md, edit only the allowlisted path · ⭐0
 - [MochiNek0/dsh-vendor-login](https://github.com/MochiNek0/dsh-vendor-login) — Sign in to AI coding plans that have no API key — Claude Pro/Max/Team, ChatGPT Plus/Pro, Copilot, SuperGrok — from the dsh settings UI. · ⭐0
 - [moozhu/dsh-obsidian](https://github.com/moozhu/dsh-obsidian) 💤 — DeepSeek Harness (DSH) web UI integration for Obsidian. One isolated AI workspace per vault. · ⭐0
@@ -131,7 +130,7 @@
 - [OZONGO/dsh-keyboard-shortcut](https://github.com/OZONGO/dsh-keyboard-shortcut) — A Keyboard Shortcuts settings page for DeepSeek Harness (DSH), with permission-mode cycling, reasoning-effort stepping, prompt navigation, a · ⭐0
 - [PangYiMing/dsh-port-guard](https://github.com/PangYiMing/dsh-port-guard) 💤 — DSH plugin: triage port conflicts (reuse / switch / precise kill) — 端口占用处置 · ⭐0
 - [Phocinae/dsh-phocinae](https://github.com/Phocinae/dsh-phocinae) — Phocinae decision plugin bundle for DeepSeek Harness (dsh): phocinae_ask tool + approval gate · ⭐0
-- [Physicolor/dsh-design-resources](https://github.com/Physicolor/dsh-design-resources) — DeepSeek Design Resources — the interface spec, the reusable-source knowledge base and a live component gallery for DeepSeek Harness plugin  · ⭐0
+- [Physicolor/dsh-design-resources](https://github.com/Physicolor/dsh-design-resources) 💤 — DeepSeek Design Resources — the interface spec, the reusable-source knowledge base and a live component gallery for DeepSeek Harness plugin  · ⭐0
 - [PlasmaPerfuma/dsh-notify-card](https://github.com/PlasmaPerfuma/dsh-notify-card) — Standalone approval window for DeepSeek Harness — pops up when you're away, hands back to DSH's native card when you return, follows your DS · ⭐0
 - [po-et/dsh-session-guard](https://github.com/po-et/dsh-session-guard) 💤 — Per-session advisory locks that stop two dsh processes from corrupting one session log. Companion to dsh-session-rescue. · ⭐0
 - [pokiimon/dsh-memory-eternal-fork](https://github.com/pokiimon/dsh-memory-eternal-fork) — Maintained fork of EternalNight996/dsh-memory-eternal: local Markdown memory vault for DeepSeek Harness, with DSH 0.2.0-rc.x compatibility f · ⭐0
@@ -150,7 +149,6 @@
 - [reg4916/dsh-bar](https://github.com/reg4916/dsh-bar) — Animated whale in the macOS menu bar for DeepSeek Harness: live session state, approvals, stop and open-session. · ⭐0
 - [RexYoung000/rex-harness](https://github.com/RexYoung000/rex-harness) 💤 — DeepSeek Harness plugin authoring workspace. First plugin: UI design workflow (@rex-harness/ui-workflow). · ⭐0
 - [ROBOHAPPYIY/dsh-zh-review-guard](https://github.com/ROBOHAPPYIY/dsh-zh-review-guard) 💤 — DSH bundle plugin: make internal reasoning user-reviewable and keep every user-facing explanation in Simplified Chinese. Injected into every · ⭐0
-- [RoyDevCh/roycode-dsh-pack](https://github.com/RoyDevCh/roycode-dsh-pack) 💤 — One-click plugin pack: RoyCode Studio features ported to DSH (DeepSeek Harness) - LSP/secret-scan/browser MCP servers, programmable event ho · ⭐0
 - [rpegorov/agent-pet](https://github.com/rpegorov/agent-pet) — A desktop pet that shows what your coding agents (Claude Code, Codex, DeepSeek Harness) are doing — and lets you answer their permission pro · ⭐0
 - [ruanhaodong-tt/dsh-security-guard](https://github.com/ruanhaodong-tt/dsh-security-guard) 💤 — DSH runtime security guard plugin - loader import confinement, HTTP Host header validation (QVD-2026-52631/57410). AI-assisted. · ⭐0
 - [rugose-learnedprofession58/pi-dsh](https://github.com/rugose-learnedprofession58/pi-dsh) — Build a crash-consistent Pi coding-agent runtime with durable sessions, causal history, and approval-gated tool mounting. · ⭐0
@@ -259,7 +257,7 @@
 - [YunpengDon/dsh-hitl](https://github.com/YunpengDon/dsh-hitl) — Human-in-the-loop gate for DSH tool calls: mount any tool behind an approve / modify / reject decision card in the DSH Web UI. · ⭐0
 - [yxiaoy6/dsh-taskbar-alert](https://github.com/yxiaoy6/dsh-taskbar-alert) — Flash the DeepSeek Harness taskbar button on Windows when an approval, a question or a plan review is waiting, or when a turn finishes. · ⭐0
 - [Zafer-Liu/dsh-vibe-assistant-bridge](https://github.com/Zafer-Liu/dsh-vibe-assistant-bridge) — DeepSeek Harness bridge plugin for Vibe Assistant: shared-memory injection, MCP observation, token usage, collection triggers, recall/skill  · ⭐0
-- [zcmilan/lelogin-skill](https://github.com/zcmilan/lelogin-skill) — LeLogin skill plugin for DeepSeek Harness: credential injection and authenticated business applications without exposing plaintext secrets. · ⭐0
+- [zcmilan/lelogin-skill](https://github.com/zcmilan/lelogin-skill) 💤 — LeLogin skill plugin for DeepSeek Harness: credential injection and authenticated business applications without exposing plaintext secrets. · ⭐0
 - [zeroed-07/dsh-memory-guard](https://github.com/zeroed-07/dsh-memory-guard) — Local-only memory guard for DeepSeek Harness: heap and session-log monitoring, oversized tool-argument interception, dry-run session vacuum. · ⭐0
 - [zhangmiao03/cloakpack](https://github.com/zhangmiao03/cloakpack) 💤 — Safety-pack your secrets before they leave the machine: a git pre-push guard that blocks credential leaks, plus one-command pack/unpack. Bui · ⭐0
 - [zhangnan/dsh-chatgpt-oauth](https://github.com/zhangnan/dsh-chatgpt-oauth) 💤 — ChatGPT OAuth login and Codex usage for DeepSeek Harness · ⭐0

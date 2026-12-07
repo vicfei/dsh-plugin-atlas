@@ -1,7 +1,8 @@
-# Memory & Knowledge — 959 entries (part 2/2)
+# Memory & Knowledge — 960 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [UnforgetMemory/um-dsh-websearch](https://github.com/UnforgetMemory/um-dsh-websearch) — Exa (exa.ai) web search provider plugin for DeepSeek Harness (DSH): dynamic enabled switch, credentials-service key resolution, bilingual se · ⭐0
 - [UnitySirx/dsh-kp-notes](https://github.com/UnitySirx/dsh-kp-notes) — DeepSeek Harness 知识点(Knowledge Point)笔记插件：把 Markdown 笔记目录变成卡片式学习画布，章节/小节/知识点/题目分层，支持 KaTeX 公式、Mermaid 流程图、思维导图与面板内编辑 · ⭐0
 - [UnKnownFish125/dsh-literature](https://github.com/UnKnownFish125/dsh-literature) — DSH literature/knowledge plugin: 文献→证据→知识管理（独立 literatum server + Web UI + agent 工具） · ⭐0
 - [vamyane/dsh-brain-viewer](https://github.com/vamyane/dsh-brain-viewer) — AI brain viewer for DeepSeek Harness: brain-shaped relationship graph in the sidebar + Markdown knowledge-base pipeline. · ⭐0

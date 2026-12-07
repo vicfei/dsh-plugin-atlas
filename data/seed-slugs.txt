@@ -3966,6 +3966,7 @@ Porphyrioon/ironlaw
 Ppppan9/dsh-plugin-cocos-mcp
 Practice019/agent-skills
 Practice019/desktop-taste-skills
+Primordial-Order/dsh-tianshu-tui
 Prism-Shadow/deepseek-harness-book
 Prism-Shadow/penguin-harness
 PrismScopes/dsh-aide
@@ -7972,6 +7973,7 @@ hezhongtang/dsh-capability-optimizer
 hezhongtang/dsh-update-copilot
 hfbcwhy7gh-cpu/dsh-sidebar-tidy
 hffek/dsh-steer-note
+hffjjfjfqcxkxjxj-glitch/laowang-pojia
 hg1048596-pixel/dsh-ppt-canvas
 hg1048596-pixel/dsh-recall-unread
 hgl011091/dsh-rss-monitor
@@ -8523,6 +8525,7 @@ jiezeng2004-design/dsh-requirements-alignment
 jifeng15/dsh-web-restart
 jigjoy-ai/baro
 jihaoran222/dsh-violet-heart
+jihe520/agent-graph
 jihongboo/dsh-apple-mode
 jikllji/DSH-JI-Plugins
 jilian-dsh/dsh-rule-engine
@@ -11286,6 +11289,7 @@ sleep2agi/DeepSeek-Harness-Desktop
 sleep9ull/dsh-asc-cli
 sleepinginsummer/dsh-hashline-edit-pro
 sleepinginsummer/dsh-rtk-optimizer
+sleepy-zone/sleepy-character-lab
 sleetdrop/dsh-plugin-topology
 slicenferqin/dsh-whale-tui
 slimeball2026/DSH-Coach-mode
@@ -11894,6 +11898,7 @@ unStone/dsh-xray
 unStone/dsh-xray-plugin
 unclecode/toolshrink
 underworld-oddball/dsh-volume-knob
+uni-medical/Sage-Med-Harness
 unifilitence/dsh-notify-say
 universe-st/dsh-game-material-master
 unknowbug/dsh-thinking-loop-guard

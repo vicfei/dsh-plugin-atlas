@@ -10836,6 +10836,7 @@ reg4916/dsh-bar
 reg4916/dsh-doc-reader
 reg4916/dsh-plugin-balance-badge
 regrevia/Envoy
+regrevia/Oxrail
 regrevia/dsh-adb
 regrevia/dsh-chat-link-actions
 regrevia/dsh-fast-mode
@@ -12270,6 +12271,7 @@ william-jin-cmu/cetus
 william-jin-cmu/dsh-evolve
 william-jin-cmu/dsh-stickers
 william-jin-cmu/dsh-vision
+williamjinq/cetus
 willimqiao/dsh-plugin-pixel-fishing
 willwang0098/dsh-side-chat
 wilsonchengassistant/dsh-media-web-preview

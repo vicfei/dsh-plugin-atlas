@@ -1,4 +1,4 @@
-# Security & Permissions — 1172 entries (part 2/2)
+# Security & Permissions — 1173 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
@@ -68,6 +68,7 @@
 - [Jstn-1g/dsh-guarded-hcl](https://github.com/Jstn-1g/dsh-guarded-hcl) — Pre-activation gate for DeepSeek Harness: reject agent updates that regress retained capabilities, validity, or cost. · ⭐0
 - [JW53222/faultseed](https://github.com/JW53222/faultseed) 💤 — Nine deterministic hooks that block a coding agent from weakening tests, swallowing errors, or stubbing type checks — each backed by a plant · ⭐0
 - [JWE24-code/dsh-pii-anonymizer](https://github.com/JWE24-code/dsh-pii-anonymizer) — Deterministic, one-way PII anonymizer at the start of the DeepSeek Harness agent loop · ⭐0
+- [kaine380/dsh-mcp-unified-panel](https://github.com/kaine380/dsh-mcp-unified-panel) 💤 — 能力库 (Unified MCP & Skill Hub): All-in-One MCP & Skill manager for DeepSeek Harness with feature-based row recognition and built-in OAuth 2.1 · ⭐0
 - [kaixinbaba/dsh-git-workbench](https://github.com/kaixinbaba/dsh-git-workbench) 💤 — DSH git development workbench: branch/worktree environment picker, git context injection, /git commands, worktree manager, merge & cleanup p · ⭐0
 - [Kaizin0226/dsh-supergrok](https://github.com/Kaizin0226/dsh-supergrok) 💤 — Native SuperGrok OAuth provider and Grok engineering preset for DeepSeek Harness: live models, quota, tools and images. Unofficial developer · ⭐0
 - [kennethfan/dsh-sandbox-tune](https://github.com/kennethfan/dsh-sandbox-tune) — DSH 沙箱调优插件：让 go build / npm install 等开发命令在沙箱内跑通，减少重复的提权审批弹窗 · ⭐0
@@ -75,7 +76,6 @@
 - [Kiol-V/dsh-agent-tool-filter](https://github.com/Kiol-V/dsh-agent-tool-filter) — Per-agent tool filter for the main agent (orchestrator) in DeepSeek Harness — minimal toolset for the orchestrator, full toolset for subagen · ⭐0
 - [KKUCODES/deepseek-harness-mobile](https://github.com/KKUCODES/deepseek-harness-mobile) — DeepSeek Harness Mobile (DSHM): Android chat and remote client for DeepSeek Harness. Continue conversations, follow tasks, and handle approv · ⭐0
 - [klT45/dsh-config-vault](https://github.com/klT45/dsh-config-vault) — 配置保险箱：为 DeepSeek Harness (dsh) 配置创建快照、对比差异并安全回滚，恢复前自动安全快照，凭据默认排除。Snapshots, diffs and safe rollback for DSH configuration. · ⭐0
-- [KNGLOKIKO/dsh-plugin-approval-zh](https://github.com/KNGLOKIKO/dsh-plugin-approval-zh) 💤 — DSH 权限确认窗口（审批面板）中文化插件：接管 conversation.composer 用中文重绘审批卡片，翻译授权原因与命令明细 — 本地词表优先 + model-router 兜底 | Chinese localization for the DeepSeek Harn · ⭐0
 - [KSF1216/chinese-script-policy](https://github.com/KSF1216/chinese-script-policy) 💤 — Harness-neutral Traditional Chinese enforcer and offline converter (skill / DSH bundle / CLI). Checks one script axis one way at a time plus · ⭐0
 - [KumarZX/dsh-memory-wrap](https://github.com/KumarZX/dsh-memory-wrap) 💤 — DSH plugins: idle memory wrap-up sidebar plus vault search, distill, and rules. · ⭐0
 - [laoer/dsh-whitelist-auto-approval](https://github.com/laoer/dsh-whitelist-auto-approval) — Per-command sandbox allow-list for the DSH bash tool: allow-listed CLIs (lark-cli, gh, ...) run under a home-writable sandbox instead of pro · ⭐0
@@ -184,7 +184,7 @@
 - [tancheng33/dsh-credentials-vault](https://github.com/tancheng33/dsh-credentials-vault) 💤 — HashiCorp Vault backend for the DeepSeek Harness credential seam: central secrets, AppRole machine auth, rotation without restart, and no lo · ⭐0
 - [Tang-mm95/dsh-single-instance-guard](https://github.com/Tang-mm95/dsh-single-instance-guard) 💤 — DSH_HOME single-instance lock plugin for DeepSeek Harness: aborts startup loudly when another dsh server uses the same data directory (preve · ⭐0
 - [TerebiSAMA/dsh-desktop-linux](https://github.com/TerebiSAMA/dsh-desktop-linux) 💤 — Linux desktop shell for DeepSeek Harness — standalone window, tray LED (done/ask/fail), 60fps breathing bar, self-signed cookie auth, autost · ⭐0
-- [thinkmoon/dsh-gateway](https://github.com/thinkmoon/dsh-gateway) — DSH plugin: authenticated reverse proxy for the web GUI. Forwards the browser Host and Origin unchanged and publishes them as DSH 0.2 truste · ⭐0
+- [thinkmoon/dsh-gateway](https://github.com/thinkmoon/dsh-gateway) 💤 — DSH plugin: authenticated reverse proxy for the web GUI. Forwards the browser Host and Origin unchanged and publishes them as DSH 0.2 truste · ⭐0
 - [tianhanly/dsh-verification-meme](https://github.com/tianhanly/dsh-verification-meme) 💤 — Every time you press a key, a security verification pops up. 每按一个harness的按键都会跳出一个安全验证 · ⭐0
 - [tianhengzhibei/dsh-approval-ding](https://github.com/tianhengzhibei/dsh-approval-ding) — Play a short ding whenever DeepSeek Harness asks for tool approval. · ⭐0
 - [TINGOD2006/dsh-scratch-vault](https://github.com/TINGOD2006/dsh-scratch-vault) — Codex-style scratch execution for DeepSeek Harness: operation scripts run from a session scratch root and are collected into a plugin-owned  · ⭐0
@@ -220,6 +220,7 @@
 - [Wisdoverse/dsh-git-auth-plugin](https://github.com/Wisdoverse/dsh-git-auth-plugin) 💤 — GitHub and GitLab CLI authentication through DSH credentials or environment tokens, with workspace-local SSH deploy keys and plugin settings · ⭐0
 - [Wisper-beep/dsh-runbox](https://github.com/Wisper-beep/dsh-runbox) 💤 — Isolated execution substrate for DeepSeek Harness (dsh): run agent shell / fs / process / terminal / jobs inside disposable containers. · ⭐0
 - [wodongx123/dsh-desktop-tray](https://github.com/wodongx123/dsh-desktop-tray) 💤 — System tray support for DSH Desktop: tray icon plus settings to hide the main window on minimize or close, with self-healing boot-time injec · ⭐0
+- [wojiao42/dsh-memory-file](https://github.com/wojiao42/dsh-memory-file) — Local long-term memory for DSH: layered Markdown injection, recall, provenance tracing and a recall-feedback loop. ｜ 本地长期记忆：分层注入、检索、原文溯源与回溯反 · ⭐0
 - [wowayou/mydsh](https://github.com/wowayou/mydsh) 💤 — Personal Agent System on DeepSeek Harness — everything is a plugin: completion notifications, vision for text models, reply annotations, mul · ⭐0
 - [wufengwind/dsh-plugin-dm-ops](https://github.com/wufengwind/dsh-plugin-dm-ops) — Dameng inspection, security and recovery-condition assessment for DeepSeek Harness · ⭐0
 - [wxyzh/dsh-auth-proxy](https://github.com/wxyzh/dsh-auth-proxy) 💤 — (no description) · ⭐0
@@ -230,8 +231,8 @@
 - [XiaoSHang05/dsh-rice-guard](https://github.com/XiaoSHang05/dsh-rice-guard) — A passive watchdog for DeepSeek Harness: watches a turn's thinking and text streams and cancels it when the model starts repeating itself. · ⭐0
 - [Xieddenv/dsh-brain-kit](https://github.com/Xieddenv/dsh-brain-kit) — Graded file writes for DSH knowledge-base docs: runtime capability probe (L0/L1/L2), two-layer path guard, backup + byte-verify + rollback. · ⭐0
 - [xiezouqu12/dsh-info-records](https://github.com/xiezouqu12/dsh-info-records) — Encrypted local credential vault for DeepSeek Harness (??????) · ⭐0
-- [xingyingyuzhui/dsh-agent-gate](https://github.com/xingyingyuzhui/dsh-agent-gate) — Claw/session permission gate and audit for DeepSeek Harness. 拦截、审批、审计。 · ⭐0
-- [xingyingyuzhui/dsh-session-permissions](https://github.com/xingyingyuzhui/dsh-session-permissions) — Layered session permissions for DeepSeek Harness. 官方 ∩ Agent ∩ 本会话。 · ⭐0
+- [xingyingyuzhui/dsh-agent-gate](https://github.com/xingyingyuzhui/dsh-agent-gate) 💤 — Claw/session permission gate and audit for DeepSeek Harness. 拦截、审批、审计。 · ⭐0
+- [xingyingyuzhui/dsh-session-permissions](https://github.com/xingyingyuzhui/dsh-session-permissions) 💤 — Layered session permissions for DeepSeek Harness. 官方 ∩ Agent ∩ 本会话。 · ⭐0
 - [Xin-kon/dsh-lang-guard](https://github.com/Xin-kon/dsh-lang-guard) — DeepSeek Harness (DSH) plugin that pins zh-CN thinking and replies into the system prompt. Zero runtime deps, single file, capability probin · ⭐0
 - [Xinlong-Wu/dsh-auto-review](https://github.com/Xinlong-Wu/dsh-auto-review) 💤 — adds an auto-review permission preset to DeepSeek Harness. Same Codex auto review · ⭐0
 - [xiyiyiru/dsh-state](https://github.com/xiyiyiru/dsh-state) 💤 — dsh plugin: session-state notebook + task stack — add/read/compact_state over log events, zero auto-injection (npm: @xiyiyiru/dsh-state) · ⭐0

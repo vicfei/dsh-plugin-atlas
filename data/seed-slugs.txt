@@ -334,6 +334,7 @@
 34262315716/dsh-memory
 3450892121/dsh-task-monitor
 345420242/dsh-commandcode-usage-inline
+3546514206/dsh-qdrant
 361533652/dsh-token-bi
 379385796-sys/dsh-ai-exporter
 379385796-sys/dsh-chat-comfort
@@ -1402,6 +1403,7 @@ DaoCaoRenH/dsh-openai-responses-bridge
 Dariandai/dsh-starter-pack
 Darianliu23/dsh-stardew-blind-whale-farmer
 Darren-Tang/dsh-provenance
+Dataojitori/horon
 David060323/dsh-phone-remote
 DavidRm1911/dsh-llm-subscription
 DavidRm1911/dsh-subscription-gateway
@@ -6349,6 +6351,7 @@ bxzfxl/dsh-config-sync
 bychv/dsh-preset-enhance
 bychv/dsh-stcardwriter
 byhongyu/oh-my-dsh
+byteuser1977/ColaMD-themes
 c-ling/dsh-plugin-goldboard
 c-ling/dsh-plugin-newsboard
 c-ling/dsh-plugin-peak-pricing
@@ -11680,6 +11683,7 @@ text2future/flowix
 thanderming/dsh-auto-vision
 thanhdz235123-commits/nyx-dsh-plugins
 thawline/dsh-memewiki
+thawline/dsh-wechat-bridge
 the-beating-light-of-the-nail/awesome-dsh-plugin-stock
 the-beating-light-of-the-nail/dsh-meme-hub
 theBigGavin/marketingdashboard

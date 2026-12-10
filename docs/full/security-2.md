@@ -1,12 +1,13 @@
-# Security & Permissions — 1173 entries (part 2/2)
+# Security & Permissions — 1175 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [dingge001/dsh-redact](https://github.com/dingge001/dsh-redact) 💤 — DSH / DeepSeek Harness plugin: runtime secret & PII redaction with mask, reversible vault and execution-time substitution · ⭐0
+- [DingZhiQi5596/dsh-plugin-guard](https://github.com/DingZhiQi5596/dsh-plugin-guard) 💤 — DSH 插件安全防护：启动崩溃自我修复 + 八项安全验证 + 写完插件自动提示。 Self-repairs plugin load crashes, runs 8-point safety checks, and prompts you the moment you edit a · ⭐0
 - [dkvkvk/dsh-clinepass-guard](https://github.com/dkvkvk/dsh-clinepass-guard) — Cline Pass 上游守卫 for DeepSeek Harness：按模型钉住上游 + 回读真实路由 + 漂移告警 + 缓存与 token 用量观测 · ⭐0
 - [dshoneys/dsh-docker](https://github.com/dshoneys/dsh-docker) 💤 — 隔离的 DeepSeek Harness 插件安装沙箱，并对本机 MCP 口做防御性探测。 · ⭐0
 - [dsh-plugin-evaluation/dsh-agent-observe](https://github.com/dsh-plugin-evaluation/dsh-agent-observe) 💤 — DSH plugin for agent observability and security evaluation · ⭐0
 - [DYF-zs/dsh-qboson-ising-solver](https://github.com/DYF-zs/dsh-qboson-ising-solver) — QBoson plugin for DeepSeek Harness with Kaiwu QUBO/Ising modeling, KPP energy-model training, SPQC hardware solving, Python environment setu · ⭐0
-- [eightHundreds/dsh-plannotator](https://github.com/eightHundreds/dsh-plannotator) 💤 — Review DeepSeek Harness plans in Plannotator — annotate, approve, or send them back. · ⭐0
 - [Elaina-real/dsh-tiered-approval](https://github.com/Elaina-real/dsh-tiered-approval) 💤 — Tiered auto-review for DeepSeek Harness: static-rule safety net + LLM reviewer + human fallback — auto-allow safe actions, deny irreversible · ⭐0
 - [elegant01/dsh-honey-guard](https://github.com/elegant01/dsh-honey-guard) — (no description) · ⭐0
 - [emiltsoi/dsh-fleet-mesh](https://github.com/emiltsoi/dsh-fleet-mesh) — Session-aware mesh relay for DSH agents — Ed25519-signed receive route, delivery policy, outbound tools, and registry client libraries. · ⭐0
@@ -109,6 +110,7 @@
 - [Mark-mph/dsh-kb-curator](https://github.com/Mark-mph/dsh-kb-curator) 💤 — Bundles the kb-curator skill: a local three-layer knowledge base engine for DeepSeek Harness that refuses to index anything you have not app · ⭐0
 - [marsma-101/dsh-qoder-connect](https://github.com/marsma-101/dsh-qoder-connect) 💤 — Bring Qoder CN desktop-app models into DeepSeek Harness: decrypt the OSCrypt local sign-in, sign requests with the COSY scheme, and register · ⭐0
 - [maxid/dsh-github-aide](https://github.com/maxid/dsh-github-aide) — DeepSeek Harness plugin: publish a workspace or project directory to GitHub — read-only preflight, secret scan, .gitignore generation, repos · ⭐0
+- [Melosic/dsh-dev-workflow](https://github.com/Melosic/dsh-dev-workflow) — Git workflow rules for DeepSeek Harness agents · ⭐0
 - [mikazuhe13-ui/dsh-hook](https://github.com/mikazuhe13-ui/dsh-hook) 💤 — DSH (DeepSeek Harness) lifecycle hooks settings panel plugin — 7-event coverage, guard rules with live toggles, run status. dsh-plugin · ⭐0
 - [mmw-devs/mmw-tools](https://github.com/mmw-devs/mmw-tools) — DSH plugin: connect a DeepSeek Harness agent to a single GitHub repo via OAuth Device Flow, follow AGENTS.md, edit only the allowlisted path · ⭐0
 - [MochiNek0/dsh-vendor-login](https://github.com/MochiNek0/dsh-vendor-login) — Sign in to AI coding plans that have no API key — Claude Pro/Max/Team, ChatGPT Plus/Pro, Copilot, SuperGrok — from the dsh settings UI. · ⭐0
@@ -224,7 +226,7 @@
 - [wowayou/mydsh](https://github.com/wowayou/mydsh) 💤 — Personal Agent System on DeepSeek Harness — everything is a plugin: completion notifications, vision for text models, reply annotations, mul · ⭐0
 - [wufengwind/dsh-plugin-dm-ops](https://github.com/wufengwind/dsh-plugin-dm-ops) — Dameng inspection, security and recovery-condition assessment for DeepSeek Harness · ⭐0
 - [wxyzh/dsh-auth-proxy](https://github.com/wxyzh/dsh-auth-proxy) 💤 — (no description) · ⭐0
-- [WYR-233/dsh-whale-guard](https://github.com/WYR-233/dsh-whale-guard) — DSH 防呆插件：safe_kill 工具（自动排除自身与祖先进程链）+ bash 命令预检 + 可扩展规则库。Zero-dependency safety guard for DeepSeek Harness. · ⭐0
+- [WYR-233/dsh-whale-guard](https://github.com/WYR-233/dsh-whale-guard) 💤 — DSH 防呆插件：safe_kill 工具（自动排除自身与祖先进程链）+ bash 命令预检 + 可扩展规则库。Zero-dependency safety guard for DeepSeek Harness. · ⭐0
 - [x102201/dsh-helper-plugin-command-ask](https://github.com/x102201/dsh-helper-plugin-command-ask) 💤 — dsh-helper plugin: a Cursor-style /ask mode for DeepSeek Harness — /ask <question> answers read-only for one turn (cited, no edits, enforced · ⭐0
 - [x2802490130-prog/dsh-guard](https://github.com/x2802490130-prog/dsh-guard) 💤 — DSH 开发配套守护：滚动快照、失败自动回退、启动救援、设置页管理面板。 · ⭐0
 - [xevil3301/dsh-chatlock](https://github.com/xevil3301/dsh-chatlock) — DSH 聊天锁 / 保险箱：给会话上密码锁，把目录加密成保险箱 · ⭐0

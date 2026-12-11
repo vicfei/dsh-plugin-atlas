@@ -1340,6 +1340,7 @@ DDDFXYqiming/dsh-session-recap
 DDDFXYqiming/dsh-side-panel-patched
 DDDFXYqiming/pi-pseudo-vision
 DDDMUC/dsh-chat-export
+DDDMUC/dsh-delete-session
 DDDMUC/dsh-delete-turn
 DDDMUC/dsh-free-search
 DDDMUC/dsh-provider-hub
@@ -9504,6 +9505,7 @@ lpeixin/dsh-qualityforge
 lpf20200901/dsh-memory-delta
 lql341/deepseek-harness-linux-desktop
 lql341/dsh-scnet
+lqshow/dsh-wechat-studio
 lrplrplrp/dsh-live2d
 ls-open/dsh-git-composer
 lsaint/aikito
@@ -10618,6 +10620,7 @@ pucco-OD/dsh-sumika-widget
 pudaa/dsh-launcher
 puddingfish/dsh-desktop
 puffo-ai/huddo-mcp
+pugyy/dxkjailbreak
 pulseaiclub/phi
 pumbleblock/dsh-subagent-model-router
 pure-craft/dsh-actions

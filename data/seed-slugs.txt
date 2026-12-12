@@ -1827,6 +1827,7 @@ Frog755/dsh-prompt-vault
 Frog755/dsh-wallpaper
 FrogFlaying/dsh-desktop-organizer
 Frost-Reed/blocker-notify
+FtShare-Lab/SuperKLine
 FtShare-Lab/dsh_kline
 FuRongJun-1999/dsh-memory
 FuSheng-cs/Trae2api-dsh
@@ -5986,6 +5987,7 @@ athif23/dsh-shell-select
 auggie246/dsh-sidebar
 auggie246/dsh-synthetic-web-search
 aujurd22/dsh-flymemory
+aureth-labs/dsh-aurabot
 aureth-labs/dsh-aurabot-qq
 aurumple/dsh-rea-toggle
 aust24lzy/dsh-plugin-hub
@@ -13616,6 +13618,7 @@ zlqd123/dsh-composer-keys
 zlqd123/dsh-timed-send
 zlwzk/dsh-friends
 zlyingxie/dsh-petrinet
+zman406986/Agent-Memory-CREMATOR
 zmh2000829/DSH-agent-bridge
 zmh2000829/dsh-web-search-multi
 zmm863-commits/dsh-agnes-studio

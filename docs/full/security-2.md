@@ -86,7 +86,7 @@
 - [lijiawei255/dsh-status-chime](https://github.com/lijiawei255/dsh-status-chime) 💤 — Spoken status alerts for DeepSeek Harness where clip LENGTH encodes urgency: a 2s approval chime vs an 8s failure announcement. Eight scenes · ⭐0
 - [lincoo2019/dsh-trae-vault](https://github.com/lincoo2019/dsh-trae-vault) 💤 — DeepSeek Harness plugin bundle: Trae SKILL.md skill provider, a project-local conversation vault, publishing archives as resumable DSH sessi · ⭐0
 - [L-ingqin12/dsh-redaction](https://github.com/L-ingqin12/dsh-redaction) 💤 — In-place redaction and prevention policy for DeepSeek Harness session logs - two Cordis plugins plus the platform research behind them · ⭐0
-- [lishuo4096/dsh-plugin-authoring](https://github.com/lishuo4096/dsh-plugin-authoring) — DSH skills for writing, publishing and listing DeepSeek Harness (Cordis) plugins. · ⭐0
+- [lishuo4096/dsh-plugin-authoring](https://github.com/lishuo4096/dsh-plugin-authoring) 💤 — DSH skills for writing, publishing and listing DeepSeek Harness (Cordis) plugins. · ⭐0
 - [ListenJ/axiom-kb-dsh](https://github.com/ListenJ/axiom-kb-dsh) 💤 — Axiom Knowledge Base (Vault memory + knowledge graph) as a DeepSeek Harness (dsh) plugin — self-contained, no web-search tools, hot-pluggabl · ⭐0
 - [Liyuk/dsh-quota-router](https://github.com/Liyuk/dsh-quota-router) 💤 — Policy-only multi-source quota router for DeepSeek Harness: deterministic task profiles, ordered candidate chains, health-aware fallback, su · ⭐0
 - [LJH-snow/dsh-tool-redis](https://github.com/LJH-snow/dsh-tool-redis) 💤 — Redis inspection and guarded write tools for DeepSeek Harness · ⭐0

@@ -30,7 +30,7 @@
 - [ivwumupy/dsh-better-codex-subagent](https://github.com/ivwumupy/dsh-better-codex-subagent) 💤 — (no description) · ⭐0
 - [jabingu/dsh-selection-group](https://github.com/jabingu/dsh-selection-group) — Selection Toolbar (dsh-selection-group) — one hover toolbar for text selected in DeepSeek Harness: annotate + quote in a single box, dependi · ⭐0
 - [jack-ranbo/dsh-wsl-expose](https://github.com/jack-ranbo/dsh-wsl-expose) — wsl下公网访问dsh的插件 · ⭐0
-- [janosseaworthy466/dsh-diagram](https://github.com/janosseaworthy466/dsh-diagram) — Turn any DeepSeek Harness article into an editable Excalidraw canvas—structure from the agent, refinement in your hands. · ⭐0
+- [janosseaworthy466/dsh-diagram](https://github.com/janosseaworthy466/dsh-diagram) 💤 — Turn any DeepSeek Harness article into an editable Excalidraw canvas—structure from the agent, refinement in your hands. · ⭐0
 - [jasonchan2026/dsh-lan-chat](https://github.com/jasonchan2026/dsh-lan-chat) — 局域网聊天助手 — DSH 插件，隔离内网的即时通讯：单聊 / 群聊 / 文件传输 / 网段扫描加好友（零运行时依赖） · ⭐0
 - [Jav1es/dsh-prompt-compiler](https://github.com/Jav1es/dsh-prompt-compiler) — Prompt Compiler DSH plugin: compile rough drafts into structured prompts · ⭐0
 - [JayDong9130/dsh-evolution-lab](https://github.com/JayDong9130/dsh-evolution-lab) 💤 — Proof-carrying Skill self-evolution for DeepSeek Harness · ⭐0
@@ -94,7 +94,7 @@
 - [Lionad-Morotar/dsh-plugins](https://github.com/Lionad-Morotar/dsh-plugins) — Lionad's DeepSeek Harness plugin monorepo · ⭐0
 - [litefuse/dsh-litefuse-plugin](https://github.com/litefuse/dsh-litefuse-plugin) 💤 — DeepSeek Harness Litefuse Plugin for Agent Observability and Evals · ⭐0
 - [little3tar/dsh-backup](https://github.com/little3tar/dsh-backup) — 由于 dsh 的自定义范围太大，很难通过一个插件或者程序来完美备份自己的配置，所以我觉得可以通过 ai 来分析哪些配置需要备份、可以备份，以及在新的环境中如何恢复。有了这个 skills 导出的配置文件，任意 agent 都可以帮助恢复 dsh 的配置。 · ⭐0
-- [LittleBlackTong/dsh-plugin-superpowers](https://github.com/LittleBlackTong/dsh-plugin-superpowers) 💤 — (no description) · ⭐0
+- [LittleBlackTong/dsh-plugin-superpowers](https://github.com/LittleBlackTong/dsh-plugin-superpowers) — (no description) · ⭐0
 - [Little-Star888/dsh-pelican](https://github.com/Little-Star888/dsh-pelican) 💤 — dsh-pelican插件 · ⭐0
 - [LIU118117/dsh-love](https://github.com/LIU118117/dsh-love) — 把每天的聊天过程蒸馏成可更新的角色卡与跨会话感情模块，持续训练角色卡（保留说话习惯与关键记忆）。DeepSeek Harness 插件。 · ⭐0
 - [LiuJiaCheng11/dsh-postman](https://github.com/LiuJiaCheng11/dsh-postman) 💤 — DeepSeekHarness插件，允许你的AI直接操作你的Postman（网页版）的COLLECTIONS · ⭐0
@@ -353,7 +353,7 @@
 - [uckkk/dsh-text-wrap](https://github.com/uckkk/dsh-text-wrap) 💤 — 文本换行 · ⭐0
 - [Underwater008/deepshell](https://github.com/Underwater008/deepshell) 💤 — A native macOS shell for the official DeepSeek Harness. No Electron, no telemetry, no vendor gateway — ~150 lines of Swift + one bash script · ⭐0
 - [underworld-oddball/dsh-volume-knob](https://github.com/underworld-oddball/dsh-volume-knob) — Read the newest turn aloud from the DSH composer · ⭐0
-- [uptoheart/dsh-file-bookmark](https://github.com/uptoheart/dsh-file-bookmark) — Manage frequently used file bookmarks in DeepSeek Harness, supporting bookmark saving, listing and navigation. It also allows creation of fr · ⭐0
+- [uptoheart/dsh-file-bookmark](https://github.com/uptoheart/dsh-file-bookmark) 💤 — Manage frequently used file bookmarks in DeepSeek Harness, supporting bookmark saving, listing and navigation. It also allows creation of fr · ⭐0
 - [Vensus137/Coreness-Kit](https://github.com/Vensus137/Coreness-Kit) — The canon of agent work conventions: rules and procedures, taken into projects as a full snapshot. · ⭐0
 - [Very12345/sai](https://github.com/Very12345/sai) 💤 — A local-first Android coding agent powered by the official DeepSeek Harness · ⭐0
 - [vlln/dsh-disk-canvas](https://github.com/vlln/dsh-disk-canvas) — 盘查：把磁盘变成一张可审查、可批注、可执行的盘面，Agent 标注、你来做决定（DeepSeek Harness 插件） · ⭐0
@@ -444,7 +444,7 @@
 - [yangweigao/dsh-header-clock](https://github.com/yangweigao/dsh-header-clock) 💤 — DeepSeek Harness 头部时钟插件：页面顶部动态显示 YYYY年MM月DD日 星期X HH:MM:SS · ⭐0
 - [Yeelight/dsh-yeelight-smart-home](https://github.com/Yeelight/dsh-yeelight-smart-home) 💤 — (no description) · ⭐0
 - [yezitotempeace/dsh-tmp-cleaner](https://github.com/yezitotempeace/dsh-tmp-cleaner) — 保证 /tmp 清理守护进程常驻：进程内看门狗自动复活 + 兜底清理，附设置页（状态/配置/清理/演练） · ⭐0
-- [yfwu2020/dsh-full-view](https://github.com/yfwu2020/dsh-full-view) 💤 — DeepSeek Harness 完整视图插件：展开文件与网页，保留原会话为可移动、缩放和收起的聊天小窗。 · ⭐0
+- [yfwu2020/dsh-full-view](https://github.com/yfwu2020/dsh-full-view) — DeepSeek Harness 完整视图插件：展开文件与网页，保留原会话为可移动、缩放和收起的聊天小窗。 · ⭐0
 - [yfwu2020/dsh-opencode-go-second](https://github.com/yfwu2020/dsh-opencode-go-second) — Independent OpenCode Go connection plugin for DeepSeek Harness · ⭐0
 - [yfwu2020/dsh-think-flow](https://github.com/yfwu2020/dsh-think-flow) — DSH 思维链可视化：把模型的实时思考按 turn → step →（思考原文 + 工具调用）聚合成可读的右侧栏视图 · ⭐0
 - [Ygritteee/dsh-ygritte-boot](https://github.com/Ygritteee/dsh-ygritte-boot) — (no description) · ⭐0

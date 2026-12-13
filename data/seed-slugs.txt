@@ -47,6 +47,7 @@
 1010n111/dsh-about
 1014029855/dsh-codevault
 1014029855/dsh-context-lens
+1015677515/dsh-cyberegg
 1015677515/dsh-prompt-ErrorNotes-desk
 1015677515/dsh-theme-holo
 1024483906-pixel/dsh-novel-reader
@@ -3911,6 +3912,7 @@ PerryLink/dsh-warranty-calc
 PerryLink/dsh-wechat
 PerryLink/jevcore
 PerseusNana7mi/dsh-model-kit
+PersistentJZH/dsh-memory-bond
 PetCT/dsh-plugin-marketplace
 PeterBon/dsh-hooks
 PetterWong-L/dsh-feishu-bugs

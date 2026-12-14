@@ -1,7 +1,9 @@
-# Security & Permissions — 1177 entries (part 2/2)
+# Security & Permissions — 1178 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [deqingLv/dsh-slash-new](https://github.com/deqingLv/dsh-slash-new) — DSH plugin: /new starts a blank session in the current workspace and carries the old session's permission preset with it. · ⭐0
+- [DeveloperYe/dsh-local-files](https://github.com/DeveloperYe/dsh-local-files) — Local file manager for DeepSeek Harness Web: browse, preview, download, upload, edit, rename and delete host files from the browser, over th · ⭐0
 - [dingchenhui0618-arch/dsh-mp-catalog-guard](https://github.com/dingchenhui0618-arch/dsh-mp-catalog-guard) — WeChat mini-program content catalog guard for DeepSeek Harness (DSH): integer amountFen, money()-only rendering, required fields, duplicate  · ⭐0
 - [dingchenhui0618-arch/dsh-warden](https://github.com/dingchenhui0618-arch/dsh-warden) — Adversary review gate for DeepSeek Harness: an independent small model reviews destructive tool calls before they run, and reports every ver · ⭐0
 - [dingge001/dsh-redact](https://github.com/dingge001/dsh-redact) 💤 — DSH / DeepSeek Harness plugin: runtime secret & PII redaction with mask, reversible vault and execution-time substitution · ⭐0
@@ -71,7 +73,6 @@
 - [Jstn-1g/dsh-guarded-hcl](https://github.com/Jstn-1g/dsh-guarded-hcl) — Pre-activation gate for DeepSeek Harness: reject agent updates that regress retained capabilities, validity, or cost. · ⭐0
 - [JW53222/faultseed](https://github.com/JW53222/faultseed) 💤 — Nine deterministic hooks that block a coding agent from weakening tests, swallowing errors, or stubbing type checks — each backed by a plant · ⭐0
 - [JWE24-code/dsh-pii-anonymizer](https://github.com/JWE24-code/dsh-pii-anonymizer) — Deterministic, one-way PII anonymizer at the start of the DeepSeek Harness agent loop · ⭐0
-- [kaine380/dsh-mcp-unified-panel](https://github.com/kaine380/dsh-mcp-unified-panel) 💤 — 能力库 (Unified MCP & Skill Hub): All-in-One MCP & Skill manager for DeepSeek Harness with feature-based row recognition and built-in OAuth 2.1 · ⭐0
 - [kaixinbaba/dsh-git-workbench](https://github.com/kaixinbaba/dsh-git-workbench) 💤 — DSH git development workbench: branch/worktree environment picker, git context injection, /git commands, worktree manager, merge & cleanup p · ⭐0
 - [Kaizin0226/dsh-supergrok](https://github.com/Kaizin0226/dsh-supergrok) 💤 — Native SuperGrok OAuth provider and Grok engineering preset for DeepSeek Harness: live models, quota, tools and images. Unofficial developer · ⭐0
 - [kennethfan/dsh-sandbox-tune](https://github.com/kennethfan/dsh-sandbox-tune) — DSH 沙箱调优插件：让 go build / npm install 等开发命令在沙箱内跑通，减少重复的提权审批弹窗 · ⭐0
@@ -206,7 +207,7 @@
 - [unStone/dsh-xray-plugin](https://github.com/unStone/dsh-xray-plugin) 💤 — Ask what a DeepSeek Harness plugin can actually do, from inside your agent. Companion to dsh-xray. · ⭐0
 - [v93013520/dsh-abba-secret-chat](https://github.com/v93013520/dsh-abba-secret-chat) — Right-sidebar two-person password chat for DeepSeek Harness; messages never touch disk. · ⭐0
 - [valing1837/dsh-plugin-github](https://github.com/valing1837/dsh-plugin-github) 💤 — Host-only GitHub integration for DeepSeek Harness: 29 agent tools for repositories, pull requests, issues and reviews, a write-approval gate · ⭐0
-- [vclike/dsh-github-companion](https://github.com/vclike/dsh-github-companion) — DeepSeek Harness 插件：AI 操作 GitHub 的完整集成——33 个 REST/GraphQL 工具 + 进程内权限门 + 成本纪律 companion skill — DeepSeek Harness plugin: complete GitHub inte · ⭐0
+- [vclike/dsh-github-companion](https://github.com/vclike/dsh-github-companion) — DeepSeek Harness 插件：41 个 github_* 工具（REST + GraphQL）+ 进程内权限门 + 按需加载的用法技能——零 gh CLI 依赖。DeepSeek Harness plugin: 41 native GitHub tools, permi · ⭐0
 - [Very12345/dsh-computer-use-windows](https://github.com/Very12345/dsh-computer-use-windows) — Windows desktop computer use for DSH: bound windows, observations, verified input, native approvals and stop controls · ⭐0
 - [vinokok/dsh-external-access-guide](https://github.com/vinokok/dsh-external-access-guide) 💤 — 远程 VPS 上部署 DSH 并通过 HTTPS 安全开放外网访问 | Deploy DSH on a remote VPS and expose it securely over HTTPS · ⭐0
 - [Vladimir-Kryshchenko/dsh-route-fence-linter](https://github.com/Vladimir-Kryshchenko/dsh-route-fence-linter) 💤 — Static linter for DeepSeek Harness plugin HTTP routes: every webServer route bypasses the /api gateway's trust check and must pin the Host t · ⭐0
@@ -243,7 +244,7 @@
 - [xs1023/dsh-memory-vault](https://github.com/xs1023/dsh-memory-vault) 💤 — DSH 外置记忆库插件（修复分支）— SQLite 长期记忆、分层压缩、搜索与归档 · ⭐0
 - [xswt442-cmd/dsh-unsandboxed-winbash](https://github.com/xswt442-cmd/dsh-unsandboxed-winbash) — 让 dsh 在 Windows 上使用用户自安装的 Git Bash，并绕过其沙箱限制 | Enable dsh to use a user-installed Git Bash on Windows by bypassing its sandbox restrictions. · ⭐0
 - [xt765/dsh-context-window](https://github.com/xt765/dsh-context-window) — Manual context window selector & adaptive compaction guard plugin for DeepSeek Harness (上下文窗口手动配置与自适应压缩防失败守卫插件) · ⭐0
-- [xt765/dsh-milestone-guard](https://github.com/xt765/dsh-milestone-guard) — Milestone progress soft-enforcement guard plugin for DeepSeek Harness (阶段性结论软强制守卫插件) · ⭐0
+- [xt765/dsh-milestone-guard](https://github.com/xt765/dsh-milestone-guard) 💤 — Milestone progress soft-enforcement guard plugin for DeepSeek Harness (阶段性结论软强制守卫插件) · ⭐0
 - [xtt-xt/dsh-custom-tool-studio](https://github.com/xtt-xt/dsh-custom-tool-studio) — DSH bundle plugin: author Python tools in the Web UI or through agent tools, register them as first-class DSH tools, gate dangerous runs thr · ⭐0
 - [XucroYuri/dsh-llm-oauth-ui](https://github.com/XucroYuri/dsh-llm-oauth-ui) 💤 — OAuth login status and future Web UI support for DeepSeek Harness. · ⭐0
 - [xychendave/dsh-hardware-guard](https://github.com/xychendave/dsh-hardware-guard) 💤 — Safety and audit guard for physical hardware tools in DeepSeek Harness · ⭐0

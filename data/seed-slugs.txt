@@ -1238,6 +1238,7 @@ ChiffonOwO/dsh-diff-review
 ChimeSky/dsh-effort-keeper
 ChinRinhan/dsh-token-wall
 Chinesezjc/dsh-interconnect
+Chip-G0202/PaperEcho
 ChisaAlter/Deepseek-Harness-Desktop
 ChisaAlter/WhaleIsle
 ChisaAlter/Wisle
@@ -7962,6 +7963,7 @@ henrikdukefoss/dsh-standardcompute
 henrytang2011win-coder/dsh-task-sounds
 henrytian1998/dsh-doctor
 hermes-ai-2026/dsh-browser-agent
+hermes-labs-ai/lintlang
 hero-jianghaojie/dsh-lively
 hesheng01/dsh-pele
 heshengtao/ai-daw

@@ -11980,7 +11980,14 @@ vibeinging/dsh-turn-navigator
 vibeinging/dsh-work
 vic276344-dotcom/dsh-plugins
 vicTop-cw/FIST-Mbt
+vicfei/dsh-CCXT
+vicfei/dsh-Kronos
+vicfei/dsh-TradingAgents
+vicfei/dsh-Vibe-Trading
+vicfei/dsh-jesse
+vicfei/dsh-quantstats
 vicfei/dsh-super-agent
+vicfei/dsh-trustquant
 vicfei/dsh-weknora-ops
 vicfei/trustquant
 victor10035445/dsh-v-explorer

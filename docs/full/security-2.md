@@ -1,7 +1,8 @@
-# Security & Permissions — 1178 entries (part 2/2)
+# Security & Permissions — 1179 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [dengyier/openworkproof-dsh-plugin](https://github.com/dengyier/openworkproof-dsh-plugin) 💤 — Community DeepSeek Harness plugin for verifiable AI agent authorization, execution evidence, and offline delivery verification · ⭐0
 - [deqingLv/dsh-slash-new](https://github.com/deqingLv/dsh-slash-new) — DSH plugin: /new starts a blank session in the current workspace and carries the old session's permission preset with it. · ⭐0
 - [DeveloperYe/dsh-local-files](https://github.com/DeveloperYe/dsh-local-files) — Local file manager for DeepSeek Harness Web: browse, preview, download, upload, edit, rename and delete host files from the browser, over th · ⭐0
 - [dingchenhui0618-arch/dsh-mp-catalog-guard](https://github.com/dingchenhui0618-arch/dsh-mp-catalog-guard) — WeChat mini-program content catalog guard for DeepSeek Harness (DSH): integer amountFen, money()-only rendering, required fields, duplicate  · ⭐0

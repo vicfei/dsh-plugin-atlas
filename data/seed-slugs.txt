@@ -560,6 +560,7 @@ AIcivilization/dsh-tingdong
 AIcivilization/dsh-vps
 AIcivilization/dsh-vps-manager
 AIpRoBuilder/FlowX
+AIpRoBuilder/Utter
 AJUbest/dsh-plugin-optimization
 AK-blank/dsh-codex-bridge
 AK-blank/dsh-plugin-auto-answer
@@ -9795,6 +9796,7 @@ mengqi1436/dsh-db-tool
 mengqinlol/dsh-mobile-shell
 mengruoa/dsh-rembg
 mengwEX/dsh-block-ptc
+mengwEX/infinite-context
 mengxiaoxian/lookover
 mengxingGG/dsh-plugin-marketplace
 mengyun233/dsh-codex-pet
@@ -10133,6 +10135,7 @@ newbieYi/dsh-dify-builder
 newgacker/dsh-strata-ai-center
 nexpeakcore/deepseek-harness-pr-review
 nexu-io/open-design
+nexu-io/opendesign-tv
 nexu-io/opengame
 nexu-io/openmotion
 nguyenduclong-ict/dsh-plugin-live-terminal
@@ -11443,6 +11446,7 @@ statem-li/dsh-triad
 statem-li/dsh-webui
 stayhpjinng/dsh-provider-proxy
 std-microblock/orange-bot
+ste1lifex/dsh-fam-pet
 stefanohe/deepseek-harness-datasecure
 stefanohe/dsh-prefill-speed-stats
 stefanohe/dsh-show-balance

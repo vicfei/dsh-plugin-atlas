@@ -34,7 +34,7 @@
 - [IHS470/dsh-global-rules](https://github.com/IHS470/dsh-global-rules) 💤 — DSH plugin: one user-owned rule list, injected into every request system prompt, so the agent has to walk the rules before answering. · ⭐0
 - [kouzerror/dsh-retry](https://github.com/kouzerror/dsh-retry) — Native 'Restart DeepSeek Harness' action for the Windows tray menu and account menu. 给 DSH 桌面端加真正的重启入口。 · ⭐0
 - [M-Abozaid/limonene-mcp](https://github.com/M-Abozaid/limonene-mcp) 💤 — Connect your Amazon seller account to ChatGPT, Claude and other AI assistants. Read-only MCP connector for sales, Buy Box, FBA inventory, al · ⭐0
-- [oopsdoes/dsh-welcome-back](https://github.com/oopsdoes/dsh-welcome-back) — A DSH plugin that welcomes users back to today's active conversations after a configurable idle period. · ⭐0
+- [oopsdoes/dsh-welcome-back](https://github.com/oopsdoes/dsh-welcome-back) 💤 — A DSH plugin that welcomes users back to today's active conversations after a configurable idle period. · ⭐0
 - [ShikangPang/jizuo-creator-account](https://github.com/ShikangPang/jizuo-creator-account) 💤 — 即作账号插件：DeepSeek Harness 浏览器登录、账号权益与模型接入 · ⭐0
 - [Stellight/dsh-deepseek-balance](https://github.com/Stellight/dsh-deepseek-balance) — DeepSeek Harness dynamic Cordis plugin: real-time DeepSeek account balance + official top-up entry · ⭐0
 - [yillkid/dsh-share-room](https://github.com/yillkid/dsh-share-room) — Invite others into your DeepSeek Harness (DSH) AI conversation: they join from a link, discuss with you and ask the AI together. No account  · ⭐0

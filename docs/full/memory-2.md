@@ -1,7 +1,10 @@
-# Memory & Knowledge — 960 entries (part 2/2)
+# Memory & Knowledge — 963 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [ttmouse/dsh-drag](https://github.com/ttmouse/dsh-drag) — Drag a conversation row from the DSH web sidebar onto the chat area to insert it into the composer draft as a session-reference chip. · ⭐0
+- [tynr426/dsh-relationship](https://github.com/tynr426/dsh-relationship) 💤 — Local-first relationship-memory workbench for DeepSeek Harness: AI 写入全过确认门，素材溯源归档，记忆聚合出时间线/时机/回礼视图，零生产依赖 · ⭐0
+- [uckkk/dsh-test-coverage](https://github.com/uckkk/dsh-test-coverage) 💤 — 测试覆盖率分析：解析 LCOV/Cobertura/Istanbul/Go 覆盖率报告，输出结构化覆盖数据与未覆盖行区间 · ⭐0
 - [UnforgetMemory/um-dsh-azimg](https://github.com/UnforgetMemory/um-dsh-azimg) 💤 — Give DeepSeek Harness (DSH) agents eyes: local image analysis via vision models — um_analyze_img tool, model-capability recognition, hot-swi · ⭐0
 - [UnforgetMemory/um-dsh-websearch](https://github.com/UnforgetMemory/um-dsh-websearch) — Exa (exa.ai) web search provider plugin for DeepSeek Harness (DSH): dynamic enabled switch, credentials-service key resolution, bilingual se · ⭐0
 - [UnitySirx/dsh-kp-notes](https://github.com/UnitySirx/dsh-kp-notes) 💤 — DeepSeek Harness 知识点(Knowledge Point)笔记插件：把 Markdown 笔记目录变成卡片式学习画布，章节/小节/知识点/题目分层，支持 KaTeX 公式、Mermaid 流程图、思维导图与面板内编辑 · ⭐0
@@ -15,7 +18,7 @@
 - [WANGJINSHAN-11/memory_mcp](https://github.com/WANGJINSHAN-11/memory_mcp) — 一个通用的全局记忆的mcp插件 · ⭐0
 - [wangtheme-coder/dsh-dragon-control](https://github.com/wangtheme-coder/dsh-dragon-control) — Windows x64 only: self-contained DOM/CDP browser and UI Automation control for DSH Desktop. · ⭐0
 - [warmwine/dsh-memoryleak](https://github.com/warmwine/dsh-memoryleak) 💤 — 基于dsh的知识库和待办管理工具 · ⭐0
-- [whding110/dsh-dev-progress-memory](https://github.com/whding110/dsh-dev-progress-memory) — (no description) · ⭐0
+- [whding110/dsh-dev-progress-memory](https://github.com/whding110/dsh-dev-progress-memory) 💤 — (no description) · ⭐0
 - [whiteS18/dsh-terminal-button](https://github.com/whiteS18/dsh-terminal-button) — Embedded terminal plugin for DeepSeek Harness. · ⭐0
 - [wsnmm3/dsh-session-keeper](https://github.com/wsnmm3/dsh-session-keeper) — 会话管理 for DeepSeek Harness: workspace-scoped category trees, drag reordering, pinning, an archive section and a reversible delete bin. · ⭐0
 - [WSNMM3/dsh-session-keeper](https://github.com/WSNMM3/dsh-session-keeper) — 会话管理 for DeepSeek Harness: workspace-scoped category trees, drag reordering, pinning, an archive section and a reversible delete bin. · ⭐0

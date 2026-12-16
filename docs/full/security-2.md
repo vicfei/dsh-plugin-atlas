@@ -1,8 +1,7 @@
-# Security & Permissions — 1179 entries (part 2/2)
+# Security & Permissions — 1177 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
-- [dengyier/openworkproof-dsh-plugin](https://github.com/dengyier/openworkproof-dsh-plugin) 💤 — Community DeepSeek Harness plugin for verifiable AI agent authorization, execution evidence, and offline delivery verification · ⭐0
 - [deqingLv/dsh-slash-new](https://github.com/deqingLv/dsh-slash-new) — DSH plugin: /new starts a blank session in the current workspace and carries the old session's permission preset with it. · ⭐0
 - [DeveloperYe/dsh-local-files](https://github.com/DeveloperYe/dsh-local-files) — Local file manager for DeepSeek Harness Web: browse, preview, download, upload, edit, rename and delete host files from the browser, over th · ⭐0
 - [dingchenhui0618-arch/dsh-mp-catalog-guard](https://github.com/dingchenhui0618-arch/dsh-mp-catalog-guard) — WeChat mini-program content catalog guard for DeepSeek Harness (DSH): integer amountFen, money()-only rendering, required fields, duplicate  · ⭐0
@@ -92,7 +91,6 @@
 - [L-ingqin12/dsh-redaction](https://github.com/L-ingqin12/dsh-redaction) 💤 — In-place redaction and prevention policy for DeepSeek Harness session logs - two Cordis plugins plus the platform research behind them · ⭐0
 - [lishuo4096/dsh-plugin-authoring](https://github.com/lishuo4096/dsh-plugin-authoring) 💤 — DSH skills for writing, publishing and listing DeepSeek Harness (Cordis) plugins. · ⭐0
 - [ListenJ/axiom-kb-dsh](https://github.com/ListenJ/axiom-kb-dsh) 💤 — Axiom Knowledge Base (Vault memory + knowledge graph) as a DeepSeek Harness (dsh) plugin — self-contained, no web-search tools, hot-pluggabl · ⭐0
-- [Liyuk/dsh-quota-router](https://github.com/Liyuk/dsh-quota-router) 💤 — Policy-only multi-source quota router for DeepSeek Harness: deterministic task profiles, ordered candidate chains, health-aware fallback, su · ⭐0
 - [LJH-snow/dsh-tool-redis](https://github.com/LJH-snow/dsh-tool-redis) 💤 — Redis inspection and guarded write tools for DeepSeek Harness · ⭐0
 - [lll-77777777/dsh-wechat-approvals](https://github.com/lll-77777777/dsh-wechat-approvals) — DSH 微信插件 fork：桌面会话审批转发微信 + 双端批准 + 任务完成通知 (dsh-wechat-plugin 0.43.1 fork) · ⭐0
 - [lone-wolf-akela/dsh-sandboxie-redirect](https://github.com/lone-wolf-akela/dsh-sandboxie-redirect) — DSH bundle: a copy-on-write permission preset that runs shell commands in a per-workspace Sandboxie box · ⭐0

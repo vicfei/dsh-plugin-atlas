@@ -5130,6 +5130,7 @@ WongYuYe/dsh-composer-recall
 WongYuYe/dsh-diff-card
 Wongzexu/dsh-git-status
 WoodyBuendia/dsh-mobile-fix-kit
+Wooooooooood/ai-fiction-writer
 WoyouWoyou/dsh-office-32k
 WsTe47/dsh-step-clock
 WsTe47/mylife
@@ -7985,6 +7986,7 @@ hezhongtang/dsh-update-copilot
 hfbcwhy7gh-cpu/dsh-sidebar-tidy
 hffek/dsh-steer-note
 hffjjfjfqcxkxjxj-glitch/laowang-pojia
+hffjjfjfqcxkxjxj-glitch/laowu-pojia
 hg1048596-pixel/dsh-ppt-canvas
 hg1048596-pixel/dsh-recall-unread
 hgl011091/dsh-rss-monitor
@@ -12139,6 +12141,7 @@ wbushihenshuai-design/dsh-error-improvement
 wbycloud/dsh-composer-tokens
 wct-lab/dsh-docchain
 wcytjy/dsh-meal-picker
+wdcjx/Embedded-programming
 wdx0614/dsh-restart-plugin
 we39/dsh-jumpserver
 we39/dsh-pve

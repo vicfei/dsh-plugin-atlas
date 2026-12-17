@@ -5696,6 +5696,7 @@ abc12524/dsh-openviking
 abcdream-Lary/dshsearch-multi
 abhishekgahlot2/pi-dsh
 abiddotdev/dsh-visualizer
+abigaildigital01/fabfilter-pro-ds
 abstudio-cn/Harness-totp-authenticator
 accomplish07zrh-eng/dsh-aurabot-qq
 accpowered/dsh-auto-review
@@ -6306,6 +6307,7 @@ bruc3van/dsh-desktop-pro
 bruc3van/dsh-desktop-safe-market
 bruc3van/dsh-doctor
 bruc3van/dsh-market-pro
+bruc3van/dsmatrix
 brunhildzhou/dsh-all-warmup
 brunhildzhou/dsh-context-zip
 brunozhang416/dsh-eva-unit-01-skin
@@ -8072,6 +8074,7 @@ houyanchao/dsh-timeline
 howmp/dsh-pentest
 howpy/dragonfly_chatbot
 howtomakeaname/dsh-agent-session-import
+howtomakeaname/dsh-skydive
 hoyyang/dsh-agent-billing
 hoyyang/dsh-android-pane
 hoyyang/dsh-best-ponytail
@@ -10138,6 +10141,7 @@ nexu-io/open-design
 nexu-io/opendesign-tv
 nexu-io/opengame
 nexu-io/openmotion
+nexu-io/opentv
 nguyenduclong-ict/dsh-plugin-live-terminal
 nguyenduclong-ict/dsh-session-progress
 nicearrack/dsh-translator
@@ -12386,6 +12390,7 @@ wonderandyou/dsh-qwen-paint
 wonderfulcode1/dsh-checkpoint-diff
 woniuniuniu/dsh-media-desk
 wood007924/dsh-approval-enter
+woodcocoonsnap/Hummingbot-Market-Making-Bot
 woodfood111/dsh-subscription-login
 woodfood111/dsh-token-live
 woody-dx/dsh-pdf-bookmarks

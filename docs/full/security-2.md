@@ -1,7 +1,8 @@
-# Security & Permissions — 1177 entries (part 2/2)
+# Security & Permissions — 1179 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [deqingLv/dsh-slash-new](https://github.com/deqingLv/dsh-slash-new) — DSH plugin: /new starts a blank session in the current workspace and carries the old session's permission preset with it. · ⭐0
 - [DeveloperYe/dsh-local-files](https://github.com/DeveloperYe/dsh-local-files) — Local file manager for DeepSeek Harness Web: browse, preview, download, upload, edit, rename and delete host files from the browser, over th · ⭐0
 - [dingchenhui0618-arch/dsh-mp-catalog-guard](https://github.com/dingchenhui0618-arch/dsh-mp-catalog-guard) — WeChat mini-program content catalog guard for DeepSeek Harness (DSH): integer amountFen, money()-only rendering, required fields, duplicate  · ⭐0
 - [dingchenhui0618-arch/dsh-warden](https://github.com/dingchenhui0618-arch/dsh-warden) — Adversary review gate for DeepSeek Harness: an independent small model reviews destructive tool calls before they run, and reports every ver · ⭐0
@@ -52,7 +53,7 @@
 - [havoc-rao/dsh-git-commit-agent](https://github.com/havoc-rao/dsh-git-commit-agent) 💤 — DSH plugin: a dedicated agent that plans exact Git commits from real repo state, binds approval to an immutable plan revision, and commits v · ⭐0
 - [hifengzy/dsh-sound-notify](https://github.com/hifengzy/dsh-sound-notify) — Sound notifications for DeepSeek Harness (DSH): play a sound when a task completes, fails, or waits for approval — with per-category switche · ⭐0
 - [hongbaiqi/dsh-model-account-login](https://github.com/hongbaiqi/dsh-model-account-login) 💤 — Persistent DSH model-account authorization UI for ChatGPT, Claude, and other llm-pi-ai login flows · ⭐0
-- [hsiu1214/dsh-a2a-notify](https://github.com/hsiu1214/dsh-a2a-notify) — Windows balloon notifications for DSH session lifecycle events across all workspaces - headless/A2A aware, sandbox-piercing dispatch. DeepSe · ⭐0
+- [hsiu1214/dsh-a2a-notify](https://github.com/hsiu1214/dsh-a2a-notify) 💤 — Windows balloon notifications for DSH session lifecycle events across all workspaces - headless/A2A aware, sandbox-piercing dispatch. DeepSe · ⭐0
 - [hulibuld/dsh-gitdeck](https://github.com/hulibuld/dsh-gitdeck) — 在 DSH 里连接 GitHub 账号：建仓库、传文件、改代码、读 PR / Actions。OAuth 设备流与 Token 两种接法，只读模式与调用留痕。 · ⭐0
 - [huohua-dev/dsh-compaction-policy](https://github.com/huohua-dev/dsh-compaction-policy) — A lightweight compaction policy plugin for DeepSeek Harness: capped output reservation, useful-range selection, and no-progress retry guards · ⭐0
 - [ICCuse/dsh-premise-guard](https://github.com/ICCuse/dsh-premise-guard) 💤 — Post-compaction premise-drift guard plugin for DeepSeek Harness: after a compaction summary drops a critical literal anchor it injects a one · ⭐0
@@ -70,6 +71,7 @@
 - [jjmlovesgit/dsh-plugin-coding-delegate](https://github.com/jjmlovesgit/dsh-plugin-coding-delegate) — A preventive governance plugin for DeepSeek Harness: the cloud planner is denied write and shell access, a local worker implements inside a  · ⭐0
 - [john-walks-slow/dsh-zen](https://github.com/john-walks-slow/dsh-zen) — Zen Mode view tab + foreground time tracker for DeepSeek Harness — a calm minimal surface while your agent works, with daily/weekly zen scor · ⭐0
 - [JOJO-Adam/dsh-api-contract](https://github.com/JOJO-Adam/dsh-api-contract) — API contract studio for DeepSeek Harness: contract-first authoring, breaking-change review, error contracts, versioning, docs. 7 skills. · ⭐0
+- [jonah791/dsh-agent-preflight](https://github.com/jonah791/dsh-agent-preflight) — 沙盒预检：重启或启动前统一校验插件构建、配置、磁盘与组合可加载性。 · ⭐0
 - [Jstn-1g/dsh-guarded-hcl](https://github.com/Jstn-1g/dsh-guarded-hcl) — Pre-activation gate for DeepSeek Harness: reject agent updates that regress retained capabilities, validity, or cost. · ⭐0
 - [JW53222/faultseed](https://github.com/JW53222/faultseed) 💤 — Nine deterministic hooks that block a coding agent from weakening tests, swallowing errors, or stubbing type checks — each backed by a plant · ⭐0
 - [JWE24-code/dsh-pii-anonymizer](https://github.com/JWE24-code/dsh-pii-anonymizer) — Deterministic, one-way PII anonymizer at the start of the DeepSeek Harness agent loop · ⭐0
@@ -120,7 +122,7 @@
 - [muen-collective/muen-plugins](https://github.com/muen-collective/muen-plugins) — Muen-authored plugins for the DeepSeek Harness market — published as GitHub Release tarballs and installed with `dsh plugin add`. Generic, w · ⭐0
 - [my-dsh-plugin/readonly-security-audit](https://github.com/my-dsh-plugin/readonly-security-audit) 💤 — DeepSeek Harness 只读安全审计模式 · Read-only security audit mode for DeepSeek Harness · ⭐0
 - [MyRemme/dsh-loop-guard](https://github.com/MyRemme/dsh-loop-guard) 💤 — 多智能体监工：一个独立模型实时审阅推理文本与工具调用，检测死循环 / 空转 / 偷懒，并按 WARN / BLOCK / STOP 三档落地。DSH 宿主插件 + 浏览器设置界面。 · ⭐0
-- [nanshang328/dsh-desk-card](https://github.com/nanshang328/dsh-desk-card) 💤 — Bottom-right native Windows cards for DeepSeek Harness: approve a permission request, know a question is waiting, and get a summary when a t · ⭐0
+- [nanshang328/dsh-desk-card](https://github.com/nanshang328/dsh-desk-card) — Bottom-right native Windows cards for DeepSeek Harness: approve a permission request, know a question is waiting, and get a summary when a t · ⭐0
 - [nicecx/dsh-auto-approver](https://github.com/nicecx/dsh-auto-approver) 💤 — Configurable auto-approval for DeepSeek Harness: intercepts approval/request and answers allowed-once/rejected by policy (allow-all/allowlis · ⭐0
 - [nicecx/dsh-task-queue](https://github.com/nicecx/dsh-task-queue) 💤 — Tiered task queue for DSH↔Hermes: queue.json single source of truth, lease/claim model, concurrency-1; Hermes-side cron consumes, DSH-side e · ⭐0
 - [nickhelion/dsh-plugins](https://github.com/nickhelion/dsh-plugins) 💤 — Secure DeepSeek Harness plugin monorepo: Qwen Token Plan Responses provider and ServerChan notifications · ⭐0
@@ -242,7 +244,7 @@
 - [xiyiyiru/dsh-state](https://github.com/xiyiyiru/dsh-state) 💤 — dsh plugin: session-state notebook + task stack — add/read/compact_state over log events, zero auto-injection (npm: @xiyiyiru/dsh-state) · ⭐0
 - [xs1023/dsh-memory-vault](https://github.com/xs1023/dsh-memory-vault) 💤 — DSH 外置记忆库插件（修复分支）— SQLite 长期记忆、分层压缩、搜索与归档 · ⭐0
 - [xswt442-cmd/dsh-unsandboxed-winbash](https://github.com/xswt442-cmd/dsh-unsandboxed-winbash) — 让 dsh 在 Windows 上使用用户自安装的 Git Bash，并绕过其沙箱限制 | Enable dsh to use a user-installed Git Bash on Windows by bypassing its sandbox restrictions. · ⭐0
-- [xt765/dsh-context-window](https://github.com/xt765/dsh-context-window) — Manual context window selector & adaptive compaction guard plugin for DeepSeek Harness (上下文窗口手动配置与自适应压缩防失败守卫插件) · ⭐0
+- [xt765/dsh-context-window](https://github.com/xt765/dsh-context-window) 💤 — Manual context window selector & adaptive compaction guard plugin for DeepSeek Harness (上下文窗口手动配置与自适应压缩防失败守卫插件) · ⭐0
 - [xt765/dsh-milestone-guard](https://github.com/xt765/dsh-milestone-guard) 💤 — Milestone progress soft-enforcement guard plugin for DeepSeek Harness (阶段性结论软强制守卫插件) · ⭐0
 - [xtt-xt/dsh-custom-tool-studio](https://github.com/xtt-xt/dsh-custom-tool-studio) — DSH bundle plugin: author Python tools in the Web UI or through agent tools, register them as first-class DSH tools, gate dangerous runs thr · ⭐0
 - [XucroYuri/dsh-llm-oauth-ui](https://github.com/XucroYuri/dsh-llm-oauth-ui) 💤 — OAuth login status and future Web UI support for DeepSeek Harness. · ⭐0

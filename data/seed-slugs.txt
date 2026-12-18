@@ -2422,6 +2422,7 @@ JayYuen666/dsh-scrapling
 JayYuen666/dsh-session-rescue
 JayYuen666/dsh-zvec-grep
 JayZz210l/deepseek-harness-for-ide
+JayceHuang/dsh-hxm-bdmx
 Jayden-X-L/forkprobe
 Jaylor-Wang/dsh-awesome-agent-preset
 Jaylor-Wang/dsh-tool-antigravity
@@ -3785,6 +3786,7 @@ PangYiMing/dsh-screenshot-diff
 PaoMoXML/dsh-paste-names
 Pappet/dsh-tool-imagegen
 Paprikas/dsh-openrouter-voice
+ParsonByte/dsh-damping
 ParticleLight/dsh-all-usage
 ParticleLight/dsh-browser-plus
 PartinGQAQ/dsh-web-search-zhipu
@@ -4312,6 +4314,7 @@ SanYe-SanJiu/dsh-power-switch
 Sandyzzx/dsh-zcode-bridge
 Sanqi-normal/dsh-model-picker
 Sanqi-normal/dsh-webui-market-plugin
+Santoshs2000/reason-studios-reason-13-intro
 SanyaSS111/jarvis
 Saretheya/dsh-lantern
 Saretheya/dsh-settings-nav-order
@@ -5885,6 +5888,7 @@ andyfan1094/dsh-github
 andyfan1094/dsh-minimax-usage-pro
 andyfan1094/dsh-winrm
 ang-XWBWZ/Pwiki
+angel291592/dsh-myintent
 angel291592/dsh-submodel
 angelky7/dsh-browser-control
 angelky7/dsh-origin-bridge
@@ -6121,6 +6125,7 @@ bbskye5008/dsh-task-runner
 bbtnoctrl/dsh-naiwa
 bbtssama/dsh-webui-mobile
 bcdws/dsh-ssh-helper
+beacon-ai-labs/dsh-explore
 beancookie/awesome-dsh-plugin
 bearice/dsh-keep-awake
 beartackler/dsh-bridge
@@ -8074,6 +8079,7 @@ houyanchao/dsh-timeline
 howmp/dsh-pentest
 howpy/dragonfly_chatbot
 howtomakeaname/dsh-agent-session-import
+howtomakeaname/dsh-cua-turbo
 howtomakeaname/dsh-skydive
 hoyyang/dsh-agent-billing
 hoyyang/dsh-android-pane
@@ -9197,6 +9203,7 @@ lileikeji/dsh-auto-compact
 lileikeji/dsh-crosstalk
 lileikeji/dsh-super-injector
 lileilei2023/deepseek-harness-chat-ui
+lili-luo/dsh-plugin-bundle
 liliuCourier/dsh-chat-outline
 lilming123/dsh-api
 lilwhich/dsh-plugin-gather
@@ -12216,6 +12223,7 @@ weinibuliu/deepseek-harness-vsc-extension
 weiplwei/DeepSeek-chan-sleep-shutdown
 weirwei/dsh-logseq
 weishao2/tizhuang-agent-skills
+weishuyue/SkydiveKit
 weisiren000/dsh-remote-ssh-ops
 weisofns/dsh-print3d
 weisofns/dsh-security-guard
@@ -13058,6 +13066,7 @@ yi-yezhiqiu/dsh-prompt-market
 yicun0316/dsh-claude-slider
 yidao2000/dsh-local-background
 yidapan666-creator/dsh-gate
+yidasanqian/dsh-mac-intel-desktop
 yihefeikong-rgb/dsh-cc-haha-dream
 yihefeikong-rgb/dsh-cc-haha-memory
 yijiezhong/dsh-output-setting

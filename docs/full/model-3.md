@@ -1,7 +1,9 @@
-# Models & Providers — 1841 entries (part 3/3)
+# Models & Providers — 1843 entries (part 3/3)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [YanchenLu117/router-trio](https://github.com/YanchenLu117/router-trio) 💤 — Three task-routing agent presets for DeepSeek Harness (DSH): daily single-agent routing, single-agent maximum, and a self-evolving multi-age · ⭐0
+- [yang9582/workbuddy-connect](https://github.com/yang9582/workbuddy-connect) — 把 WorkBuddy / WorkBuddy AI 桌面模型接入 DeepSeek Harness（DSH）：输入框积分条、模型菜单倍率、上下文窗口默认取最大。 · ⭐0
 - [yangbobo2021/relay-dsh-plugin-terminal](https://github.com/yangbobo2021/relay-dsh-plugin-terminal) 💤 — Provider-neutral interactive terminal bottom-view plugin for DeepSeek Harness Workbench. · ⭐0
 - [yangfei222666-9/dsh-skill-multi-model-review](https://github.com/yangfei222666-9/dsh-skill-multi-model-review) 💤 — DSH skill: multi-model candidate review pipeline (GLM / Claude-CLI relay / Gemini / Codex) — zero-dependency, evidence-first · ⭐0
 - [YePpHa/dsh-web-search-kagi](https://github.com/YePpHa/dsh-web-search-kagi) 💤 — Kagi Search v1 provider for the DeepSeek Harness. · ⭐0
@@ -11,7 +13,7 @@
 - [YIYUJJ/qq-bot](https://github.com/YIYUJJ/qq-bot) — QQ 群拟人聊天机器人（DSH Cordis 插件）：直连 SnowLuma OneBot，进程内流式回复，适合想把回复速度放在第一位的人 · ⭐0
 - [Younthing/dsh-notebook](https://github.com/Younthing/dsh-notebook) — Open-source Jupyter notebook plugin for DeepSeek Harness with agent tools, Python kernels, and Web UI · ⭐0
 - [youxin484/model-rheostat-plugin](https://github.com/youxin484/model-rheostat-plugin) 💤 — DSH ??:? composer ??????(??????)??????????,??????????????? · ⭐0
-- [youyaemmm-pixel/dsh-custom-lists](https://github.com/youyaemmm-pixel/dsh-custom-lists) — 自定义列表：为 DeepSeek Harness 提供来源分类、分层模型导航及 Our Free Model 四类型目录。 · ⭐0
+- [youyaemmm-pixel/dsh-custom-lists](https://github.com/youyaemmm-pixel/dsh-custom-lists) 💤 — 自定义列表：为 DeepSeek Harness 提供来源分类、分层模型导航及 Our Free Model 四类型目录。 · ⭐0
 - [yue7ye/dsh-Context-Drawer](https://github.com/yue7ye/dsh-Context-Drawer) — DeepSeek Harness plugin with exactly one job: when the conversation context reaches a threshold (default 50%), move older messages into a fo · ⭐0
 - [yuluo554/dsh-prompt-polisher](https://github.com/yuluo554/dsh-prompt-polisher) — Composer prompt-polisher button plugin for DeepSeek Harness (dsh): one-click draft rewrite, style presets, dual model path, race protection · ⭐0
 - [Yur0918/dsh-sidepanel](https://github.com/Yur0918/dsh-sidepanel) — DSH right side panel: session artifacts view + side chat with model picker (auto-loads with the web profile) · ⭐0

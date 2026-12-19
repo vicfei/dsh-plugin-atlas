@@ -1571,6 +1571,7 @@ Ebony-Vinyl/EAC-Pack
 Ebony-Vinyl/EAC-design-world
 Ebony-Vinyl/EAC-skin-loader
 Ebony-Vinyl/dsh-our-free-model
+Ebony-Vinyl/ofm-extensions
 Echan1208/DeepSeek-Harness-Setup
 Echo-Cry/dsh-intel-pulse
 Ed-Marcavage/awesome-security-agent-harnesses
@@ -7766,6 +7767,7 @@ gsmqmwq1/dsh-skills-market
 gsnowdrift/dsh-archive-manager
 gst20060726/dsh-auto-translate
 gswenxue/dsh-egress-router
+gtt116/enikk
 gu040303-ai/dsh-prompt-enhancer
 guaidao2/dsh-lingeye
 guanosine-diphosphate/dsh-retry-policy-settings
@@ -9936,6 +9938,7 @@ mochi-fish/dsh-fish
 mocilukalbj/dsh-open-code-review
 modbusLV/dsh-academic-research-skills
 modelbus/deepseek-harness-pro
+modelgo/dsh-modelgo-provider
 modred522/dsh-manager
 moeform-re/dsh-review-md-preview
 mogragsigma/dsh-dual-host-plugin
@@ -11347,6 +11350,7 @@ snow-The/dsh-session-handoff
 snow930/dsh-self-upgrade
 snowfoxHQ/dsh-hmr
 snowowowo/dsh-manim-card
+so1lab/so1_dafeiyu
 soarGuo/dsh-auto-vision
 soarGuo/dsh-skin-lab
 soberkeen/dsh-vault

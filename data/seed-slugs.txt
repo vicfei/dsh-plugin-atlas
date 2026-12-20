@@ -2505,6 +2505,7 @@ JinYihang1011/dsh-plugins
 Jindom/dsh-bitwarden
 JingHao-Leon/dsh-alpha-desk
 JingMox/learner-preset
+JingYu-er/dsh-firmware
 JingYu-er/dsh-stm32
 JingbiaoMei/Tokdash
 JingkaiTang/dsh-client-ui-slingshot
@@ -3155,6 +3156,7 @@ Making-acid/dsh-approval-preflight
 Making-acid/dsh-plugin-comfyui
 Making-acid/dsh-synthv-studio
 Makk9609/dsh-find-viewer
+MaloneTalk/DataAgent
 Mandarin715/dsh-autostart
 Manfredss/deepseek-blue-tui
 MangMax/dsh-themes
@@ -3930,6 +3932,7 @@ Phocinae/dsh-context-verdict
 Phocinae/dsh-evidence
 Phocinae/dsh-phocinae
 Phoeky/dsh-refresh-plugin
+Phoeky/dsh-scnet-connect
 Phoeky/dsh-sensenova-pool
 PhysicalAI-0/dsh-paperforge
 Physicolor/dsh-design-resources
@@ -5499,6 +5502,7 @@ ZSeven-W/dsh-ios
 ZSeven-W/dsh-noema
 ZSeven-W/dsh-openpencil
 ZSeven-W/dsh-qa
+ZSeven-W/op-studio
 ZSeven-W/openpencil
 ZSeven-W/rish-app
 ZTCNO0NE/dsh-loom
@@ -13733,6 +13737,7 @@ zuorn/Tydora
 zuosus/dsh-decision-engine
 zuoyunlai/dsh-pet-plugin
 zuoyunlai/dsh-theme-palette
+zuoyunlai/dsh-zhuoer-theme
 zuoyunlai/lunheng-article-pipeline-dsh
 zuuky/dsh-omnifile
 zuwenyin/dsh-plugin-upgrader

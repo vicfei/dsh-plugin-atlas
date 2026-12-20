@@ -1,7 +1,8 @@
-# Tools & Integrations — 2310 entries (part 3/3)
+# Tools & Integrations — 2311 entries (part 3/3)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [Huang-zhishi/dsh-plugin-call-trace](https://github.com/Huang-zhishi/dsh-plugin-call-trace) 💤 — (no description) · ⭐0
 - [huanleyabo/dsh-selection-translate](https://github.com/huanleyabo/dsh-selection-translate) — dsh插件，用于直接对客户端内或网页内的文字划线翻译 · ⭐0
 - [hunyu-feng/dsh-video-digest](https://github.com/hunyu-feng/dsh-video-digest) — DSH plugin: turn a video link (Bilibili / YouTube / any page) into a transcript-backed summary, and say plainly what evidence it used. · ⭐0
 - [HYClub/dsh-ufo](https://github.com/HYClub/dsh-ufo) — 美国空军蓝皮书（1947–1969，12,618 起）、法国 GEIPAN 的三千余宗案卷、英国国防部 DEFE 24、巴西国家档案馆，以及 NUFORC 的十六万条民间目击——一个入口都调得到。 · ⭐0
@@ -208,7 +209,7 @@
 - [po-et/dsh-har-triage](https://github.com/po-et/dsh-har-triage) — Offline HAR diagnostics with minimal evidence for DeepSeek Harness · ⭐0
 - [potterlee369-prog/dsh-vscode-opener](https://github.com/potterlee369-prog/dsh-vscode-opener) 💤 — 在deepseek harness聊天框加入VS code和文件管理器按钮 · ⭐0
 - [prettyfox/dsh-selection-quote-auto](https://github.com/prettyfox/dsh-selection-quote-auto) — DeepSeek Harness plugin: select text in assistant messages to copy it and open an inline comment chip (fork of dsh-selection-quote) · ⭐0
-- [Pudge1996/dsh-task-feedback](https://github.com/Pudge1996/dsh-task-feedback) 💤 — (no description) · ⭐0
+- [Pudge1996/dsh-task-feedback](https://github.com/Pudge1996/dsh-task-feedback) — (no description) · ⭐0
 - [qianai05233/dsh-codex-preset](https://github.com/qianai05233/dsh-codex-preset) 💤 — Codex-mode agent preset for DSH: explore → plan → implement → verify → integrate · ⭐0
 - [qianTouchFish/dsh-deepseek-balance](https://github.com/qianTouchFish/dsh-deepseek-balance) 💤 — (no description) · ⭐0
 - [qincaizheng/betterdshlauncher](https://github.com/qincaizheng/betterdshlauncher) 💤 — (no description) · ⭐0
@@ -217,7 +218,7 @@
 - [qingying012/dsh-chinese-thinking](https://github.com/qingying012/dsh-chinese-thinking) — DeepSeek Harness plugin: tell every agent to reason in Simplified Chinese. · ⭐0
 - [qinu321/dsh-archive-viewer](https://github.com/qinu321/dsh-archive-viewer) — 已归档DSH（DeepSeek Harness）会话的只读查看器：不取消归档，就能浏览归档列表、阅读完整对话与工具调用。 · ⭐0
 - [qinu321/dsh-werewolf-dealer](https://github.com/qinu321/dsh-werewolf-dealer) — 多会话群聊 + 一夜狼人杀庄家 deepseek harness插件 · ⭐0
-- [qipengxiang/dsh-cc-switch-bridge](https://github.com/qipengxiang/dsh-cc-switch-bridge) — CC-Switch中配置的模型可以在dsh中使用 · ⭐0
+- [qipengxiang/dsh-cc-switch-bridge](https://github.com/qipengxiang/dsh-cc-switch-bridge) 💤 — CC-Switch中配置的模型可以在dsh中使用 · ⭐0
 - [qipengxiang/dsh-chat-actions](https://github.com/qipengxiang/dsh-chat-actions) — Hide, reorder or show each button under an assistant reply in DeepSeek Harness · ⭐0
 - [qipengxiang/dsh-enter-combination](https://github.com/qipengxiang/dsh-enter-combination) — Rebind the composer's send and newline keys in DeepSeek Harness — Enter sends, Cmd/Ctrl+Enter breaks the line by default. · ⭐0
 - [qipengxiang/dsh-message-quote](https://github.com/qipengxiang/dsh-message-quote) — (no description) · ⭐0
@@ -330,7 +331,7 @@
 - [topkie/dsh-lattice](https://github.com/topkie/dsh-lattice) — DeepSeek Harness 的本地记忆插件：把值得长期复用的知识写成带主题与关联的条目，之后按语义召回；数据存在本地 SQLite 库里，向量模型首次使用时下载，之后离线可用。 · ⭐0
 - [toustifer/dshplugin](https://github.com/toustifer/dshplugin) 💤 — (no description) · ⭐0
 - [tula-liuxin/dsh-conversation-companion](https://github.com/tula-liuxin/dsh-conversation-companion) — 给 DeepSeek Harness 加上下一句 Tab 补全与通俗摘要浮窗。Concise next-message suggestions and editable summaries. MIT. · ⭐0
-- [twinsant/qqbot-clawbot](https://github.com/twinsant/qqbot-clawbot) — QQ bot bridge plugin for DeepSeek Harness (QQ Open Platform WebSocket gateway) · ⭐0
+- [twinsant/qqbot-clawbot](https://github.com/twinsant/qqbot-clawbot) 💤 — QQ bot bridge plugin for DeepSeek Harness (QQ Open Platform WebSocket gateway) · ⭐0
 - [Typhoon-line/film-scan_epson](https://github.com/Typhoon-line/film-scan_epson) — 爱普生扫描仪 · 胶片扫描 · skill · 图文教程 · ⭐0
 - [uAcharGG/dsh-manager](https://github.com/uAcharGG/dsh-manager) 💤 — (no description) · ⭐0
 - [uckkk/dsh-api-contract](https://github.com/uckkk/dsh-api-contract) 💤 — 接口契约助手：解析 OpenAPI 3.x，生成 TypeScript/Python 类型化客户端并检测破坏性变更 · ⭐0
@@ -374,7 +375,7 @@
 - [wenhaolin-svg/dsh-background](https://github.com/wenhaolin-svg/dsh-background) — changing your background in dsh to your favourite picture~ · ⭐0
 - [wenliang9527/dsh-workspace](https://github.com/wenliang9527/dsh-workspace) — (no description) · ⭐0
 - [wfengq/dsh](https://github.com/wfengq/dsh) 💤 — (no description) · ⭐0
-- [WhatCannotBeSaid/dsh-disable-unofficial-plugins](https://github.com/WhatCannotBeSaid/dsh-disable-unofficial-plugins) — A "Disable unofficial plugins…" button for the DSH Plugins page: it opens a checklist of the unofficial plugins in the current direction (al · ⭐0
+- [WhatCannotBeSaid/dsh-disable-unofficial-plugins](https://github.com/WhatCannotBeSaid/dsh-disable-unofficial-plugins) 💤 — A "Disable unofficial plugins…" button for the DSH Plugins page: it opens a checklist of the unofficial plugins in the current direction (al · ⭐0
 - [Where227-arch/dsh-booth-search](https://github.com/Where227-arch/dsh-booth-search) — DSH plugin: search BOOTH for VRChat avatar assets, with a dedicated BOOTH page beside the conversation · ⭐0
 - [whiteS18/dsh-handoff-button](https://github.com/whiteS18/dsh-handoff-button) — (no description) · ⭐0
 - [whoiszzj/dsh-opencodego](https://github.com/whoiszzj/dsh-opencodego) 💤 — 在DSH中支持opencode支持GO订阅，包括模型获取以及能力设置、请求头自适应等 · ⭐0
@@ -414,7 +415,7 @@
 - [xindady/dsh-prompt-enhancer](https://github.com/xindady/dsh-prompt-enhancer) 💤 — One-click prompt enhancement plugin for DeepSeek Harness · ⭐0
 - [xinming-chenniang/dsh-longshot](https://github.com/xinming-chenniang/dsh-longshot) — DeepSeek Harness plugin: auto-split over-long screenshots into DSH-acceptable slices before prompt admission (no native deps, overlap betwee · ⭐0
 - [Xinyuan-Gao/xy-dsh](https://github.com/Xinyuan-Gao/xy-dsh) 💤 — A set of DeepSeek Harness plugins: an always-on-top agent lamp board (macOS) and a question navigator. · ⭐0
-- [xmmtr/dsh-better-right-click](https://github.com/xmmtr/dsh-better-right-click) — (no description) · ⭐0
+- [xmmtr/dsh-better-right-click](https://github.com/xmmtr/dsh-better-right-click) 💤 — (no description) · ⭐0
 - [xqtx9527/dsh-live-pricing](https://github.com/xqtx9527/dsh-live-pricing) 💤 — DeepSeek Harness 实时价格条：高峰/空闲时段、中国法定节假日、当前单价与会话花费 | Live pricing widget for DSH · ⭐0
 - [xsluck/dsh-vidgen-plugin](https://github.com/xsluck/dsh-vidgen-plugin) 💤 — (no description) · ⭐0
 - [xt765/dsh-message-edit](https://github.com/xt765/dsh-message-edit) — (no description) · ⭐0
@@ -468,11 +469,11 @@
 - [yuluofengsu/dsh-launcher](https://github.com/yuluofengsu/dsh-launcher) 💤 — DeepSeek Harness 一键启动/退出插件：隐藏启动服务+应用窗口+静默退出+内存防泄漏看门狗 · ⭐0
 - [yuna78/dsh-agent-tree](https://github.com/yuna78/dsh-agent-tree) — 一张常驻角落的迷你 agent 树：workspace → 对话 → subagent 实时状态 + 待办/定时 + 本机 claude/codex 进程 · ⭐0
 - [yuntaojinghong/dsh-balance-monitor](https://github.com/yuntaojinghong/dsh-balance-monitor) 💤 — DeepSeek Harness (DSH) API 余额监控插件：实时监控 DeepSeek API 余额，低于设定阈值时自动暂停任务并询问用户，支持一键跳转开放平台充值。 · ⭐0
-- [Yur0918/dsh-soul](https://github.com/Yur0918/dsh-soul) — (no description) · ⭐0
+- [Yur0918/dsh-soul](https://github.com/Yur0918/dsh-soul) 💤 — (no description) · ⭐0
 - [YurinKonstantin/dsh-deepseek-peak-badge](https://github.com/YurinKonstantin/dsh-deepseek-peak-badge) — DeepSeek Harness plugin: peak-pricing badge under the composer — red during DeepSeek peak hours, yellow 30 minutes before, green off-peak. · ⭐0
 - [YYK0402/dsh-siyuan-archive](https://github.com/YYK0402/dsh-siyuan-archive) — (no description) · ⭐0
 - [zachshi-ai/newmind](https://github.com/zachshi-ai/newmind) 💤 — 老思想 × 新智能 实验室：每门经典思想精确解决一个 AI 真实问题。#1 知止 zhizhi — DeepSeek Harness 的行为节制层（道德经 × Agent 可靠性） · ⭐0
-- [zangoose335/dsh-todo-assistant](https://github.com/zangoose335/dsh-todo-assistant) — DSH 插件：会话中记录待办，自动记录上下文中关于这个待办事项的关键内容，等需要处理时可在新会话中直接开始任务，无需从头调查也不用再次说明情况 · ⭐0
+- [zangoose335/dsh-todo-assistant](https://github.com/zangoose335/dsh-todo-assistant) 💤 — DSH 插件：会话中记录待办，自动记录上下文中关于这个待办事项的关键内容，等需要处理时可在新会话中直接开始任务，无需从头调查也不用再次说明情况 · ⭐0
 - [zaowanshangxian/deepseek-harness-plugins](https://github.com/zaowanshangxian/deepseek-harness-plugins) — DeepSeek Harness 插件集：可独立安装的 DSH 插件，一个插件一个文件夹（含「更多表情和颜文字」） · ⭐0
 - [Z-Asset/alpharsi](https://github.com/Z-Asset/alpharsi) 💤 — (no description) · ⭐0
 - [Z-Asset/ZA_data](https://github.com/Z-Asset/ZA_data) 💤 — ZA Research data stage — data discovery and quality assessment for asset pricing + ML/DL research. · ⭐0
@@ -498,12 +499,12 @@
 - [zhuziddl/my](https://github.com/zhuziddl/my) — (no description) · ⭐0
 - [zi7tian/dsh-keep-awake](https://github.com/zi7tian/dsh-keep-awake) — Keep the DeepSeek Harness host awake during active tasks with native power assertions. · ⭐0
 - [Zimeng-Luo/dsh-source-fold](https://github.com/Zimeng-Luo/dsh-source-fold) — 列表模型按照来源进行折叠，便于多个接入的时候切换不同来源的模型 · ⭐0
-- [zirscard/dsh-workpaper-gate](https://github.com/zirscard/dsh-workpaper-gate) — Workpaper completeness gate for DeepSeek Harness: one workpaper_gate tool that audits a valuation workpaper set for completeness - both the  · ⭐0
+- [zirscard/dsh-workpaper-gate](https://github.com/zirscard/dsh-workpaper-gate) 💤 — Workpaper completeness gate for DeepSeek Harness: one workpaper_gate tool that audits a valuation workpaper set for completeness - both the  · ⭐0
 - [Zlyraz/dsh-ballute](https://github.com/Zlyraz/dsh-ballute) 💤 — (no description) · ⭐0
 - [Zok66/dsh-recall](https://github.com/Zok66/dsh-recall) 💤 — dsh 撤回插件：只撤最后一条用户消息，对话与工作区文件一起回退 · ⭐0
 - [zrrrrrrr77/dsh-breather](https://github.com/zrrrrrrr77/dsh-breather) — breath in meet（pause） · ⭐0
 - [zrrrrrrr77/dsh-print-screen](https://github.com/zrrrrrrr77/dsh-print-screen) — ZR's wangzhan for dsh-print screen · ⭐0
-- [zsenpro/creating](https://github.com/zsenpro/creating) — (no description) · ⭐0
+- [zsenpro/creating](https://github.com/zsenpro/creating) 💤 — (no description) · ⭐0
 - [ztan4706/dsh-sensorium](https://github.com/ztan4706/dsh-sensorium) — (no description) · ⭐0
 - [ztan4706/dsh-whale-waker](https://github.com/ztan4706/dsh-whale-waker) — (no description) · ⭐0
 - [zuuky/dsh-omnifile](https://github.com/zuuky/dsh-omnifile) 💤 — (no description) · ⭐0

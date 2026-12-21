@@ -2,6 +2,7 @@
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [hu568/dsh-plugin-cluster-preset](https://github.com/hu568/dsh-plugin-cluster-preset) 💤 — DSH「集群模式」agent preset：主控智能体自主编排 5 个具名专家子智能体，附「智能体寿命论」阶段提示器 · ⭐0
 - [Huang-zhishi/dsh-plugin-call-trace](https://github.com/Huang-zhishi/dsh-plugin-call-trace) 💤 — (no description) · ⭐0
 - [huanleyabo/dsh-selection-translate](https://github.com/huanleyabo/dsh-selection-translate) — dsh插件，用于直接对客户端内或网页内的文字划线翻译 · ⭐0
 - [hunyu-feng/dsh-video-digest](https://github.com/hunyu-feng/dsh-video-digest) — DSH plugin: turn a video link (Bilibili / YouTube / any page) into a transcript-backed summary, and say plainly what evidence it used. · ⭐0
@@ -117,7 +118,6 @@
 - [lonelymoon87/dsh-vscode](https://github.com/lonelymoon87/dsh-vscode) 💤 — VS Code client for the DeepSeek Harness SDK runtime. · ⭐0
 - [Lorvaste/DSH-Project-Initialization](https://github.com/Lorvaste/DSH-Project-Initialization) 💤 — DSH 插件：项目初始化插件，通过结构化的整理编排，需求与要素确认，无论是项目刚起步还是准备维护，都有一个好的开始. · ⭐0
 - [LoveIrishCoffee/dsh-effort-ultra-skin](https://github.com/LoveIrishCoffee/dsh-effort-ultra-skin) 💤 — DSH 推理档位皮肤：把推理等级控件重绘成蓝紫渐变、带星点与流光的档位条 / Blue-violet Ultra skin for the DeepSeek Harness reasoning-tier control · ⭐0
-- [lovezi0/dsh-open-in-app-base](https://github.com/lovezi0/dsh-open-in-app-base) — dsh "Open In..."控件底座，提供一个开放的可由同类插件补充的插槽以解决原生"Open In..."缺少在某些软件中打开 · ⭐0
 - [lovstudio/dsh-better-restart](https://github.com/lovstudio/dsh-better-restart) 💤 — (no description) · ⭐0
 - [lovstudio/dsh-frontend-inspector](https://github.com/lovstudio/dsh-frontend-inspector) 💤 — (no description) · ⭐0
 - [ltl0312/my-dsh-plugins](https://github.com/ltl0312/my-dsh-plugins) — (no description) · ⭐0
@@ -175,8 +175,8 @@
 - [Mshir0/dsh-conda-workspace-env](https://github.com/Mshir0/dsh-conda-workspace-env) 💤 — Choose and persist a Conda environment per DeepSeek Harness workspace · ⭐0
 - [MSSZSD3925/dsh-toolkit](https://github.com/MSSZSD3925/dsh-toolkit) — DSH 小功能合集：QQ 远程驾驶、跨会话提问（含上下文守卫）、界面暂停按钮、重启 DSH 后自动续跑、贵时段纪律注入。插件详情页带五个运行期开关。 · ⭐0
 - [mu915275-cmd/dsh-boot-animation](https://github.com/mu915275-cmd/dsh-boot-animation) 💤 — (no description) · ⭐0
-- [Muzi1015/dsh-api-balance](https://github.com/Muzi1015/dsh-api-balance) — DeepSeek harness 内置余额显示 · ⭐0
-- [Nalleyer/dsh-enter-send](https://github.com/Nalleyer/dsh-enter-send) — dsh plugin: switch the chat composer between Enter-send and Ctrl+Enter-send from Settings → General. · ⭐0
+- [Muzi1015/dsh-api-balance](https://github.com/Muzi1015/dsh-api-balance) 💤 — DeepSeek harness 内置余额显示 · ⭐0
+- [Nalleyer/dsh-enter-send](https://github.com/Nalleyer/dsh-enter-send) 💤 — dsh plugin: switch the chat composer between Enter-send and Ctrl+Enter-send from Settings → General. · ⭐0
 - [nasvip/msf-skill](https://github.com/nasvip/msf-skill) 💤 — 面向外部 AI agent 的 MSF（MosDNS + Mihomo）运维技能包：健康检查、四类日志定位、fake-IP/TProxy/nftables 诊断、配置体检、主路由接入核查。遵循 Agent Skills 开放标准。非官方项目。 · ⭐0
 - [Nath-Vikky/dsh-fisher](https://github.com/Nath-Vikky/dsh-fisher) 💤 — 摸鱼海岸：面向 DeepSeek Harness 的轻操作钓鱼与收藏娱乐插件。 · ⭐0
 - [NattoCB/dsh-skill-indexer](https://github.com/NattoCB/dsh-skill-indexer) 💤 — DSH Cordis plugin: two-level (category + skill) recall index over all local SKILL.md files with intent routing (hit/low/miss fallback), read · ⭐0
@@ -208,7 +208,7 @@
 - [plasta2steel/dsh-xiaoheihe](https://github.com/plasta2steel/dsh-xiaoheihe) 💤 — (no description) · ⭐0
 - [po-et/dsh-har-triage](https://github.com/po-et/dsh-har-triage) — Offline HAR diagnostics with minimal evidence for DeepSeek Harness · ⭐0
 - [potterlee369-prog/dsh-vscode-opener](https://github.com/potterlee369-prog/dsh-vscode-opener) 💤 — 在deepseek harness聊天框加入VS code和文件管理器按钮 · ⭐0
-- [prettyfox/dsh-selection-quote-auto](https://github.com/prettyfox/dsh-selection-quote-auto) — DeepSeek Harness plugin: select text in assistant messages to copy it and open an inline comment chip (fork of dsh-selection-quote) · ⭐0
+- [prettyfox/dsh-selection-quote-auto](https://github.com/prettyfox/dsh-selection-quote-auto) 💤 — DeepSeek Harness plugin: select text in assistant messages to copy it and open an inline comment chip (fork of dsh-selection-quote) · ⭐0
 - [Pudge1996/dsh-task-feedback](https://github.com/Pudge1996/dsh-task-feedback) — (no description) · ⭐0
 - [qianai05233/dsh-codex-preset](https://github.com/qianai05233/dsh-codex-preset) 💤 — Codex-mode agent preset for DSH: explore → plan → implement → verify → integrate · ⭐0
 - [qianTouchFish/dsh-deepseek-balance](https://github.com/qianTouchFish/dsh-deepseek-balance) 💤 — (no description) · ⭐0
@@ -375,7 +375,7 @@
 - [wenhaolin-svg/dsh-background](https://github.com/wenhaolin-svg/dsh-background) — changing your background in dsh to your favourite picture~ · ⭐0
 - [wenliang9527/dsh-workspace](https://github.com/wenliang9527/dsh-workspace) — (no description) · ⭐0
 - [wfengq/dsh](https://github.com/wfengq/dsh) 💤 — (no description) · ⭐0
-- [WhatCannotBeSaid/dsh-disable-unofficial-plugins](https://github.com/WhatCannotBeSaid/dsh-disable-unofficial-plugins) 💤 — A "Disable unofficial plugins…" button for the DSH Plugins page: it opens a checklist of the unofficial plugins in the current direction (al · ⭐0
+- [WhatCannotBeSaid/dsh-disable-unofficial-plugins](https://github.com/WhatCannotBeSaid/dsh-disable-unofficial-plugins) — A "Disable unofficial plugins…" button for the DSH Plugins page: it opens a checklist of the unofficial plugins in the current direction (al · ⭐0
 - [Where227-arch/dsh-booth-search](https://github.com/Where227-arch/dsh-booth-search) — DSH plugin: search BOOTH for VRChat avatar assets, with a dedicated BOOTH page beside the conversation · ⭐0
 - [whiteS18/dsh-handoff-button](https://github.com/whiteS18/dsh-handoff-button) — (no description) · ⭐0
 - [whoiszzj/dsh-opencodego](https://github.com/whoiszzj/dsh-opencodego) 💤 — 在DSH中支持opencode支持GO订阅，包括模型获取以及能力设置、请求头自适应等 · ⭐0
@@ -435,7 +435,7 @@
 - [yang1604454533-netizen/dsh-ASD-100](https://github.com/yang1604454533-netizen/dsh-ASD-100) 💤 — Always-on ASD-STE100 Simplified Technical English output for DSH. Commands: /ste on, /ste off, /ste. · ⭐0
 - [yangdongzhen590/dsh-knj-extension-center](https://github.com/yangdongzhen590/dsh-knj-extension-center) — DSH ????:????????? zip ?????/??/?????????DSH skill center: browse by region, install from zip, manage enable/disable, uninstall, trash resto · ⭐0
 - [yangdongzhen590/dsh-knj-prompts](https://github.com/yangdongzhen590/dsh-knj-prompts) — DSH ???????:????? ? ????????????(?? {??}),???????Prompt-scenario picker for DeepSeek Harness. · ⭐0
-- [YangShen-SWE/dsh-plugin-chat-zoom](https://github.com/YangShen-SWE/dsh-plugin-chat-zoom) — DSH chat zoom plugin / DeepSeek Harness 聊天缩放插件 · ⭐0
+- [YangShen-SWE/dsh-plugin-chat-zoom](https://github.com/YangShen-SWE/dsh-plugin-chat-zoom) 💤 — DSH chat zoom plugin / DeepSeek Harness 聊天缩放插件 · ⭐0
 - [yangweigao/dsh-header-clock](https://github.com/yangweigao/dsh-header-clock) 💤 — DeepSeek Harness 头部时钟插件：页面顶部动态显示 YYYY年MM月DD日 星期X HH:MM:SS · ⭐0
 - [Yeelight/dsh-yeelight-smart-home](https://github.com/Yeelight/dsh-yeelight-smart-home) 💤 — (no description) · ⭐0
 - [yezitotempeace/dsh-tmp-cleaner](https://github.com/yezitotempeace/dsh-tmp-cleaner) 💤 — 保证 /tmp 清理守护进程常驻：进程内看门狗自动复活 + 兜底清理，附设置页（状态/配置/清理/演练） · ⭐0
@@ -498,7 +498,7 @@
 - [zhouxin121/project-cross-migration](https://github.com/zhouxin121/project-cross-migration) — Agent 项目资料跨框架迁移：五层备份还原（对话/记忆/人格/工具/环境），Claude Code·Codex·pi·OpenClaw 实测 1418 条零丢失，纯 Python 标准库，MIT · ⭐0
 - [zhuziddl/my](https://github.com/zhuziddl/my) — (no description) · ⭐0
 - [zi7tian/dsh-keep-awake](https://github.com/zi7tian/dsh-keep-awake) — Keep the DeepSeek Harness host awake during active tasks with native power assertions. · ⭐0
-- [Zimeng-Luo/dsh-source-fold](https://github.com/Zimeng-Luo/dsh-source-fold) — 列表模型按照来源进行折叠，便于多个接入的时候切换不同来源的模型 · ⭐0
+- [Zimeng-Luo/dsh-source-fold](https://github.com/Zimeng-Luo/dsh-source-fold) 💤 — 列表模型按照来源进行折叠，便于多个接入的时候切换不同来源的模型 · ⭐0
 - [zirscard/dsh-workpaper-gate](https://github.com/zirscard/dsh-workpaper-gate) 💤 — Workpaper completeness gate for DeepSeek Harness: one workpaper_gate tool that audits a valuation workpaper set for completeness - both the  · ⭐0
 - [Zlyraz/dsh-ballute](https://github.com/Zlyraz/dsh-ballute) 💤 — (no description) · ⭐0
 - [Zok66/dsh-recall](https://github.com/Zok66/dsh-recall) 💤 — dsh 撤回插件：只撤最后一条用户消息，对话与工作区文件一起回退 · ⭐0

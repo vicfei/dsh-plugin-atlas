@@ -1,7 +1,9 @@
-# Memory & Knowledge — 965 entries (part 2/2)
+# Memory & Knowledge — 966 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [Tangcuyu4/dsh-long-memory](https://github.com/Tangcuyu4/dsh-long-memory) 💤 — DSH 超长记忆包：跨会话长期记忆 + 长文切块检索 + 聊天记录提取精炼 + 上下文总结存档翻阅，纯 JS 混合检索零依赖 · ⭐0
+- [thezavtrak-a11y/dsh-session-tabs](https://github.com/thezavtrak-a11y/dsh-session-tabs) 💤 — DeepSeek Harness Web UI plugin: browser-style tabs for open Sessions - switch, close, reorder by drag, and tear a tab off into a separate wi · ⭐0
 - [Thyxqz/dsh-plugin-quick-invoke](https://github.com/Thyxqz/dsh-plugin-quick-invoke) 💤 — Quick plugin invocation for DeepSeek Harness: drag installed plugin names into the prompt at the drop point, pin a draggable rail in the rig · ⭐0
 - [tianhao8687/dsh-memoryos](https://github.com/tianhao8687/dsh-memoryos) 💤 — Evidence-first long-term project memory for DeepSeek Harness (DSH), powered by MemoryOS. · ⭐0
 - [Tommy00748/dsh-self-evolution](https://github.com/Tommy00748/dsh-self-evolution) 💤 — Self-evolution for DeepSeek Harness: bounded self-managed memory, an automatic per-turn review that refines skills instead of duplicating th · ⭐0
@@ -19,7 +21,7 @@
 - [vv5v5/dsh-memory-archive](https://github.com/vv5v5/dsh-memory-archive) 💤 — Session memory archive + prompt viewer for DeepSeek Harness: read back what compaction folded away, inspect the prompt each turn actually se · ⭐0
 - [wafernm-crypto/dsh-memory-library](https://github.com/wafernm-crypto/dsh-memory-library) — (no description) · ⭐0
 - [WANGJINSHAN-11/memory_mcp](https://github.com/WANGJINSHAN-11/memory_mcp) — 一个通用的全局记忆的mcp插件 · ⭐0
-- [wangtheme-coder/dsh-dragon-control](https://github.com/wangtheme-coder/dsh-dragon-control) — Windows x64 only: self-contained DOM/CDP browser and UI Automation control for DSH Desktop. · ⭐0
+- [wangtheme-coder/dsh-dragon-control](https://github.com/wangtheme-coder/dsh-dragon-control) 💤 — Windows x64 only: self-contained DOM/CDP browser and UI Automation control for DSH Desktop. · ⭐0
 - [warmwine/dsh-memoryleak](https://github.com/warmwine/dsh-memoryleak) 💤 — 基于dsh的知识库和待办管理工具 · ⭐0
 - [whding110/dsh-dev-progress-memory](https://github.com/whding110/dsh-dev-progress-memory) 💤 — (no description) · ⭐0
 - [whiteS18/dsh-terminal-button](https://github.com/whiteS18/dsh-terminal-button) — Embedded terminal plugin for DeepSeek Harness. · ⭐0
@@ -45,7 +47,7 @@
 - [yangfei222666-9/memory-auditor](https://github.com/yangfei222666-9/memory-auditor) 💤 — Zero-dependency AI memory auditor: flags overclaims, evidence-free completion claims, and duplicate rules. Candidates, not verdicts. · ⭐0
 - [yanghongqiang3/dsh-plugin-market-selfhosted](https://github.com/yanghongqiang3/dsh-plugin-market-selfhosted) — A self-hosted, internal DSH plugin marketplace supporting plugin publishing, discovery, distribution, access control, and plugin recall/retr · ⭐0
 - [yangsong608/dsh-session-handoff](https://github.com/yangsong608/dsh-session-handoff) — DSH 会话接力插件：提交按钮旁一键总结会话、固化记忆、生成交接文档并在新会话继续 | DeepSeek Harness session-handoff plugin · ⭐0
-- [yangzhenyu0817/dsh-settings-drag](https://github.com/yangzhenyu0817/dsh-settings-drag) — (no description) · ⭐0
+- [yangzhenyu0817/dsh-settings-drag](https://github.com/yangzhenyu0817/dsh-settings-drag) 💤 — (no description) · ⭐0
 - [yaqiangsun/dsh-plugin-search](https://github.com/yaqiangsun/dsh-plugin-search) — Search DSH plugins on the npm registry by a name fragment and install them from the Plugins page. · ⭐0
 - [yayuqianhuang/dsh-video-to-knowledge](https://github.com/yayuqianhuang/dsh-video-to-knowledge) — (no description) · ⭐0
 - [yesterday06/dsh-brain](https://github.com/yesterday06/dsh-brain) — DeepSeek Harness 记忆插件：四层记忆、按需检索注入、自动接续与任务封存；目录和卡片格式兼容 sage-mem，可直接接管现有记忆库。 · ⭐0
@@ -61,7 +63,6 @@
 - [zhaoguoqiang-hub/dsh-soul-engine](https://github.com/zhaoguoqiang-hub/dsh-soul-engine) 💤 — 可审计的明文 Markdown 记忆账本插件（DSH / DeepSeek Harness）：14 个 soul_* 工具 + 轮首账本注入 + 零 token 自维护 + 心跳唤醒 · ⭐0
 - [ZhaoZiyangShaanxi/dsh-server-monitor](https://github.com/ZhaoZiyangShaanxi/dsh-server-monitor) — In-DSH server monitor: memory, load, disk and per-container usage, cache purge and container restarts, plus an embedded noVNC QQ client for  · ⭐0
 - [zhengjy01/dsh-zsxq](https://github.com/zhengjy01/dsh-zsxq) 💤 — Knowledge Planet (zsxq) integration for DeepSeek Harness · ⭐0
-- [zirscard/dsh-ocr](https://github.com/zirscard/dsh-ocr) — General-purpose document scanner for DeepSeek Harness (domain-agnostic): one doc_ocr tool turns PDFs/images into structured content — per-pa · ⭐0
 - [zirscard/dsh-principles-audit](https://github.com/zirscard/dsh-principles-audit) — Principle-library auditor for DeepSeek Harness: one principles_audit tool that checks a principle library for principle_id collisions, legac · ⭐0
 - [zirscard/dsh-taskboard-epic](https://github.com/zirscard/dsh-taskboard-epic) 💤 — Epic panel for DeepSeek Harness: a client-side plugin that stacks the epic cards of a dsh-taskboard project in their epic:children order and · ⭐0
 - [Zok66/dsh-facts](https://github.com/Zok66/dsh-facts) 💤 — dsh 时间感知记忆：用 SQLite 存带时间戳的事实，set 自动失效旧值，按时间过滤查询，注册为工具供 agent 主动读写，并把当前有效事实注入未来会话上下文 · ⭐0

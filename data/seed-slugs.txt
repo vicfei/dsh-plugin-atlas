@@ -3067,6 +3067,7 @@ LuminariSoftwares/tool-guardian
 Luminet-LT/dsh-inapp-chat
 Luminousyyh/skill-wb-exec
 Lumonote/lumo-harness
+Lunat0c/Dsh-Purge-Optimized
 Lunatic029/dsh-clash-proxy
 Luokaikai1/dsh-local-first-router
 Lushdawn/dsh-effort-dial
@@ -6784,6 +6785,7 @@ cv-superding/dsh-deepseek-web-login
 cwbcheng/dsh-knowledge-graph
 cwjechw98-lang/jev-gates
 cwqXXX/dsh-mnemo
+cwycwy31/plugin-usage-monitor
 cxdyun/dsh-skills-marketplace
 cxin21/dsh-comfyui-chenxin
 cxkctrl24-lgtm/dsh-purge-021
@@ -7104,6 +7106,7 @@ dragonsummer1/dsh-watermark-remover
 dravelin/kb-automation
 draysen-yau/session-handoff
 dream-num/dsh-univer-office
+dream-num/officelab
 dream-num/univer-workspace
 dream12347/dsh-session-manager
 dreamfarer-space/deepseek-harness-intelligent-ui
@@ -7571,6 +7574,7 @@ fortran2005/dsh-baipiao-shigege
 foryourhealth111-pixel/Vibe-Skills
 fotor-ai/dsh-fotor-plugin
 fourzkw/dsh-drawai
+fourzkw/dsh-realvoice
 fpm0312/dsh-auto-compact
 fqsklm/dsh-balance-chart
 framecy/dsh-ssh-shell
@@ -7972,6 +7976,7 @@ hellowind777/helloagents
 helloworld010234/dsh-fluid-chat-width
 helloworld1631/dsh-volcengine-usage
 helo060228/dsh-chat-search
+hemu996/smart-ppt-designer
 henlii/dsh-plugins
 hennysky/dsh-notch
 henrikdukefoss/dsh-standardcompute
@@ -8579,6 +8584,7 @@ jingchangzhao-gif/error-knowledge-base
 jingleboat/dsh-session-cleaner-host
 jinguanghai/deepseek-harness-forge-plugins
 jingyi0605/Codingns4DSH
+jingyi0605/dsh-more-agents
 jingyingruodi/dsh-headless-display
 jingyunstudio/jingyun-dsh
 jingzhao-l/iterate-plugin
@@ -12313,6 +12319,7 @@ wiiwings1988/dsh-agent-bridge
 wikkd/dsh-remote-access-web
 wild-River2016/dsh-canvas-xiaohe
 wild-River2016/xiaohe-canvas-dsh
+wildcrane-ai/wildcrane
 wilianyichen/dsh-deepseek-web
 wilianyichen/dsh-official-vision
 william-jin-cmu/cetus

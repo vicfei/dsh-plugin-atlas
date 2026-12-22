@@ -475,6 +475,7 @@
 86cloudyun-afk/dsh-gungnir
 86cloudyun-afk/dsh-imperator
 873360545/dsh-auto-shutdown
+8cheh/dsh-medit
 8kugames/dsh-zed-acp
 9087/dsh-diff-approval
 929nz6jshw-spec/DeepSeekHarness
@@ -4748,6 +4749,7 @@ Thedeergod666/dsh-musage
 Theflippy978/dsh-auto-rename
 Theflowyears/dsh-arknights-theme
 Thhoho/reSanity
+ThinkFlowLab/OpenDirector
 ThinkForge-core/dsh-upgrade-tools
 ThinkofRain1213/deepseek-harness-wallet-patched
 ThinkofRain1213/dsh-project-groups
@@ -6222,6 +6224,7 @@ bingbinggod369/dsh-skill-ballistic-simulation
 bingfengaaaaa/dsh-jj-vcs
 bingoogolapple/bga-dsh-workbench
 bingzhu44-blip/brutal-monkey
+binkljinokef/rea
 binsarjr/dsh-codex-media
 biociao/dsh-mcp-beecount
 biociao/dsh-science

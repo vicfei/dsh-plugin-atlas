@@ -1,4 +1,4 @@
-# Security & Permissions — 1178 entries (part 2/2)
+# Security & Permissions — 1179 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
@@ -105,7 +105,7 @@
 - [LuminariSoftwares/stack-guardian](https://github.com/LuminariSoftwares/stack-guardian) — 14 checks, one command, graded findings. A health doctor for a home AI stack: Ollama, NVIDIA GPUs, tailnet. · ⭐0
 - [luwenjiede/dsh-vaultx](https://github.com/luwenjiede/dsh-vaultx) — VaultX — DSH 终极密码箱：scrypt+AES-256-GCM 信封加密 × $DSH_* shellEnv 带外注入（密钥永不进模型上下文）× 锁定态 fail-open × 哈希链审计。融合 dsh-vault 与 dsh-key-panel 之长、修两者之短。 · ⭐0
 - [LWLAymh/dsh-edit-guardian](https://github.com/LWLAymh/dsh-edit-guardian) 💤 — (no description) · ⭐0
-- [M1r0er/dsh-inkvault](https://github.com/M1r0er/dsh-inkvault) — DeepSeek Harness 的 Obsidian 桥接插件：知识库 + 记忆库双功能，目录显式选择 · ⭐0
+- [M1r0er/dsh-inkvault](https://github.com/M1r0er/dsh-inkvault) 💤 — DeepSeek Harness 的 Obsidian 桥接插件：知识库 + 记忆库双功能，目录显式选择 · ⭐0
 - [M4rkzzz/dsh-cpa](https://github.com/M4rkzzz/dsh-cpa) — DSH settings, ChatGPT OAuth and model sync for a local CLIProxyAPI · ⭐0
 - [mafeis/dsh-image-guard](https://github.com/mafeis/dsh-image-guard) 💤 — DSH plugin: trims historical images to the provider image budget before sending, learns the image cap from HTTP 400 responses, and retries w · ⭐0
 - [MagicTangOps/dsh-insurance-advisor](https://github.com/MagicTangOps/dsh-insurance-advisor) — Insurance advisor agent preset for DeepSeek Harness: suitability matching, policy ledger and sales-recording checks for individual agents (个 · ⭐0
@@ -158,12 +158,12 @@
 - [ruanhaodong-tt/dsh-security-guard](https://github.com/ruanhaodong-tt/dsh-security-guard) 💤 — DSH runtime security guard plugin - loader import confinement, HTTP Host header validation (QVD-2026-52631/57410). AI-assisted. · ⭐0
 - [rugose-learnedprofession58/pi-dsh](https://github.com/rugose-learnedprofession58/pi-dsh) 💤 — Build a crash-consistent Pi coding-agent runtime with durable sessions, causal history, and approval-gated tool mounting. · ⭐0
 - [RUI-debug769/dsh-dotclaude](https://github.com/RUI-debug769/dsh-dotclaude) 💤 — Run a Claude Code project's .claude/ assets inside DeepSeek Harness: project slash commands with argument expansion, and permissions.deny en · ⭐0
-- [runseal-labs/dsh-tool-runseal](https://github.com/runseal-labs/dsh-tool-runseal) — RunSeal 沙箱插件：为 dsh 提供 OS 原生策略执行边界（Windows/macOS/Linux） | RunSeal sandbox provider for DeepSeek Harness — OS-native policy-enforced command e · ⭐0
+- [runseal-labs/dsh-tool-runseal](https://github.com/runseal-labs/dsh-tool-runseal) 💤 — RunSeal 沙箱插件：为 dsh 提供 OS 原生策略执行边界（Windows/macOS/Linux） | RunSeal sandbox provider for DeepSeek Harness — OS-native policy-enforced command e · ⭐0
 - [RyensX/dsh-remote-gateway](https://github.com/RyensX/dsh-remote-gateway) 💤 — 提供安全的反向代理，使DeepSeek Harness可以远程访问，随时随地和AI对话。/ Provides a secure reverse proxy, enabling DeepSeek Harness to be accessed remotely and to conv · ⭐0
 - [RyeSama/dsh-plugin-guard](https://github.com/RyeSama/dsh-plugin-guard) 💤 — Security governance and admission layer for DSH plugins: one-command scan, dsh.permissions spec, trust index, runtime audit adapter. · ⭐0
 - [sadnessXU/dsh-pet-game-guard](https://github.com/sadnessXU/dsh-pet-game-guard) — Hide dsh-pet while gaming (Windows) · ⭐0
 - [saichao/dsh-clickhouse](https://github.com/saichao/dsh-clickhouse) — ClickHouse query tools for DSH / DeepSeek Harness: schema exploration plus guarded read-only SQL. 带只读护栏的 ClickHouse 数据问答插件，零运行时依赖。 · ⭐0
-- [sanshanya/dsh-dot-mcp](https://github.com/sanshanya/dsh-dot-mcp) — MCP bridge that exposes DeepSeek Harness (DSH) sessions, native goals, approvals and results to an MCP client over the official protocol: 21 · ⭐0
+- [sanshanya/dsh-dot-mcp](https://github.com/sanshanya/dsh-dot-mcp) — MCP bridge for DeepSeek Harness sessions, native goals, approvals, event history and results. 13 core tools, 15 on full, plus optional works · ⭐0
 - [SeasonTemple/dsh-decision-gate](https://github.com/SeasonTemple/dsh-decision-gate) 💤 — A decision gate for DSH — ask five questions before every shell command, then allow, ask, or deny. · ⭐0
 - [secretLjp/dsh-weave](https://github.com/secretLjp/dsh-weave) 💤 — Harness-native conversation branches and explicit semantic harvests for DeepSeek Harness · ⭐0
 - [secretxuan/oh-my-dsh](https://github.com/secretxuan/oh-my-dsh) 💤 — Agent Teams for DeepSeek Harness with native-vision Windows computer-use · ⭐0
@@ -249,6 +249,7 @@
 - [xt765/dsh-milestone-guard](https://github.com/xt765/dsh-milestone-guard) 💤 — Milestone progress soft-enforcement guard plugin for DeepSeek Harness (阶段性结论软强制守卫插件) · ⭐0
 - [xtt-xt/dsh-custom-tool-studio](https://github.com/xtt-xt/dsh-custom-tool-studio) — DSH bundle plugin: author Python tools in the Web UI or through agent tools, register them as first-class DSH tools, gate dangerous runs thr · ⭐0
 - [XucroYuri/dsh-llm-oauth-ui](https://github.com/XucroYuri/dsh-llm-oauth-ui) 💤 — OAuth login status and future Web UI support for DeepSeek Harness. · ⭐0
+- [Xxsttb/dsh-model-endpoint](https://github.com/Xxsttb/dsh-model-endpoint) — DeepSeek Harness plugin: exposes the model you selected in chat (or in Settings) through a standalone OpenAI-compatible HTTP API, reachable  · ⭐0
 - [xychendave/dsh-hardware-guard](https://github.com/xychendave/dsh-hardware-guard) 💤 — Safety and audit guard for physical hardware tools in DeepSeek Harness · ⭐0
 - [yangbobo2021/relay-dsh-plugin-monitor-author](https://github.com/yangbobo2021/relay-dsh-plugin-monitor-author) 💤 — DSH Skill for discovering and safely authoring Relay Monitor Bundles. · ⭐0
 - [yangdongzhen590/dsh-knj-session-management](https://github.com/yangdongzhen590/dsh-knj-session-management) — Session management for DeepSeek Harness: archive/restore/delete persisted sessions, per-workspace retention policy and a size governance pan · ⭐0

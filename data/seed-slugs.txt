@@ -8049,6 +8049,7 @@ hj9178/dsh-throwtomatoes-plugin
 hjj345/dsh-sm-context-piano
 hjj345/dsh-sm-version-display
 hjthjt4210/dsh-selection-tools
+hjxcloud-tech/dsh-harness
 hkkz9522/dsh-session-manager
 hlxstc-create/challenge-project-methodology
 hmlyx/dsh-memory
@@ -9677,6 +9678,7 @@ lzqzm/dsh-magical-lowcode-project
 lzqzm/dsh-project-panel
 lzszq/dsh-scholar
 lzx-Bill/dsh-plugins
+lzx6133-cloud-all/dsh-skydive-win
 lzxcs/lag-trace-pro
 lzy-like/dsh-acps-adapter
 lzyyzznl/dsh-prompt-tuner

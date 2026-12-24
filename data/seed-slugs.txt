@@ -2821,6 +2821,7 @@ LX2000WASD/dsh-web-plugin-manager
 LXFLGH/dsh-deepseek-relay
 LZ-jun/dsh-balance-usage
 Lab-sku/dsh-mingmu
+Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g
 Lacquervii/smooth-cursor
 Lain-in-coding/dsh-grok-search
 LambProgrammer/dsh-desktop-zero
@@ -3246,6 +3247,7 @@ Meredith2328/dsh-sticky-note
 MerkurevSergei/dsh-notion-oauth-ui
 MerkyorLynn/dsh-live-compact
 MerlinShieh/AgentMemHub
+Mervesaputra/plugin-alliance-ampeg-svt-vr
 Merziller/dsh-video-workbench
 MeshTok/dsh-plugin-yuantoutao
 Meteor-system/dsh-codegraph
@@ -3452,6 +3454,7 @@ MuXue927/whaledesk
 Mungbean-Cake/dsh-plugin-whale-fenggu
 MurasakiIzumi/dsh-quake-alert
 MurasakiIzumi/dsh-ticker-jp
+Muratmartins56/plugin-alliance-brainworx-bx-console-ssl-4000-e
 Muredsa/dsh-benchup
 MurrayJoe/dsh-urge-risk-light
 MutaLucem/dsh-plugin-integration
@@ -5796,6 +5799,7 @@ ai-yukin/dsh-0-tools
 ai4paper/ipaper
 aijunjiang/dsh-remote-ssh
 ailiasdesu/dsh-session-manager
+aishaa2345/2caudio-breeze-2
 aispin-dev/llm-as-a-Verifier-dsh
 aitcmhk-web/DSH-bot
 aiworkskills/dsh-wechat-article
@@ -5823,6 +5827,7 @@ alanzhao0128/dsh-memory-lite
 alaxrpg/dsh-llm-approve-for-me
 alaxrpg/dsh-vision-bridge
 albertgranados/dsh-run-environment
+albertot49/plugin-alliance-vertigo-vsc-2
 alccs/dsh-visual-intelligence-engine
 alchaincyf/huashu-design
 alchaincyf/huashu-excel
@@ -5895,6 +5900,7 @@ andyfan1094/dsh-feishu
 andyfan1094/dsh-github
 andyfan1094/dsh-minimax-usage-pro
 andyfan1094/dsh-winrm
+anfreshman/dsh-skydive
 ang-XWBWZ/Pwiki
 angel291592/dsh-myintent
 angel291592/dsh-submodel
@@ -6280,6 +6286,7 @@ bochen2029-pixel/dsh-donut
 boe1900/owndsh
 boheastill/phone-eye
 bonerush/dsh-obsidian-mem
+bonganichavez19/plugin-alliance-vertigo-vsm-3
 boogoo619/dsh-focus-overlay
 boogoo619/dsh-noteboard
 boomzikazita/dsh-memory
@@ -6691,6 +6698,7 @@ cocofhu/skillhub
 codeMonkey-Pine/dsh-wallpaper
 codeadeel/dsh-browser
 codebam/dsh-opensandbox
+codefastbuild2000/plugin-alliance-ampeg-svt-3-pro
 codeh007/mtmdsh
 codel6i/dsh-shell-switch
 codelogickeep/deepseek-harness-plugin
@@ -7543,6 +7551,7 @@ flow2dream/dsh-msg-rewind
 flowers-59f/dsh-petpal
 flowfire/dsh-plugin-agent-groups
 floydc-sz/dsh-serial-debugger
+flufy3d/MemKernel
 fly233338/dsh-overleaf
 fly3366/dsh-o11y-plugin
 flycucu/dsh-icon-changer
@@ -7595,6 +7604,7 @@ frederico-kluser/dsh-worktree-jump
 freehul/sgme
 freestylefly/awesome-gpt-image-2
 freestylefly/wesight
+freeworkswolf/plugin-alliance-brainworx-bx-console-focusrite-sc
 frisk325/dsh-rice-mode
 frostming/dsh-hongguo
 frozo-ai/dsh-worlds
@@ -7867,6 +7877,7 @@ haiting202-web/jiufeng-invest
 haiziyao/dsh-vision-mix
 hajimimaodie8/DSH-Session-Sync
 hakulat2023/dsh-session-delete
+halldivya/plugin-alliance-brainworx-bx-oberhausen
 hanbernate/dsh-save-button
 hancao97/hanai-investment-dsh
 hanelalo/browser-bridge
@@ -8172,6 +8183,7 @@ huasheng33991/dsh-power-button
 huashenglian/dsh-livechat
 huashenglian/dsh-omni-workstation
 huaweicloud/huaweicloud-devkit
+huawolf/news-agent
 huaxiren6/DSH-EmailReader
 huaxiren6/DSH-QrPairing
 huaxiren6/DSH-SmsWebhook
@@ -9285,6 +9297,7 @@ lire1131/dsh-undo
 lire1131/dsh-undo-plugin
 lire1131/dsh-undo-savepoint
 lirenjie95/IamChinese
+liromanov2002/agent-e
 lirui1024k/dsh-browser-ops
 liruohrh/agent-usages
 lishLRF/dsh-plugin-onekey
@@ -9496,6 +9509,7 @@ loopx-project/loopx
 lordqyxz/dsh-development
 lordqyxz/dsh-tool-search
 lordraiden/dsh-9router-web-search
+lori-luo137/plugin-alliance-maag-eq4
 lornwolf/dsh-claude-subscription
 lory69060/cn-intel-board
 lory69060/cn-intel-mcp-dsh
@@ -9861,6 +9875,7 @@ miaomiao636/dsh-message-navigator
 miaonuo-lingran/dsh-story-party
 mic1on/dsh-read
 micellince/dsh-long-novel-workbench
+micha3l8/agent-os
 michaelcode-wang/dsh-wecom
 michaelfeng/dsh-conversation-history
 micln/dsh-mcp-autoload
@@ -9875,6 +9890,7 @@ mike-lee0120/dsh-cost-dashboard
 mike-sl-ig/dsh-agent-bridge
 miketako3/dsh-fracture
 mikey-666/dsh-zen-spoof
+mikhailfreitas05/plugin-alliance-brainworx-bx-console-amek-9099
 miku00039-01/dsh-whale-pet
 miku05231/dsh-provider-quote
 mikufan39/dsh-mikufan
@@ -10392,6 +10408,7 @@ omdsh-plugins/omdsh-desktop
 omdsh-plugins/omdsh-editor
 omdsh-plugins/omdsh-shortcuts
 omicverse/dsh-omicos
+omkartei98/fabfilter-pro-ds
 omni-/containerize-dsh
 omnimux-ai/omnimux-client
 omoinoki/dsh-sekaisync-connect
@@ -10670,6 +10687,7 @@ pureexe/dsh-mobile-topbar
 pureexe/dsh-vision-3090-fix
 pureexe/dsh-windows-remote-ssh
 purezhi/dsh-plugin-pando
+putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs
 pwh19920920/deepseek-desktop
 pwping/moyu_games
 pycjava/dsh-desktop
@@ -10911,6 +10929,7 @@ renjiegod/dsh-godbot
 renjiegod/godbot
 renpengfei1027/dsh-web-notify
 rentaoyan0628-collab/dsh-bili-danmaku-lite
+repogreybear1994/plugin-alliance-brainworx-bx-digital-v3
 researchrepo-backup/dsh-countup-pomodoro
 reshuibuduo/tmcra-plugin-deepseek-harness
 residenthiago2011/DSH-Tool-Router

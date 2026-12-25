@@ -1201,6 +1201,7 @@ Chaos-Paradox/dsh-web-search-searxng
 Charles950311/dsh-plugin-hub
 CharlotteN7/dsh-dlp
 CharlotteN7/dsh-ocsf-forwarder
+ChatCut-Inc/agent-plugin
 Che-Year/dsh-pet-lulu
 Che-Year/dsh-unidoc
 CheeseFox259/dsh-better-composer
@@ -3794,6 +3795,7 @@ PangYiMing/dsh-screenshot-diff
 PaoMoXML/dsh-paste-names
 Pappet/dsh-tool-imagegen
 Paprikas/dsh-openrouter-voice
+ParsonByte/DSH-DamPing
 ParsonByte/dsh-damping
 ParticleLight/dsh-all-usage
 ParticleLight/dsh-browser-plus
@@ -4063,6 +4065,7 @@ QuestMeet/questmeet-skill
 Quinn2006/dsh-guise
 Qulierm/dsh-macos-settings-shortcut
 Qulierm/orbital-agents
+QuoteMem/QuoteMem
 QvShui/dsh-llm-qwen
 R-LEI2536/dsh-more-agent-presets
 R-roker315/dsh-Alist-

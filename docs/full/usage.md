@@ -1,9 +1,9 @@
-# Cost & Usage — 88 entries (part 1/1)
+# Cost & Usage — 89 entries (part 1/1)
 
 > live data · full category export · [back to atlas](../../README.md)
 
-- [Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp) — Read-only MCP servers & price comparison for 51 RU/CN stores (123 tools, 6 prompts, 53 skills, keyless) | MCP-серверы и сравнение цен по 51  · ⭐259
-- [1015677515/dsh-cyberegg](https://github.com/1015677515/dsh-cyberegg) — Cyber Egg（赛博鸡蛋查询）— 一个面板看完全部白嫖积分与每日签到。只做查询 + 手动签到：无登录界面、不保存凭据、不自动签到 · ⭐54
+- [Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp) — Read-only MCP servers & price comparison for 51 RU/CN stores (123 tools, 6 prompts, 53 skills, keyless) | MCP-серверы и сравнение цен по 51  · ⭐260
+- [1015677515/dsh-cyberegg](https://github.com/1015677515/dsh-cyberegg) — Cyber Egg（赛博鸡蛋查询）— 一个面板看完全部白嫖积分与每日签到。只做查询 + 手动签到：无登录界面、不保存凭据、不自动签到 · ⭐55
 - [Phant0Meow/dsh-meow-cachebilling](https://github.com/Phant0Meow/dsh-meow-cachebilling) — 一个能帮你省钱的插件！缓存其实比你想象的贵！换窗口可以省缓存钱，但换窗口有顾虑，或许你懒得重新描述项目和规则，或者你还需要那个上下文。所以这个插件，就是为了告诉你，当前轮，纯粹上下文缓存的部分，到底花了你多少钱。这样你才心里有个底，判断什么时候该换窗口。 在dsh-plugin标 · ⭐51
 - [Cassius0924/dsh-usage-dashboard](https://github.com/Cassius0924/dsh-usage-dashboard) — DeepSeek 额度与用量仪表盘 — DSH (DeepSeek Harness) 动态 Cordis 插件 · ⭐14
 - [Xenia0922/dsh-opencode-go-usage](https://github.com/Xenia0922/dsh-opencode-go-usage) 💤 — DeepSeek Harness 插件:OpenCode Go 用量与花费悬浮仪表盘(配额、逐请求成本、模型/来源分布) · ⭐11
@@ -53,7 +53,7 @@
 - [mapan0424/deepseek-harness-insights](https://github.com/mapan0424/deepseek-harness-insights) 💤 — Unofficial Usage Insights plugin for DeepSeek Harness · ⭐1
 - [misakimiku2/dsh-cost-display](https://github.com/misakimiku2/dsh-cost-display) 💤 — DeepSeek Harness 成本显示插件 · ⭐1
 - [mouse33333/dsh-quota-monitor](https://github.com/mouse33333/dsh-quota-monitor) 💤 — 对DSH里的OpenCode的Go套餐，以及DeepSeek官方API的额度监控 · ⭐1
-- [nrenvo/dsh-turn-trace](https://github.com/nrenvo/dsh-turn-trace) — Per-step, per-turn cost ledger for DeepSeek Harness — a Turns tab that prices every step. · ⭐1
+- [nrenvo/dsh-turn-trace](https://github.com/nrenvo/dsh-turn-trace) 💤 — Per-step, per-turn cost ledger for DeepSeek Harness — a Turns tab that prices every step. · ⭐1
 - [Polar-Lighter/dsh-cost-meter](https://github.com/Polar-Lighter/dsh-cost-meter) 💤 — (no description) · ⭐1
 - [rayzhu1109/dsh-balance](https://github.com/rayzhu1109/dsh-balance) 💤 — balance record & usage tracking · ⭐1
 - [seeseeczl/dsh-sym](https://github.com/seeseeczl/dsh-sym) — 给 DeepSeek Harness 接的共生体（dsh-sym）：实时会话花费（人民币，按厂商/模型与峰谷时段折算）、每轮费用、账户余额、峰谷时段标记，以及把任一回复作为上下文引用的 @ 按钮。名字取自 symbiote —— 附着在宿主上、持续长出能力，功能不限于计费。 · ⭐1
@@ -81,6 +81,7 @@
 - [Lyoko-Jeremie/dsh-plugin-usage-insights](https://github.com/Lyoko-Jeremie/dsh-plugin-usage-insights) — (no description) · ⭐0
 - [MarJose123/dsh-simple-usage-info](https://github.com/MarJose123/dsh-simple-usage-info) — DeepSeek Harness plugin: your DeepSeek API balance and the current peak/off-peak billing window, below the message input. · ⭐0
 - [MaximFedorovtoo/dsh-plugins](https://github.com/MaximFedorovtoo/dsh-plugins) — Four DeepSeek Harness plugins: API spend per project, screenshots as input, Russian localization and Codex import. · ⭐0
+- [Missher12/Missher-DSH-Usage-Statistics](https://github.com/Missher12/Missher-DSH-Usage-Statistics) — 使用统计 · 展示会话用量、活跃时段与常用功能。支持 DSH 0.3.0-rc.4。Intel Mac 实测，在隔离宿主中刷新已缓存的 128 个会话统计，耗时减少 41.2%。 · ⭐0
 - [MoyunLee/deepseek-ai-dsh-api-cost](https://github.com/MoyunLee/deepseek-ai-dsh-api-cost) 💤 — DSH生态的DeepSeek API费用监控插件 · ⭐0
 - [Nixz0824/dsh-usage-stats-plus](https://github.com/Nixz0824/dsh-usage-stats-plus) 💤 — DSH 用量与余额面板增强版：官方余额实时拉取、逐事件精确计价、全渠道消耗估算、Codex 风格活动时间轴（Fork of dsh-usage-stats, MIT） · ⭐0
 - [pythoner1984/dsh-plugin-openai-quota](https://github.com/pythoner1984/dsh-plugin-openai-quota) — A one-line quota notice for DeepSeek Harness: DeepSeek balance, ChatGPT/Codex rate-limit windows and reset cards. · ⭐0

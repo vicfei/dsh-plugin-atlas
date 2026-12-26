@@ -14,7 +14,7 @@
 - [Smith-yue/harness-plugin](https://github.com/Smith-yue/harness-plugin) 💤 — harness-plugin · ⭐1
 - [SnowNightt/dsh-token-activity](https://github.com/SnowNightt/dsh-token-activity) 💤 — 用于展示最近365天的每日Token使用热力图，悬停任意日期查看当天使用过的全部模型及其Token用量。 · ⭐1
 - [solstice621/dsh-plugin-projectless](https://github.com/solstice621/dsh-plugin-projectless) — DeepSeek Harness chats without selecting a project, with a persistent directory for each session. · ⭐1
-- [StarterMonk/dsh-adhd-session-mode](https://github.com/StarterMonk/dsh-adhd-session-mode) 💤 — DeepSeek Harness plugin converted from ayghri/i-have-adhd: ADHD-friendly output shaping that takes effect in a single session, never globall · ⭐1
+- [StarterMonk/dsh-adhd-session-mode](https://github.com/StarterMonk/dsh-adhd-session-mode) — DeepSeek Harness plugin converted from ayghri/i-have-adhd: ADHD-friendly output shaping that takes effect in a single session, never globall · ⭐1
 - [Sttrevens/dsh-cost-meter](https://github.com/Sttrevens/dsh-cost-meter) 💤 — dsh plugin: per-turn USD cost badge in the Web UI (session total + per-message footer, hover breakdown) from token usage x a configurable pr · ⭐1
 - [Stylelinzzz/dsh-chat-history](https://github.com/Stylelinzzz/dsh-chat-history) 💤 — Chat history TOC for DeepSeek Harness: a History conversation view tab listing user messages with auto-paging and click-to-jump back into th · ⭐1
 - [sumingwang233/dsh-auto-title](https://github.com/sumingwang233/dsh-auto-title) — Automatic session titles for DeepSeek Harness: names a session from the first prompt plus the first assistant reply instead of truncating th · ⭐1
@@ -114,7 +114,7 @@
 - [1834395550/dsh-session-tabs](https://github.com/1834395550/dsh-session-tabs) — 浏览器式顶部标签栏：一个标签 = 一个会话，按项目折叠分组。Browser-style Session tabs for the DeepSeek Harness (DSH) Web GUI. · ⭐0
 - [2008924/dsh-progress-viz](https://github.com/2008924/dsh-progress-viz) 💤 — Real-time stage & ETA dashboard for DeepSeek Harness (dsh) from session event stream | dsh 任务进度可视化：会话事件流实时阶段+ETA 看板 · ⭐0
 - [240xu/dsh-session-lazy-view](https://github.com/240xu/dsh-session-lazy-view) — DSH web plugin: read-only lazy session viewer — lists sessions (stat-only) and peeks at the last N zstd frames without full decompression. 会 · ⭐0
-- [3082838272n-max/dsh-mailbox](https://github.com/3082838272n-max/dsh-mailbox) — Mailbox for DeepSeek Harness: sessions pass letters through a folder, plus an hourly randomized scheduler that wakes a session on its own. · ⭐0
+- [3082838272n-max/dsh-mailbox](https://github.com/3082838272n-max/dsh-mailbox) 💤 — Mailbox for DeepSeek Harness: sessions pass letters through a folder, plus an hourly randomized scheduler that wakes a session on its own. · ⭐0
 - [439436269-ctrl/dsh-session-path](https://github.com/439436269-ctrl/dsh-session-path) — DeepSeek Harness plugin: copy a session's log path (and an agent-readable handoff) so another session can read it and continue the work. · ⭐0
 - [4478sc/DSH_CostLive](https://github.com/4478sc/DSH_CostLive) — Real-time cost dashboard for DeepSeek Harness sessions: CNY and USD kept side by side, OpenCode billed from the official console, per-sessio · ⭐0
 - [7bder/dsh-plugin-orchd](https://github.com/7bder/dsh-plugin-orchd) — Read-only orchd panel for the DSH right sidebar: task board, dependency graph, ideas and review timeline for the session's project. · DSH 右侧 · ⭐0
@@ -153,7 +153,7 @@
 - [BJ1919810/dsh-session-mail](https://github.com/BJ1919810/dsh-session-mail) — Cross-session messaging for DeepSeek Harness: one session's agent sends a message to another session's agent. · ⭐0
 - [Boris-boomer/dsh-token-optima](https://github.com/Boris-boomer/dsh-token-optima) — Token attribution & cache ROI diagnostics for DSH · ⭐0
 - [BOWLUNA/dsh-multi-instance](https://github.com/BOWLUNA/dsh-multi-instance) 💤 — DSH 多开桌面客户端：把 dsh web 装进原生 webview 窗口，按 URL 接入多个实例 —— 本机、WSL2、或服务器上的远程 DSH 都能接。多窗口自由排布与缩放，多实例之间互不干扰，每格独立浏览器会话。｜Desktop client and webview sh · ⭐0
-- [Branwen050/dsh-pencil](https://github.com/Branwen050/dsh-pencil) — 消息编辑铅笔：编辑助手回复并从该回合分叉出新版本会话 / Edit assistant replies by forking a new session version · ⭐0
+- [Branwen050/dsh-pencil](https://github.com/Branwen050/dsh-pencil) 💤 — 消息编辑铅笔：编辑助手回复并从该回合分叉出新版本会话 / Edit assistant replies by forking a new session version · ⭐0
 - [bvbhu/dsh-quilt-compact](https://github.com/bvbhu/dsh-quilt-compact) — 替代 DSH 默认的 compaction-basic：用指定的模型压缩对话内容，按需分块摘要再合并。 · ⭐0
 - [bvcvb/dsh-baize-session](https://github.com/bvcvb/dsh-baize-session) 💤 — Pick messages out of dsh sessions and relocate them into another conversation — a new one in any workspace, or an existing open one. Baize. · ⭐0
 - [CAOGGL/dsh-port-token](https://github.com/CAOGGL/dsh-port-token) 💤 — DeepSeek Harness plugin: a bottom-right badge showing the listen port and remote-access token of this instance; the key rotates into a close · ⭐0
@@ -164,7 +164,7 @@
 - [CHENJIAMIAN/dsh-session-switch](https://github.com/CHENJIAMIAN/dsh-session-switch) — DSH 桌面版 Ctrl+Tab：在当前会话和上一个会话之间来回切 / Toggle between the current and previous DSH session with Ctrl+Tab · ⭐0
 - [CHENKEYI-MAKER/dsh-team-reporter](https://github.com/CHENKEYI-MAKER/dsh-team-reporter) 💤 — DSH plugin: reports local token usage to a team dashboard you run yourself. · ⭐0
 - [CHIANGANGSTER/dsh-session-window](https://github.com/CHIANGANGSTER/dsh-session-window) 💤 — (no description) · ⭐0
-- [chou109/dsh-msgrail](https://github.com/chou109/dsh-msgrail) 💤 — MsgRail（消息轨道） —— DeepSeek Harness 的窄消息轨道插件：在对话左侧，为每条你发送的消息显示一根细横线。悬停看预览、点击即跳转，更早消息自动加载；全量历史、实时更新、中英双语。 MsgRail is a narrow message rail for  · ⭐0
+- [chou109/dsh-msgrail](https://github.com/chou109/dsh-msgrail) — MsgRail（消息轨道） —— DeepSeek Harness 的窄消息轨道插件：在对话左侧，为每条你发送的消息显示一根细横线。悬停看预览、点击即跳转，更早消息自动加载；全量历史、实时更新、中英双语。 MsgRail is a narrow message rail for  · ⭐0
 - [ChuanTianML/dsh-local-share](https://github.com/ChuanTianML/dsh-local-share) — Local, privacy-first Markdown and self-contained HTML sharing for DeepSeek Harness sessions · ⭐0
 - [chuxindd/dsh-context-enhancement](https://github.com/chuxindd/dsh-context-enhancement) 💤 — 适用于 DeepSeek Harness 的单会话上下文增强工具，力求化解会话在触发 /compact 上下文压缩后损失信息过多，导致前后表现“判若两人”的技术困境。 · ⭐0
 - [cn-zhangpeng/dsh-shanhai-stats](https://github.com/cn-zhangpeng/dsh-shanhai-stats) — 山海系列 DeepSeek Harness 用量统计插件：总量徽章、每日走势、GitHub 风格热力图、按模型/提供商分组明细 · ⭐0
@@ -184,15 +184,15 @@
 - [Denis-Tang/dsh-agent-board](https://github.com/Denis-Tang/dsh-agent-board) 💤 — Live two-column card board of the current session's main and sub agents in the DeepSeek Harness right sidebar (independent fork of agent-tre · ⭐0
 - [dgy970516/dsh-status-turbo](https://github.com/dgy970516/dsh-status-turbo) 💤 — DSH(DeepSeek Harness) 状态条：在输入框上方一行显示当前阶段、本阶段耗时、本步 token 与无进展告警，纯日志投影驱动，不轮询宿主。 · ⭐0
 - [DimitriLIAN/dsh-archive-viewer](https://github.com/DimitriLIAN/dsh-archive-viewer) 💤 — List and restore archived sessions from the DeepSeek Harness Web settings · ⭐0
-- [dingchenhui0618-arch/dsh-den](https://github.com/dingchenhui0618-arch/dsh-den) — A 7x24 resident personal assistant for DeepSeek Harness: human-bound standing autonomy, self-wake across restarts, expiry-aware notices that · ⭐0
-- [dingchenhui0618-arch/dsh-signal-pet](https://github.com/dingchenhui0618-arch/dsh-signal-pet) — A status pet for DeepSeek Harness: reacts to the real session event stream (thinking, tool calls, errors, long-job completion) and doubles a · ⭐0
+- [dingchenhui0618-arch/dsh-den](https://github.com/dingchenhui0618-arch/dsh-den) 💤 — A 7x24 resident personal assistant for DeepSeek Harness: human-bound standing autonomy, self-wake across restarts, expiry-aware notices that · ⭐0
+- [dingchenhui0618-arch/dsh-signal-pet](https://github.com/dingchenhui0618-arch/dsh-signal-pet) 💤 — A status pet for DeepSeek Harness: reacts to the real session event stream (thinking, tool calls, errors, long-job completion) and doubles a · ⭐0
 - [dingyi580/dsh-conversation-rail](https://github.com/dingyi580/dsh-conversation-rail) — Session minimap for DSH Web — one bar per turn, hover to preview, click to jump · DSH 会话小地图：一根杠一轮对话，悬停预览，点击跳转 · ⭐0
 - [disyli/dsh-tool-call-stats](https://github.com/disyli/dsh-tool-call-stats) 💤 — DeepSeek Harness plugin: per-process tool-call statistics (not token usage) — tool_stats tool with call counts, error counts, avg durations · ⭐0
 - [dmz2922990/dsh-thinkmeter](https://github.com/dmz2922990/dsh-thinkmeter) 💤 — DeepSeek Harness（DSH）客户端插件：将聊天视图中流式的 Think 思考预览替换为 实时 Token 数量显示。 · ⭐0
 - [dongasai/dsh_compact_queue](https://github.com/dongasai/dsh_compact_queue) — (no description) · ⭐0
 - [dongasai/running-sessions-float](https://github.com/dongasai/running-sessions-float) — (no description) · ⭐0
 - [dongfangxy/dsh-open-project](https://github.com/dongfangxy/dsh-open-project) 💤 — Explorer context-menu entry that opens a folder as a DSH project, with a switch in DSH settings · ⭐0
-- [DQS-PUBLIC/dsh-price-chip](https://github.com/DQS-PUBLIC/dsh-price-chip) — Sidebar price/balance chip for DeepSeek Harness: peak or off-peak period, per-million-token prices, account balance and today's spend. · ⭐0
+- [DQS-PUBLIC/dsh-price-chip](https://github.com/DQS-PUBLIC/dsh-price-chip) 💤 — Sidebar price/balance chip for DeepSeek Harness: peak or off-peak period, per-million-token prices, account balance and today's spend. · ⭐0
 - [draysen-yau/session-handoff](https://github.com/draysen-yau/session-handoff) 💤 — Help your next AI chat pick up where this one left off with a portable skill that writes clear session handoff notes. · ⭐0
 - [dreamtao2199/dsh-colors](https://github.com/dreamtao2199/dsh-colors) 💤 — DeepSeek Harness theme plugin: 22 light-only palettes (Pantone / Chinese traditional / Morandi) and 14 composable surface effects, plus twel · ⭐0
 - [DSH-Raising-Plan/dsh-context-budget](https://github.com/DSH-Raising-Plan/dsh-context-budget) — DeepSeek Harness 上下文预算插件：保留人设，按轮丢掉最旧对话 · ⭐0
@@ -204,7 +204,7 @@
 - [easerlee/dsh-session-shift](https://github.com/easerlee/dsh-session-shift) — DSH 插件：上下文压力到阈值时，把当前工作交接给一个新会话（文件式交接包 + handoff_now 工具 + HTTP 接口）。 · ⭐0
 - [EIGHTfs/dsh-session-migrate](https://github.com/EIGHTfs/dsh-session-migrate) 💤 — (no description) · ⭐0
 - [Elefseus/dsh-default-workspace](https://github.com/Elefseus/dsh-default-workspace) — Inspect, repair, and relocate DeepSeek Harness's default Workspace without a restart — the folder DSH otherwise pins to <Documents> (the sys · ⭐0
-- [elk-9527/dsh-auto-archive](https://github.com/elk-9527/dsh-auto-archive) — Automatically archive idle DSH conversations after a configurable number of days and clear the expired projection cache of archived sessions · ⭐0
+- [elk-9527/dsh-auto-archive](https://github.com/elk-9527/dsh-auto-archive) 💤 — Automatically archive idle DSH conversations after a configurable number of days and clear the expired projection cache of archived sessions · ⭐0
 - [errolleefin/dsh-tide-badge](https://github.com/errolleefin/dsh-tide-badge) — DSH 峰谷计费药丸的修改版：本次对话花费改为按会话 token 用量 × 官方价目表（方案 A）。基于 xiangrikuibaize/dsh-tide-badge v0.2.3。 · ⭐0
 - [esketids/dsh-forget-session-en](https://github.com/esketids/dsh-forget-session-en) 💤 — English fork of dsh-forget-session — a two-step Forget session action for DeepSeek Harness · ⭐0
 - [EuphonXD/dsh-billing-chip](https://github.com/EuphonXD/dsh-billing-chip) 💤 — DSH 插件：右下角纯文字计费牌，特色是实时估算本轮花费（订阅输出流按字符折 token） · ⭐0
@@ -232,7 +232,7 @@
 - [haotian-lu-prog/dsh-archived-sessions-manager](https://github.com/haotian-lu-prog/dsh-archived-sessions-manager) 💤 — DSH 已归档会话管理器：插件 + RPC/端到端工具 · ⭐0
 - [haruri03/dsh-todo-ledger](https://github.com/haruri03/dsh-todo-ledger) — todo-ledger for DeepSeek Harness: persistent task state, 12 native tools, and cross-session context in a repo-local _todo/ directory. · ⭐0
 - [Harzva/dsh-restart-autoresume](https://github.com/Harzva/dsh-restart-autoresume) 💤 — Safe DSH restart coordination and durable top-level session autoresume · ⭐0
-- [hbgdjb/dsh-mimo-quota](https://github.com/hbgdjb/dsh-mimo-quota) 💤 — MIMO Quota Panel —— DeepSeek Harness 的模型额度面板：会话日志逐调用自动记账，一屏展示 Token 用量、消费金额、请求次数、趋势波形、模型构成，支持按模型/粒度/时间范围/项目·对话统计切换，内置可编辑定价与 DeepSeek 峰谷价自动套算 · ⭐0
+- [hbgdjb/dsh-mimo-quota](https://github.com/hbgdjb/dsh-mimo-quota) — MIMO Quota Panel —— DeepSeek Harness 的模型额度面板：会话日志逐调用自动记账，一屏展示 Token 用量、消费金额、请求次数、趋势波形、模型构成，支持按模型/粒度/时间范围/项目·对话统计切换，内置可编辑定价与 DeepSeek 峰谷价自动套算 · ⭐0
 - [hejiahang0001-oss/dsh-desktop](https://github.com/hejiahang0001-oss/dsh-desktop) 💤 — Unofficial Windows desktop host for DeepSeek Harness — native workspaces, persistent sessions, agent controls, and safe diff review. · ⭐0
 - [henrytian1998/dsh-doctor](https://github.com/henrytian1998/dsh-doctor) 💤 — DeepSeek Harness 诊断插件：把 home、进程、端口、大 session、版本问题收成一份可粘贴的报告。不替代 Desktop / TUI。 · ⭐0
 - [HerTa-st/dsh-balance-card](https://github.com/HerTa-st/dsh-balance-card) 💤 — DSH 余额与用量浮层卡片：点图片从左侧滑出 / 再点缩回 + 点击回弹动画 · 官方余额 + 本地会话 token 三段计价估算 · ⭐0
@@ -269,7 +269,7 @@
 - [jameswatt139240-crypto/dsh-ATLAS](https://github.com/jameswatt139240-crypto/dsh-ATLAS) — Unified @ mentions for the DeepSeek Harness web GUI — files, folders, skills, past chats, plugins, and @git. Line ranges, paths outside the  · ⭐0
 - [jan0107/dsh-compact-window](https://github.com/jan0107/dsh-compact-window) 💤 — Small-window mode for the DSH NEXT desktop app (Windows). DSH NEXT 桌面窗口变成置顶的便签式小窗。 · ⭐0
 - [jaywedgeworth22/codecaps](https://github.com/jaywedgeworth22/codecaps) — See AI subscription quotas, pacing, reset times, and local usage history on Mac and iPhone. · ⭐0
-- [jessicacui99/dsh-plugin-token-cost](https://github.com/jessicacui99/dsh-plugin-token-cost) — Live token spend for the current DSH session, priced with your profile's table and shown beside the composer. · ⭐0
+- [jessicacui99/dsh-plugin-token-cost](https://github.com/jessicacui99/dsh-plugin-token-cost) 💤 — Live token spend for the current DSH session, priced with your profile's table and shown beside the composer. · ⭐0
 - [JexLau/dsh-plugin-session-bus](https://github.com/JexLau/dsh-plugin-session-bus) 💤 — Direct session-to-session messaging for DeepSeek Harness: auto-discovered peers, agent-initiated collaboration, unread coalescing. No rooms, · ⭐0
 - [JiangHuai24/dsh-agent-sync](https://github.com/JiangHuai24/dsh-agent-sync) — Mirror WorkBuddy, ZCode, Codex and other coding agents sessions into DeepSeek Harness as live tasks, one workspace per application. · ⭐0
 - [JianGuo396/dsh-control-bar](https://github.com/JianGuo396/dsh-control-bar) 💤 — 屏幕顶部「正在操控」进度条 + DeepSeek 峰谷守门：模型操作你电脑时看得见进度，大额 token 操作只在峰时问你 · ⭐0
@@ -304,7 +304,7 @@
 - [Lanzgale/dsh-repo-browser](https://github.com/Lanzgale/dsh-repo-browser) — Repository Browser plugin for DeepSeek Harness — right-side GitHub repo list (stars / forks / topics / last push) with local grouping folder · ⭐0
 - [Lan-zk/dsh-at-mention](https://github.com/Lan-zk/dsh-at-mention) 💤 — @-mention context references for DeepSeek Harness: workspace file search and cross-session references from the web composer. · ⭐0
 - [LastTrainKing/deepseek-harness-batch-executor](https://github.com/LastTrainKing/deepseek-harness-batch-executor) — DeepSeek Harness 高效执行 Skill：确定性操作合并为单次脚本执行，反馈压缩为摘要并按需深读，本地核验结果，及时停止无效重试。 · ⭐0
-- [LeeeWM/dsh-session-toast](https://github.com/LeeeWM/dsh-session-toast) — Windows 11 toast notification when a DeepSeek Harness session turn finishes, with focus-aware suppression. Install as dsh-session-toast. · ⭐0
+- [LeeeWM/dsh-session-toast](https://github.com/LeeeWM/dsh-session-toast) 💤 — Windows 11 toast notification when a DeepSeek Harness session turn finishes, with focus-aware suppression. Install as dsh-session-toast. · ⭐0
 - [leemax1688/dsh-kimetsu-theme](https://github.com/leemax1688/dsh-kimetsu-theme) — Kimetsu no Yaiba (Demon Slayer) skin for the DeepSeek Harness Web UI: token-layer palette, rotating wallpapers, flame band. 鬼灭之刃 DSH 主题插件 · ⭐0
 - [lengduan/dsh-usage-stats](https://github.com/lengduan/dsh-usage-stats) 💤 — DeepSeek Harness 用量统计插件：本地 SQLite 账本，按天 / 服务商 / 模型统计 token 用量 · ⭐0
 - [leoainc-ops/dsh-history-keeper](https://github.com/leoainc-ops/dsh-history-keeper) — Encrypted, verifiable history keeper for DeepSeek Harness: snapshot, verify and restore your DSH sessions. No git, no external binaries. · ⭐0

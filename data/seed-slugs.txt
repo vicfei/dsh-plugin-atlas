@@ -1431,6 +1431,7 @@ Ddamage/dsh-shunshun-wallpaper
 DeLightor/dsh-depguard
 DeZhou123/dsh-free-model
 DeZhou123/dsh-model-orchestrator
+DeadInternetStudios/100x-engineer-skill
 Deanyu148/dsh-balance-inquiry
 Deanyu148/dsh-import-newapi
 DearMrChai/dsh-plugin-task-notify
@@ -3926,6 +3927,7 @@ PerryLink/dsh-warranty-calc
 PerryLink/dsh-wechat
 PerryLink/jevcore
 PerseusNana7mi/dsh-model-kit
+PersistentJZH/dsh-cobot
 PersistentJZH/dsh-memory-bond
 PetCT/dsh-plugin-marketplace
 PeterBon/dsh-hooks
@@ -9063,6 +9065,7 @@ lediemquynh/dsh-ai-question-chime
 lee259/dsh-workbench
 leechen298/Code2Skill
 leeclouddragon/dsh-all-in
+leekinbun/dsh-launcher
 leemax1688/dsh-kimetsu-theme
 leenkcool/Blue-Whale-Harness
 leetom314/dsh-delivery-ledger
@@ -11476,6 +11479,7 @@ sryimnoob123/dsh-web-search-ollama
 ssamurias/dsh-fish
 sssueason/dsh-pwsh-progress
 stadeummwt/dsh-supreme
+stadrape/dsh-my-message-outline
 staff-os/dsh-dify
 stakeswky/awesome-dsh
 stansz/dsh-git

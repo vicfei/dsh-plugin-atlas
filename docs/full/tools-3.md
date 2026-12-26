@@ -1,15 +1,14 @@
-# Tools & Integrations — 2311 entries (part 3/3)
+# Tools & Integrations — 2310 entries (part 3/3)
 
 > live data · full category export · [back to atlas](../../README.md)
 
-- [hpyperry/dsh-ref-lib](https://github.com/hpyperry/dsh-ref-lib) 💤 — deepseek-harness 参考库插件 · ⭐0
 - [hrygo/dsh-ptc-tool-search](https://github.com/hrygo/dsh-ptc-tool-search) 💤 — Progressive tool discovery for DeepSeek Harness PTC using the official scoped registry · ⭐0
 - [HsgtLgt/dsh-plugin-screenshot](https://github.com/HsgtLgt/dsh-plugin-screenshot) — 面向模型的「截图」工具插件（DeepSeek Harness，Windows 宿主）。 注册一个 screenshot 工具，让会话里的 AI 能真正「看见」并展示你的屏幕。 · ⭐0
 - [hu568/dsh-plugin-cluster-preset](https://github.com/hu568/dsh-plugin-cluster-preset) 💤 — DSH「集群模式」agent preset：主控智能体自主编排 5 个具名专家子智能体，附「智能体寿命论」阶段提示器 · ⭐0
 - [Huang-zhishi/dsh-plugin-call-trace](https://github.com/Huang-zhishi/dsh-plugin-call-trace) 💤 — (no description) · ⭐0
 - [huanleyabo/dsh-selection-translate](https://github.com/huanleyabo/dsh-selection-translate) — dsh插件，用于直接对客户端内或网页内的文字划线翻译 · ⭐0
 - [hunyu-feng/dsh-video-digest](https://github.com/hunyu-feng/dsh-video-digest) 💤 — DSH plugin: turn a video link (Bilibili / YouTube / any page) into a transcript-backed summary, and say plainly what evidence it used. · ⭐0
-- [HYClub/dsh-ufo](https://github.com/HYClub/dsh-ufo) — 美国空军蓝皮书（1947–1969，12,618 起）、法国 GEIPAN 的三千余宗案卷、英国国防部 DEFE 24、巴西国家档案馆，以及 NUFORC 的十六万条民间目击——一个入口都调得到。 · ⭐0
+- [HYClub/dsh-ufo](https://github.com/HYClub/dsh-ufo) 💤 — 美国空军蓝皮书（1947–1969，12,618 起）、法国 GEIPAN 的三千余宗案卷、英国国防部 DEFE 24、巴西国家档案馆，以及 NUFORC 的十六万条民间目击——一个入口都调得到。 · ⭐0
 - [hyyhf/mindgarden](https://github.com/hyyhf/mindgarden) 💤 — a deepseek harness plugin · ⭐0
 - [hzys7/dsh-prompt-expander](https://github.com/hzys7/dsh-prompt-expander) — (no description) · ⭐0
 - [iamcuteclaw/codex-save-dsh](https://github.com/iamcuteclaw/codex-save-dsh) 💤 — A watchdog for a local agent host: bring the host back, raise the agent back, and only then call a second agent. · ⭐0
@@ -69,7 +68,7 @@
 - [kw12121212/writing-anything](https://github.com/kw12121212/writing-anything) — wa-cli + DSH/ZCode 写作工作区插件 — DeepSeek Harness (DSH) 与 ZCode plugin、面向 Agent 的 AI 写作 CLI · ⭐0
 - [L050110/dsh-vx-workbench](https://github.com/L050110/dsh-vx-workbench) 💤 — Visual X-Space workbench for DeepSeek Harness: signature-based CAD import repair, parameterised factory layouts, self-maintaining skill ledg · ⭐0
 - [laa1991/dsh-health](https://github.com/laa1991/dsh-health) 💤 — Declarative health readout for DSH: declare where to read, what counts as healthy, and which verdict each reading maps to. Read-only. · ⭐0
-- [Latrell233/dsh-cetacea-preset](https://github.com/Latrell233/dsh-cetacea-preset) — DSH-IM 陪伴聊天 Agent 预设：鲸鱼娘 · 小汐。短句、活泼、傲娇甜；私聊黏人、群聊收着点；fail-closed 只认主人，名字/称呼/甜度/长度可配置。 · ⭐0
+- [Latrell233/dsh-cetacea-preset](https://github.com/Latrell233/dsh-cetacea-preset) 💤 — DSH-IM 陪伴聊天 Agent 预设：鲸鱼娘 · 小汐。短句、活泼、傲娇甜；私聊黏人、群聊收着点；fail-closed 只认主人，名字/称呼/甜度/长度可配置。 · ⭐0
 - [lctfwyt/dsh-liuyao](https://github.com/lctfwyt/dsh-liuyao) — Six-Line Divination (liuyao) for DeepSeek Harness — one-click casting, eight-palace najia chart, AI interpretation, chart card and case arch · ⭐0
 - [Ledas-as/-deep-seek-harness](https://github.com/Ledas-as/-deep-seek-harness) — deep seek harness · ⭐0
 - [lediemquynh/dsh-ai-question-chime](https://github.com/lediemquynh/dsh-ai-question-chime) 💤 — (no description) · ⭐0
@@ -85,7 +84,7 @@
 - [let-mi-think/agent-manager](https://github.com/let-mi-think/agent-manager) 💤 — (no description) · ⭐0
 - [liggest/dsh-alt-enter-newline](https://github.com/liggest/dsh-alt-enter-newline) 💤 — 在 dsh 中拯救 Alt+Enter 换行选手 · ⭐0
 - [Lightmaze/dsh-tick-loop](https://github.com/Lightmaze/dsh-tick-loop) 💤 — Give an agent another step without giving it another task — a bounded, auditable time-step primitive for DeepSeek Harness. · ⭐0
-- [lihaiyang616/dsh-local-song-studio](https://github.com/lihaiyang616/dsh-local-song-studio) — 本地、免百度网盘、可复现的 AI 翻唱/歌声合成/整曲生成环境：MSST + DDSP-SVC 6.2（Windows fairseq-free 补丁）+ DiffSinger + ACE-Step 1.5 · ⭐0
+- [lihaiyang616/dsh-local-song-studio](https://github.com/lihaiyang616/dsh-local-song-studio) 💤 — 本地、免百度网盘、可复现的 AI 翻唱/歌声合成/整曲生成环境：MSST + DDSP-SVC 6.2（Windows fairseq-free 补丁）+ DiffSinger + ACE-Step 1.5 · ⭐0
 - [lihuu/dsh-plugins](https://github.com/lihuu/dsh-plugins) 💤 — Personal DeepSeek Harness plugins monorepo: dsh-file-ref (@file workspace reference) + dsh-lazy-skill (submodule). · ⭐0
 - [LingYingNX/dsh-codex-parity](https://github.com/LingYingNX/dsh-codex-parity) — (no description) · ⭐0
 - [lion231226/dsh-verified-progress](https://github.com/lion231226/dsh-verified-progress) — Verified-progress ledger for long-running DSH work: an independent verifier certifies each claimed step, and a fingerprint check voids any v · ⭐0
@@ -149,8 +148,8 @@
 - [mervin1944/dsh-version-badge](https://github.com/mervin1944/dsh-version-badge) 💤 — DSH 版本号徽标插件：侧边栏设置按钮上方显示 dsh 版本，带检查更新与一键部署。DSH version badge plugin with update check & one-click deploy. · ⭐0
 - [Meteor-system/dsh-codegraph](https://github.com/Meteor-system/dsh-codegraph) 💤 — CodeGraph plugin for DeepSeek Harness: index a workspace into a relation graph and query reachability, callers, and impact. · ⭐0
 - [Meteor-system/superpowers-for-dsh](https://github.com/Meteor-system/superpowers-for-dsh) 💤 — SuperPowers for DSH: portable Superpowers skills and a native DeepSeek Harness preset · ⭐0
-- [mhxy13867806343/dsh-plugin-edit-files](https://github.com/mhxy13867806343/dsh-plugin-edit-files) — (no description) · ⭐0
-- [mhxy13867806343/dsh-update-vd](https://github.com/mhxy13867806343/dsh-update-vd) — dsh-update-vd · ⭐0
+- [mhxy13867806343/dsh-plugin-edit-files](https://github.com/mhxy13867806343/dsh-plugin-edit-files) 💤 — (no description) · ⭐0
+- [mhxy13867806343/dsh-update-vd](https://github.com/mhxy13867806343/dsh-update-vd) 💤 — dsh-update-vd · ⭐0
 - [mic1on/dsh-read](https://github.com/mic1on/dsh-read) — Read local EPUB / MOBI / text books inside DeepSeek Harness: /read streams the text into the conversation like an AI reply, with speed contr · ⭐0
 - [MicroSpotlight/openharness-find-plugin](https://github.com/MicroSpotlight/openharness-find-plugin) 💤 — (no description) · ⭐0
 - [MicroWearld/dsh-a2a-server](https://github.com/MicroWearld/dsh-a2a-server) 💤 — A2A server bridge plugin for DeepSeek Harness · ⭐0
@@ -161,7 +160,7 @@
 - [MingoYung/dsh-awakening](https://github.com/MingoYung/dsh-awakening) — 鲸启：DSH 鲸鱼主题22秒启动动画，原声欢迎语、窗口适配与独立设置。 · ⭐0
 - [MingoYung/dsh-Xiangxu-Persona](https://github.com/MingoYung/dsh-Xiangxu-Persona) — (no description) · ⭐0
 - [MingShi350/kiwix-wiki](https://github.com/MingShi350/kiwix-wiki) 💤 — DSH Host 插件：通过本地 kiwix-serve + ZIM 离线查询维基百科，给无网/内网环境的 Agent 补上事实检索能力。Offline Wikipedia (Kiwix ZIM) query tools for DSH agents in air-gapped  · ⭐0
-- [minutiae3/dsh-tier-brain](https://github.com/minutiae3/dsh-tier-brain) — 发送前判断这句话的难度，给出建议的模型与推理等级：只建议，不改请求。 · ⭐0
+- [minutiae3/dsh-tier-brain](https://github.com/minutiae3/dsh-tier-brain) 💤 — 发送前判断这句话的难度，给出建议的模型与推理等级：只建议，不改请求。 · ⭐0
 - [minyang2020/dsh-feishu-bridge](https://github.com/minyang2020/dsh-feishu-bridge) 💤 — (no description) · ⭐0
 - [mkhl20/dsh-lingua-atlas](https://github.com/mkhl20/dsh-lingua-atlas) 💤 — Offline Chinese-English dictionary, literary corpus, prosody, and related words for DSH. · ⭐0
 - [Mlte0907/dsh-brake](https://github.com/Mlte0907/dsh-brake) 💤 — DSH 死循环刹车器：检测 agent 会话中的方法循环（同类工具高频调用），注入警告或拒绝执行 · ⭐0
@@ -221,9 +220,9 @@
 - [qinu321/dsh-archive-viewer](https://github.com/qinu321/dsh-archive-viewer) — 已归档DSH（DeepSeek Harness）会话的只读查看器：不取消归档，就能浏览归档列表、阅读完整对话与工具调用。 · ⭐0
 - [qinu321/dsh-werewolf-dealer](https://github.com/qinu321/dsh-werewolf-dealer) — 多会话群聊 + 一夜狼人杀庄家 deepseek harness插件 · ⭐0
 - [qipengxiang/dsh-cc-switch-bridge](https://github.com/qipengxiang/dsh-cc-switch-bridge) 💤 — CC-Switch中配置的模型可以在dsh中使用 · ⭐0
-- [qipengxiang/dsh-chat-actions](https://github.com/qipengxiang/dsh-chat-actions) — Hide, reorder or show each button under an assistant reply in DeepSeek Harness · ⭐0
-- [qipengxiang/dsh-enter-combination](https://github.com/qipengxiang/dsh-enter-combination) — Rebind the composer's send and newline keys in DeepSeek Harness — Enter sends, Cmd/Ctrl+Enter breaks the line by default. · ⭐0
-- [qipengxiang/dsh-message-quote](https://github.com/qipengxiang/dsh-message-quote) — (no description) · ⭐0
+- [qipengxiang/dsh-chat-actions](https://github.com/qipengxiang/dsh-chat-actions) 💤 — Hide, reorder or show each button under an assistant reply in DeepSeek Harness · ⭐0
+- [qipengxiang/dsh-enter-combination](https://github.com/qipengxiang/dsh-enter-combination) 💤 — Rebind the composer's send and newline keys in DeepSeek Harness — Enter sends, Cmd/Ctrl+Enter breaks the line by default. · ⭐0
+- [qipengxiang/dsh-message-quote](https://github.com/qipengxiang/dsh-message-quote) 💤 — (no description) · ⭐0
 - [qiufengsir/dsh-english-break](https://github.com/qiufengsir/dsh-english-break) — An open-source DeepSeek Harness plugin for everyday and workplace English practice during short breaks. · ⭐0
 - [Qiujiyuantiantian/dsh-pavement-structural-dynamics](https://github.com/Qiujiyuantiantian/dsh-pavement-structural-dynamics) — 59 capability cards from a monograph on pavement structural dynamics (8 ch, 200 pp): moving loads, dynamic moduli, plate on elastic foundati · ⭐0
 - [qmy777/cordis-host-runner-inspect-upsert](https://github.com/qmy777/cordis-host-runner-inspect-upsert) 💤 — DeepSeek Harness 兼容补丁：Host Cordis inspect 幂等注册（修复自定义模式切换失败/无法操作会话） · ⭐0
@@ -320,7 +319,7 @@
 - [TheHeartFickle/dsh-one-dark-pro](https://github.com/TheHeartFickle/dsh-one-dark-pro) 💤 — DSH（DeepSeek Harness）主题插件：注册 One Dark Pro 配色，并把「外观」设置里的主题添加 One Dark Pro。 · ⭐0
 - [thynon/dsh-at-plugins](https://github.com/thynon/dsh-at-plugins) — DSH 插件：@ 一下就能选插件（系统/用户分组），会话按文件夹归类，分组标题可折叠 | DeepSeek Harness plugin that @-mentions installed plugins · ⭐0
 - [tianhanly/dsh-official-port-nav](https://github.com/tianhanly/dsh-official-port-nav) 💤 — Perfectly replicate DeepSeek's official right-side chat navigation in Harness · ⭐0
-- [TianJie52009/Tdsh-emoji](https://github.com/TianJie52009/Tdsh-emoji) — Add widely-supported Unicode emoji to DeepSeek Harness (dsh) replies; coexists with dsh-kaomoji. · ⭐0
+- [TianJie52009/Tdsh-emoji](https://github.com/TianJie52009/Tdsh-emoji) 💤 — Add widely-supported Unicode emoji to DeepSeek Harness (dsh) replies; coexists with dsh-kaomoji. · ⭐0
 - [tianjiedadi/dsh-openreelbench](https://github.com/tianjiedadi/dsh-openreelbench) 💤 — 一个基于DeepSeek-Harness的视频创作工作台。 · ⭐0
 - [TiChuXiXi/dsh-file-extras](https://github.com/TiChuXiXi/dsh-file-extras) 💤 — (no description) · ⭐0
 - [tingao/dsh-peaktime-clock](https://github.com/tingao/dsh-peaktime-clock) 💤 — (no description) · ⭐0
@@ -377,7 +376,7 @@
 - [wenliang9527/dsh-workspace](https://github.com/wenliang9527/dsh-workspace) — (no description) · ⭐0
 - [wfengq/dsh](https://github.com/wfengq/dsh) 💤 — (no description) · ⭐0
 - [WhatCannotBeSaid/dsh-disable-unofficial-plugins](https://github.com/WhatCannotBeSaid/dsh-disable-unofficial-plugins) — A "Disable unofficial plugins…" button for the DSH Plugins page: it opens a checklist of the unofficial plugins in the current direction (al · ⭐0
-- [Where227-arch/dsh-booth-search](https://github.com/Where227-arch/dsh-booth-search) — DSH plugin: search BOOTH for VRChat avatar assets, with a dedicated BOOTH page beside the conversation · ⭐0
+- [Where227-arch/dsh-booth-search](https://github.com/Where227-arch/dsh-booth-search) 💤 — DSH plugin: search BOOTH for VRChat avatar assets, with a dedicated BOOTH page beside the conversation · ⭐0
 - [whiteS18/dsh-handoff-button](https://github.com/whiteS18/dsh-handoff-button) — (no description) · ⭐0
 - [whoiszzj/dsh-opencodego](https://github.com/whoiszzj/dsh-opencodego) 💤 — 在DSH中支持opencode支持GO订阅，包括模型获取以及能力设置、请求头自适应等 · ⭐0
 - [wild-River2016/xiaohe-canvas-dsh](https://github.com/wild-River2016/xiaohe-canvas-dsh) 💤 — DeepSeek Harness 插件 - 小禾画布 AI 创作助手 · ⭐0
@@ -419,7 +418,7 @@
 - [xmmtr/dsh-better-right-click](https://github.com/xmmtr/dsh-better-right-click) 💤 — (no description) · ⭐0
 - [xqtx9527/dsh-live-pricing](https://github.com/xqtx9527/dsh-live-pricing) 💤 — DeepSeek Harness 实时价格条：高峰/空闲时段、中国法定节假日、当前单价与会话花费 | Live pricing widget for DSH · ⭐0
 - [xsluck/dsh-vidgen-plugin](https://github.com/xsluck/dsh-vidgen-plugin) 💤 — (no description) · ⭐0
-- [xt765/dsh-message-edit](https://github.com/xt765/dsh-message-edit) — (no description) · ⭐0
+- [xt765/dsh-message-edit](https://github.com/xt765/dsh-message-edit) 💤 — (no description) · ⭐0
 - [xueelf/dsh-plugin-danmu](https://github.com/xueelf/dsh-plugin-danmu) — Real-time danmu for DeepSeek Harness (dsh). It inserts text such as the agent's reasoning, tool calls and task progress into the conversatio · ⭐0
 - [xuezhining/dsh-deepseek-balance](https://github.com/xuezhining/dsh-deepseek-balance) 💤 — dsh 的插件 · ⭐0
 - [xuguangyao/dsh-prompt-deck](https://github.com/xuguangyao/dsh-prompt-deck) — 把常用提示词做成 DSH 输入框上方的胶囊，一键填入 · ⭐0
@@ -462,7 +461,7 @@
 - [yue-xiaxing/dsh-chang-kaishen-mode](https://github.com/yue-xiaxing/dsh-chang-kaishen-mode) 💤 — 常凯申模式：纯娱乐向的 DSH 人物饰演开关。开关位于「设置 → 通用」；本插件的代码与发布流程全部由 AI 完成。 · ⭐0
 - [yueyexiayu/dsh-bingxing](https://github.com/yueyexiayu/dsh-bingxing) — DeepSeek Harness 本地 Host 插件：只给已注册 grep/glob 补并发声明，使同一步只读搜索可真正并行。 · ⭐0
 - [yueyexiayu/dsh-piliang](https://github.com/yueyexiayu/dsh-piliang) — DeepSeek Harness 本地 Host 插件：注册 multi_edit，同文件多处字面替换一次完成，任一项失败则整批不写盘。 · ⭐0
-- [yuezhiye/dsh-closet](https://github.com/yuezhiye/dsh-closet) — DSH 插件 · 收纳间：按工作区统一管理临时脚本与日志（登记 · 扫描 · 执行 · 清运 · 回收站 · 面板） · ⭐0
+- [yuezhiye/dsh-closet](https://github.com/yuezhiye/dsh-closet) 💤 — DSH 插件 · 收纳间：按工作区统一管理临时脚本与日志（登记 · 扫描 · 执行 · 清运 · 回收站 · 面板） · ⭐0
 - [Yukari316/dsh-toolcall-compat](https://github.com/Yukari316/dsh-toolcall-compat) 💤 — 修复在DSH中使用自定义提供方模型时会遇到的toolcall json schema被错误解析后不断产生错误toolcall的问题，同时提供长时间等待toolcall跳过的功能。 · ⭐0
 - [YukimuraSol/dsh-cursor-modes](https://github.com/YukimuraSol/dsh-cursor-modes) — a deepseek harness plugin enabling cursor-like mode-switchers · ⭐0
 - [yuloong07-star/dsh-prompt-system](https://github.com/yuloong07-star/dsh-prompt-system) 💤 — dsh-prompt-system提示词优化系统——根据工作区，当前会话，优化提示词 · ⭐0
@@ -496,7 +495,7 @@
 - [zhijun-dai/dsh-Fonts](https://github.com/zhijun-dai/dsh-Fonts) 💤 — (no description) · ⭐0
 - [zhongyichang1998/dsh-open-meadow](https://github.com/zhongyichang1998/dsh-open-meadow) 💤 — 海风与草甸：适用于官方 macOS DeepSeek Harness 0.2.0-rc.2 的动态海边主题，提供云层、局部海浪、前景花草摆动和中文设置。 · ⭐0
 - [zhouxin121/project-cross-migration](https://github.com/zhouxin121/project-cross-migration) 💤 — Agent 项目资料跨框架迁移：五层备份还原（对话/记忆/人格/工具/环境），Claude Code·Codex·pi·OpenClaw 实测 1418 条零丢失，纯 Python 标准库，MIT · ⭐0
-- [zhuziddl/my](https://github.com/zhuziddl/my) — (no description) · ⭐0
+- [zhuziddl/my](https://github.com/zhuziddl/my) 💤 — (no description) · ⭐0
 - [zi7tian/dsh-keep-awake](https://github.com/zi7tian/dsh-keep-awake) — Keep the DeepSeek Harness host awake during active tasks with native power assertions. · ⭐0
 - [Zimeng-Luo/dsh-source-fold](https://github.com/Zimeng-Luo/dsh-source-fold) 💤 — 列表模型按照来源进行折叠，便于多个接入的时候切换不同来源的模型 · ⭐0
 - [zirscard/dsh-workpaper-gate](https://github.com/zirscard/dsh-workpaper-gate) 💤 — Workpaper completeness gate for DeepSeek Harness: one workpaper_gate tool that audits a valuation workpaper set for completeness - both the  · ⭐0
@@ -506,7 +505,7 @@
 - [zrrrrrrr77/dsh-print-screen](https://github.com/zrrrrrrr77/dsh-print-screen) — ZR's wangzhan for dsh-print screen · ⭐0
 - [zsenpro/creating](https://github.com/zsenpro/creating) 💤 — (no description) · ⭐0
 - [ztan4706/dsh-sensorium](https://github.com/ztan4706/dsh-sensorium) 💤 — (no description) · ⭐0
-- [ztan4706/dsh-whale-waker](https://github.com/ztan4706/dsh-whale-waker) — (no description) · ⭐0
+- [ztan4706/dsh-whale-waker](https://github.com/ztan4706/dsh-whale-waker) 💤 — (no description) · ⭐0
 - [zuuky/dsh-omnifile](https://github.com/zuuky/dsh-omnifile) 💤 — (no description) · ⭐0
 - [zwbao/dsh-plugin-longpi](https://github.com/zwbao/dsh-plugin-longpi) — Personal longevity harness for DeepSeek Harness: dispatch longevity-skills from one person's Mirobody record, with a health board. · ⭐0
 - [zzx-dear/dsh-selection-followup](https://github.com/zzx-dear/dsh-selection-followup) 💤 — (no description) · ⭐0

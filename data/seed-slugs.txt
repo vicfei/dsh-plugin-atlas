@@ -4364,6 +4364,7 @@ Seller-1990/dsh-model-smart-config
 Semidia/dsh-sampling-sliders
 Semidia/dsh-session-manager
 Senguk520/dsh-multitask
+SenmuuuuW/dsh-Grind
 SenmuuuuW/dsh-group-photo
 SenmuuuuW/dsh-whale-report
 SenryLee/dsh-frosted-window
@@ -6235,6 +6236,7 @@ bingbinggod369/dsh-skill-ballistic-simulation
 bingfengaaaaa/dsh-jj-vcs
 bingoogolapple/bga-dsh-workbench
 bingzhu44-blip/brutal-monkey
+binkljinokef/dsh-purge
 binkljinokef/rea
 binsarjr/dsh-codex-media
 biociao/dsh-mcp-beecount
@@ -9923,6 +9925,7 @@ mingyuemiss/dsh-memory
 mingzeng21/dsh-notion
 mingzeng21/dsh-obsidian
 mingzeng21/dsh-stock-mentions
+mini-yifan/dsh-orb-cordis
 miniLV/Plexus
 minivv/dsh-activity-bell
 minivv/dsh-agent-skills
@@ -13825,6 +13828,7 @@ zzy6-a/dsh-prompt-enhance
 zzy6-a/dsh-upgrade-guard
 zzy6-a/vision-use
 zzyyyds88/dsh-solo-leveling
+zzyzuoyi-lab/zuvo-studio-public
 zzzgydi/verge-browser
 zzzmmmnn/dsh-openkapsel
 zzzzym7018/dsh-fudan-status-wallpaper

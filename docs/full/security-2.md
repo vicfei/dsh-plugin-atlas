@@ -2,7 +2,8 @@
 
 > live data · full category export · [back to atlas](../../README.md)
 
-- [deqingLv/dsh-slash-new](https://github.com/deqingLv/dsh-slash-new) — DSH plugin: /new starts a blank session in the current workspace and carries the old session's permission preset with it. · ⭐0
+- [dengyier/openworkproof-dsh-plugin](https://github.com/dengyier/openworkproof-dsh-plugin) 💤 — Community DeepSeek Harness plugin for verifiable AI agent authorization, execution evidence, and offline delivery verification · ⭐0
+- [deqingLv/dsh-slash-new](https://github.com/deqingLv/dsh-slash-new) 💤 — DSH plugin: /new starts a blank session in the current workspace and carries the old session's permission preset with it. · ⭐0
 - [DeveloperYe/dsh-local-files](https://github.com/DeveloperYe/dsh-local-files) — Local file manager for DeepSeek Harness Web: browse, preview, download, upload, edit, rename and delete host files from the browser, over th · ⭐0
 - [dingchenhui0618-arch/dsh-mp-catalog-guard](https://github.com/dingchenhui0618-arch/dsh-mp-catalog-guard) 💤 — WeChat mini-program content catalog guard for DeepSeek Harness (DSH): integer amountFen, money()-only rendering, required fields, duplicate  · ⭐0
 - [dingchenhui0618-arch/dsh-warden](https://github.com/dingchenhui0618-arch/dsh-warden) 💤 — Adversary review gate for DeepSeek Harness: an independent small model reviews destructive tool calls before they run, and reports every ver · ⭐0
@@ -127,14 +128,13 @@
 - [nicecx/dsh-task-queue](https://github.com/nicecx/dsh-task-queue) 💤 — Tiered task queue for DSH↔Hermes: queue.json single source of truth, lease/claim model, concurrency-1; Hermes-side cron consumes, DSH-side e · ⭐0
 - [nickhelion/dsh-plugins](https://github.com/nickhelion/dsh-plugins) 💤 — Secure DeepSeek Harness plugin monorepo: Qwen Token Plan Responses provider and ServerChan notifications · ⭐0
 - [niushuanan/dsh-pure-chat](https://github.com/niushuanan/dsh-pure-chat) 💤 — Start a chat immediately without a workspace, work mode, or execution permissions while keeping image and text-file uploads. · ⭐0
-- [nlflora/dsh-empty-turn-guard](https://github.com/nlflora/dsh-empty-turn-guard) — (no description) · ⭐0
+- [nlflora/dsh-empty-turn-guard](https://github.com/nlflora/dsh-empty-turn-guard) 💤 — (no description) · ⭐0
 - [NOOBnoob163/dsh-open-obsidian](https://github.com/NOOBnoob163/dsh-open-obsidian) 💤 — DSH 插件：会话在 Obsidian 库里工作时自动把库打开——这样你装的同步插件（坚果云同步等）就会开始跑，AI 改的东西才能真正同步出去。已开着的库跳过，新窗口不抢焦点。（是 DSH 插件，不是 Obsidian 插件） · ⭐0
 - [oh-summy/dsh-remote-control](https://github.com/oh-summy/dsh-remote-control) 💤 — Secure remote access for DeepSeek Harness (DSH): Cloudflare Tunnel + password gate + Feishu notifications. macOS first, Linux first-class. · ⭐0
 - [oksure/dsh-mobile-comfort](https://github.com/oksure/dsh-mobile-comfort) — Touch-device comfort fixes for the DeepSeek Harness web client: ghost tooltip suppression + touch-action policy · ⭐0
 - [Olympianz/dsh-xiaomili](https://github.com/Olympianz/dsh-xiaomili) 💤 — 小米粒（dsh-xiaomili）—— 常驻 chatbox 右侧的金毛秘书插件：实时旁听对话、识别意图、提取关键词/概念、自动生成秘书简报，记忆可持久化。 · ⭐0
 - [OZONGO/dsh-keyboard-shortcut](https://github.com/OZONGO/dsh-keyboard-shortcut) — A Keyboard Shortcuts settings page for DeepSeek Harness (DSH), with permission-mode cycling, reasoning-effort stepping, prompt navigation, a · ⭐0
 - [PangYiMing/dsh-port-guard](https://github.com/PangYiMing/dsh-port-guard) 💤 — DSH plugin: triage port conflicts (reuse / switch / precise kill) — 端口占用处置 · ⭐0
-- [Phocinae/dsh-phocinae](https://github.com/Phocinae/dsh-phocinae) — Phocinae decision plugin bundle for DeepSeek Harness (dsh): phocinae_ask tool + approval gate · ⭐0
 - [Physicolor/dsh-design-resources](https://github.com/Physicolor/dsh-design-resources) 💤 — DeepSeek Design Resources — the interface spec, the reusable-source knowledge base and a live component gallery for DeepSeek Harness plugin  · ⭐0
 - [PlasmaPerfuma/dsh-notify-card](https://github.com/PlasmaPerfuma/dsh-notify-card) — Standalone approval window for DeepSeek Harness — pops up when you're away, hands back to DSH's native card when you return, follows your DS · ⭐0
 - [po-et/dsh-session-guard](https://github.com/po-et/dsh-session-guard) 💤 — Per-session advisory locks that stop two dsh processes from corrupting one session log. Companion to dsh-session-rescue. · ⭐0
@@ -151,7 +151,7 @@
 - [rand0wn/dsh-malware-audit](https://github.com/rand0wn/dsh-malware-audit) — DeepSeek Harness (dsh) plugin: real AST-based scan of installed plugins for malicious-intent patterns, with an optional periodic schedule an · ⭐0
 - [raomaiping-hash/dsh-rgate](https://github.com/raomaiping-hash/dsh-rgate) 💤 — Remote access login gate for DeepSeek Harness Web: password wall, /api gating, session cookies, Remote Access settings. · ⭐0
 - [realDGD/dsh-macos-notify](https://github.com/realDGD/dsh-macos-notify) — Native interactive macOS notifications, approvals and full question forms for DeepSeek Harness Desktop · ⭐0
-- [reg4916/dsh-bar](https://github.com/reg4916/dsh-bar) — Animated whale in the macOS menu bar for DeepSeek Harness: live session state, approvals, stop and open-session. · ⭐0
+- [reg4916/dsh-bar](https://github.com/reg4916/dsh-bar) 💤 — Animated whale in the macOS menu bar for DeepSeek Harness: live session state, approvals, stop and open-session. · ⭐0
 - [RexYoung000/rex-harness](https://github.com/RexYoung000/rex-harness) 💤 — DeepSeek Harness plugin authoring workspace. First plugin: UI design workflow (@rex-harness/ui-workflow). · ⭐0
 - [ROBOHAPPYIY/dsh-zh-review-guard](https://github.com/ROBOHAPPYIY/dsh-zh-review-guard) 💤 — DSH bundle plugin: make internal reasoning user-reviewable and keep every user-facing explanation in Simplified Chinese. Injected into every · ⭐0
 - [rpegorov/agent-pet](https://github.com/rpegorov/agent-pet) — A desktop pet that shows what your coding agents (Claude Code, Codex, DeepSeek Harness) are doing — and lets you answer their permission pro · ⭐0
@@ -236,7 +236,7 @@
 - [x2802490130-prog/dsh-guard](https://github.com/x2802490130-prog/dsh-guard) 💤 — DSH 开发配套守护：滚动快照、失败自动回退、启动救援、设置页管理面板。 · ⭐0
 - [xevil3301/dsh-chatlock](https://github.com/xevil3301/dsh-chatlock) 💤 — DSH 聊天锁 / 保险箱：给会话上密码锁，把目录加密成保险箱 · ⭐0
 - [XiaoSHang05/dsh-rice-guard](https://github.com/XiaoSHang05/dsh-rice-guard) — A passive watchdog for DeepSeek Harness: watches a turn's thinking and text streams and cancels it when the model starts repeating itself. · ⭐0
-- [Xieddenv/dsh-brain-kit](https://github.com/Xieddenv/dsh-brain-kit) — Graded file writes for DSH knowledge-base docs: runtime capability probe (L0/L1/L2), two-layer path guard, backup + byte-verify + rollback. · ⭐0
+- [Xieddenv/dsh-brain-kit](https://github.com/Xieddenv/dsh-brain-kit) 💤 — Graded file writes for DSH knowledge-base docs: runtime capability probe (L0/L1/L2), two-layer path guard, backup + byte-verify + rollback. · ⭐0
 - [xiezouqu12/dsh-info-records](https://github.com/xiezouqu12/dsh-info-records) 💤 — Encrypted local credential vault for DeepSeek Harness (??????) · ⭐0
 - [xingyingyuzhui/dsh-agent-gate](https://github.com/xingyingyuzhui/dsh-agent-gate) 💤 — Claw/session permission gate and audit for DeepSeek Harness. 拦截、审批、审计。 · ⭐0
 - [xingyingyuzhui/dsh-session-permissions](https://github.com/xingyingyuzhui/dsh-session-permissions) 💤 — Layered session permissions for DeepSeek Harness. 官方 ∩ Agent ∩ 本会话。 · ⭐0
@@ -258,7 +258,7 @@
 - [YE-ZINAN/dsh-lan-gate](https://github.com/YE-ZINAN/dsh-lan-gate) 💤 — LAN gateway for DeepSeek Harness. Use your desktop DSH from a phone or iPad over Wi-Fi, with per-device approval and a mobile layout. Nothin · ⭐0
 - [yffo/dsh-engramory-recall](https://github.com/yffo/dsh-engramory-recall) 💤 — Local-first memory for DeepSeek Harness: per-turn BM25 recall you can audit — open-rate ledger, memory report, fail-closed write guard, 14-c · ⭐0
 - [yonking305/arc-vista](https://github.com/yonking305/arc-vista) — 面向 Git 仓库的本地优先架构观测台——架构图、安全守护、业务知识图谱、复杂度与分支风险对比。 · ⭐0
-- [youchen-yc/dsh-security-judge](https://github.com/youchen-yc/dsh-security-judge) — 代码安全防御规则评审判官：自动识别做代码的会话，按《代码安全防御架构规则》强制评审并门禁，需要 1/2/多种架构推荐与冲突检查，发布含 SBOM 与签名。 · ⭐0
+- [youchen-yc/dsh-security-judge](https://github.com/youchen-yc/dsh-security-judge) 💤 — 代码安全防御规则评审判官：自动识别做代码的会话，按《代码安全防御架构规则》强制评审并门禁，需要 1/2/多种架构推荐与冲突检查，发布含 SBOM 与签名。 · ⭐0
 - [yuanyiHY/dsh-rail-equalizer](https://github.com/yuanyiHY/dsh-rail-equalizer) — Make DSH's turn-navigator rail react to system audio in real time (Windows). WASAPI loopback capture via koffi - no permission prompt, no mi · ⭐0
 - [yuloop/dsh-secret-vault](https://github.com/yuloop/dsh-secret-vault) 💤 — DSH plugin: hand secrets to the agent without them entering the context · ⭐0
 - [YunpengDon/dsh-hitl](https://github.com/YunpengDon/dsh-hitl) — Human-in-the-loop gate for DSH tool calls: mount any tool behind an approve / modify / reject decision card in the DSH Web UI. · ⭐0

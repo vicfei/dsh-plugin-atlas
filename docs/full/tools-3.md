@@ -1,8 +1,7 @@
-# Tools & Integrations — 2309 entries (part 3/3)
+# Tools & Integrations — 2308 entries (part 3/3)
 
 > live data · full category export · [back to atlas](../../README.md)
 
-- [hotheat/dsh-claude-codex-mode](https://github.com/hotheat/dsh-claude-codex-mode) — DSH bundle: Claude discusses (API key or Claude Code CLI), Codex edits repository code. Mode switch with preflight checks on the Plugins pag · ⭐0
 - [hpyperry/dsh-ref-lib](https://github.com/hpyperry/dsh-ref-lib) 💤 — deepseek-harness 参考库插件 · ⭐0
 - [hrygo/dsh-ptc-tool-search](https://github.com/hrygo/dsh-ptc-tool-search) 💤 — Progressive tool discovery for DeepSeek Harness PTC using the official scoped registry · ⭐0
 - [HsgtLgt/dsh-plugin-screenshot](https://github.com/HsgtLgt/dsh-plugin-screenshot) — 面向模型的「截图」工具插件（DeepSeek Harness，Windows 宿主）。 注册一个 screenshot 工具，让会话里的 AI 能真正「看见」并展示你的屏幕。 · ⭐0
@@ -139,7 +138,7 @@
 - [MagneticLine/dsh-cyber-amber](https://github.com/MagneticLine/dsh-cyber-amber) — Download videos and create size-limited Gifski GIFs in DeepSeek Harness on Windows x64. · ⭐0
 - [maqian1632/dsh-tray-restart](https://github.com/maqian1632/dsh-tray-restart) — Adds a “Restart DeepSeek Harness” item to the Windows system tray menu. · ⭐0
 - [Martlet-Tech/dsh-open-folder-fix](https://github.com/Martlet-Tech/dsh-open-folder-fix) 💤 — (no description) · ⭐0
-- [maryasov/dsh-plugins-hub](https://github.com/maryasov/dsh-plugins-hub) — (no description) · ⭐0
+- [maryasov/dsh-plugins-hub](https://github.com/maryasov/dsh-plugins-hub) 💤 — (no description) · ⭐0
 - [MasterBenC/shangshi-dsh](https://github.com/MasterBenC/shangshi-dsh) 💤 — Shangshi DeepSeek Harness plugin for local Qimen business timing. · ⭐0
 - [MeganeOnly/meganeonly-dsh-plugins](https://github.com/MeganeOnly/meganeonly-dsh-plugins) 💤 — MeganeOnly's DSH persistent plugins · ⭐0
 - [MeghanBao/dsh-crumbs](https://github.com/MeghanBao/dsh-crumbs) 💤 — (no description) · ⭐0
@@ -189,7 +188,7 @@
 - [Neutron3529/dsh-plugin-tool-gaming-host](https://github.com/Neutron3529/dsh-plugin-tool-gaming-host) 💤 — 一个允许agent借助gaming程序直接访问宿主机的插件。日后或许会搞个网页版，把gaming改成bwrap然后允许传参什么的，但现在，这个库只有最基础的功能 · ⭐0
 - [nicecx/dsh-macos-calendar](https://github.com/nicecx/dsh-macos-calendar) 💤 — DSH host-side plugin: real macOS Calendar integration (create/list/query/delete events via AppleScript) for DeepSeek Harness agents · ⭐0
 - [nicecx/dsh-reset-handoff](https://github.com/nicecx/dsh-reset-handoff) 💤 — DSH never restarts itself: host plugin that hands reset requests to an external ops agent (e.g. Hermes) via a versioned JSON protocol — pref · ⭐0
-- [nineoooo/dsh-qzone-echo](https://github.com/nineoooo/dsh-qzone-echo) — 把你本人发过的 QQ 空间说说收进本地库，自动分成思考/梦记/推荐三栏，可逐条人工纠正；配一个口令锁住的私人网页查看器，补回被接口截断的长文，按年月统计字数，备份配图。Cookie 只存本机。 · ⭐0
+- [nineoooo/dsh-qzone-echo](https://github.com/nineoooo/dsh-qzone-echo) 💤 — 把你本人发过的 QQ 空间说说收进本地库，自动分成思考/梦记/推荐三栏，可逐条人工纠正；配一个口令锁住的私人网页查看器，补回被接口截断的长文，按年月统计字数，备份配图。Cookie 只存本机。 · ⭐0
 - [nirvanaslash/dsh-bat2exe](https://github.com/nirvanaslash/dsh-bat2exe) 💤 — Compile Windows .bat/.cmd launchers into real .exe shells from inside DeepSeek Harness: generated icon, C# wrapper, csc compile, optional sh · ⭐0
 - [nolighter/dsh-im-bubble](https://github.com/nolighter/dsh-im-bubble) 💤 — DSH plugin: send an IM reply as several separate bubbles via dsh-im proactive delivery (im_say, im_targets, im_target_add). · ⭐0
 - [nomxy/dsh-balance](https://github.com/nomxy/dsh-balance) — DeepSeek Harness 侧栏账号后余额与峰谷胶囊 · ⭐0
@@ -226,7 +225,7 @@
 - [qipengxiang/dsh-enter-combination](https://github.com/qipengxiang/dsh-enter-combination) 💤 — Rebind the composer's send and newline keys in DeepSeek Harness — Enter sends, Cmd/Ctrl+Enter breaks the line by default. · ⭐0
 - [qipengxiang/dsh-message-quote](https://github.com/qipengxiang/dsh-message-quote) 💤 — (no description) · ⭐0
 - [qiufengsir/dsh-english-break](https://github.com/qiufengsir/dsh-english-break) — An open-source DeepSeek Harness plugin for everyday and workplace English practice during short breaks. · ⭐0
-- [Qiujiyuantiantian/dsh-pavement-structural-dynamics](https://github.com/Qiujiyuantiantian/dsh-pavement-structural-dynamics) — 59 capability cards from a monograph on pavement structural dynamics (8 ch, 200 pp): moving loads, dynamic moduli, plate on elastic foundati · ⭐0
+- [Qiujiyuantiantian/dsh-pavement-structural-dynamics](https://github.com/Qiujiyuantiantian/dsh-pavement-structural-dynamics) 💤 — 59 capability cards from a monograph on pavement structural dynamics (8 ch, 200 pp): moving loads, dynamic moduli, plate on elastic foundati · ⭐0
 - [qmy777/cordis-host-runner-inspect-upsert](https://github.com/qmy777/cordis-host-runner-inspect-upsert) 💤 — DeepSeek Harness 兼容补丁：Host Cordis inspect 幂等注册（修复自定义模式切换失败/无法操作会话） · ⭐0
 - [qnosuke/dsh-whale-widget-ja](https://github.com/qnosuke/dsh-whale-widget-ja) 💤 — 非公式: DSH の小鲸鱼ウィジェット (dsh-whale-widget) を日本語 + 日本円表示にするパッチ / Unofficial Japanese localization + JPY patch · ⭐0
 - [qrandmaster/dsh-ar-rtl](https://github.com/qrandmaster/dsh-ar-rtl) — ⁧تعريب واجهة ⁦DeepSeek Harness⁩ ودعم الاتجاه من اليمين إلى اليسار: 64 نطاقاً و2953 مفتاحاً، مع ورقة اتجاهية (⁦RTL⁩) وتصحيحات تخطيط مبنية على · ⭐0
@@ -317,7 +316,7 @@
 - [tcgbp/dsh-flash](https://github.com/tcgbp/dsh-flash) — (no description) · ⭐0
 - [tdcq9594/dsh-roost](https://github.com/tdcq9594/dsh-roost) — DSH 插件：让 AI 通过 Roost 住进 QQ —— 官方接口，不用 hook 客户端 · ⭐0
 - [TheHeartFickle/dsh-conversation-folding](https://github.com/TheHeartFickle/dsh-conversation-folding) 💤 — DSH 对话流渲染增强插件 —— 折叠过程，保留正文，长对话更清爽。 · ⭐0
-- [TheHeartFickle/dsh-one-dark-pro](https://github.com/TheHeartFickle/dsh-one-dark-pro) 💤 — DSH（DeepSeek Harness）主题插件：注册 One Dark Pro 配色，并把「外观」设置里的主题添加 One Dark Pro。 · ⭐0
+- [TheHeartFickle/dsh-one-dark-pro](https://github.com/TheHeartFickle/dsh-one-dark-pro) — DSH（DeepSeek Harness）主题插件：注册 One Dark Pro 配色，并把「外观」设置里的主题添加 One Dark Pro。 · ⭐0
 - [thynon/dsh-at-plugins](https://github.com/thynon/dsh-at-plugins) 💤 — DSH 插件：@ 一下就能选插件（系统/用户分组），会话按文件夹归类，分组标题可折叠 | DeepSeek Harness plugin that @-mentions installed plugins · ⭐0
 - [tianhanly/dsh-official-port-nav](https://github.com/tianhanly/dsh-official-port-nav) 💤 — Perfectly replicate DeepSeek's official right-side chat navigation in Harness · ⭐0
 - [TianJie52009/Tdsh-emoji](https://github.com/TianJie52009/Tdsh-emoji) 💤 — Add widely-supported Unicode emoji to DeepSeek Harness (dsh) replies; coexists with dsh-kaomoji. · ⭐0
@@ -383,7 +382,7 @@
 - [windrover/dsh-plugin-update-checker](https://github.com/windrover/dsh-plugin-update-checker) — A DeepSeek Harness plugin that adds a Check-updates button to the Plugins settings: scans every installed bundle for published updates and D · ⭐0
 - [wjvalue/dsh-answer-me-with-html](https://github.com/wjvalue/dsh-answer-me-with-html) 💤 — Answer me with HTML as a DeepSeek Harness plugin: a skill-only bundle that answers hard questions with a one-page HTML. 让 DSH 用一页 HTML 回答复杂问 · ⭐0
 - [wlc114514/dsh-upload-origin](https://github.com/wlc114514/dsh-upload-origin) 💤 — DSH host plugin that resolves the original local path of files uploaded to .dsh-uploads by matching name, size, and sha256. · ⭐0
-- [WODE25500/dsh-wsl](https://github.com/WODE25500/dsh-wsl) 💤 — WSL (Windows Subsystem for Linux) 的 DeepSeek Harness 桥接插件 — 跑 Linux 命令、管理发行版、路径转换与跨系统复制 · ⭐0
+- [WODE25500/dsh-wsl](https://github.com/WODE25500/dsh-wsl) — WSL (Windows Subsystem for Linux) 的 DeepSeek Harness 桥接插件 — 跑 Linux 命令、管理发行版、路径转换与跨系统复制 · ⭐0
 - [wojiao42/dsh-space-optimizer](https://github.com/wojiao42/dsh-space-optimizer) — DSH 侧栏空间账本：看清每个任务占了多少磁盘、按项回收无主垃圾；会话日志绝不被裁剪 · Per-task disk-space ledger for DeepSeek Harness · ⭐0
 - [wold9168/dotdsh](https://github.com/wold9168/dotdsh) — My deepseek harness dotfiles · ⭐0
 - [WonderfulEdge/dsh-publish-skill](https://github.com/WonderfulEdge/dsh-publish-skill) 💤 — dsh h0发版技能 · ⭐0
@@ -421,7 +420,7 @@
 - [xt765/dsh-message-edit](https://github.com/xt765/dsh-message-edit) 💤 — (no description) · ⭐0
 - [xueelf/dsh-plugin-danmu](https://github.com/xueelf/dsh-plugin-danmu) — Real-time danmu for DeepSeek Harness (dsh). It inserts text such as the agent's reasoning, tool calls and task progress into the conversatio · ⭐0
 - [xuezhining/dsh-deepseek-balance](https://github.com/xuezhining/dsh-deepseek-balance) 💤 — dsh 的插件 · ⭐0
-- [xuguangyao/dsh-prompt-deck](https://github.com/xuguangyao/dsh-prompt-deck) — 把常用提示词做成 DSH 输入框上方的胶囊，一键填入 · ⭐0
+- [xuguangyao/dsh-prompt-deck](https://github.com/xuguangyao/dsh-prompt-deck) 💤 — 把常用提示词做成 DSH 输入框上方的胶囊，一键填入 · ⭐0
 - [xuhao1/whalesong-studio-site](https://github.com/xuhao1/whalesong-studio-site) 💤 — Website of Whalesong Studio (鲸歌工坊), with two books published from it: 红楼梦 and Alice's Adventures in Wonderland. · ⭐0
 - [xushilianzhuren/dsh-constitution-seed](https://github.com/xushilianzhuren/dsh-constitution-seed) — 宪法种子注入器：每个新会话开局自动注入工作区规则文件的有界摘录与哈希清单，幂等判重，文件变更自动重推 · ⭐0
 - [xushilianzhuren/dsh-frame-kit](https://github.com/xushilianzhuren/dsh-frame-kit) — 槽序格式钩：十一槽结构化输出（判断先行过程殿后）+词面验槽，槽是工具不是仪式 · ⭐0

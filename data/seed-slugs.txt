@@ -2527,6 +2527,7 @@ JochenYang/dsh-remote
 JochenYang/dsh-rewind-plugin
 Jockjrop/dsh-usage-stats
 Joe-0202/dsh-archive-manager
+Joey0609/dsh-tweakeroo
 JoeyTrribbiani/fly-buddy
 JoeyZzZzZz/treasure-map
 John-20260101/dsh-theme-atlas
@@ -8218,6 +8219,7 @@ huiliyi37/dsh-tianshu-tui
 huiliyi37/oh-my-tianshu
 huiruo/robbot
 hujiyo/dsh-recent-prompts
+hulibuld/dsh-get-it-for-free
 hulibuld/dsh-gitdeck
 hulibuld/dsh-lifecard
 hulibuld/dsh-pet-cuteness-plugin
@@ -8862,6 +8864,7 @@ king-shao/dsh-turn-notifier
 kingOfSoySauce/dsh-liang-skin
 kingOfSoySauce/dsh-skin-market
 kingcharleslzy-ai/DSH-Spicy
+kingcharleslzy-ai/deepfall
 kingcharleslzy-ai/dsh-honcho-memory
 kingcharleslzy-ai/dsh-purge
 kingcharleslzy-ai/dsh-qwen-studio
@@ -10855,6 +10858,7 @@ rand0wn/dsh-wrapped
 randomix777/dsh-image-gen
 randomix777/dsh-opencode-zen
 randomix777/dsh-plugin-subs
+rangwea/nicetool
 rans725/dsh-glass-ranswork
 rans725/dsh-workspace-ranswork
 ranshaodexiao/dsh-wechat-ilink
@@ -12098,6 +12102,7 @@ volcengine/ark-cli
 vollegrewar/dsh-tool-highlight
 vonweller/dsh-skillhub
 vostride/agent-qa
+vostride/vostride
 vowa-antilamer/dsh-locale-ru
 voyager-crew/voyager
 vritser/dsh-emacs

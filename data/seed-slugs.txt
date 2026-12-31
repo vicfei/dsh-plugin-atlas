@@ -818,6 +818,7 @@ AppliedYuu/dsh-WallpaperAndCost
 AprilCrystal/dsh-client-ui-font-scale
 AprilCrystal/dsh-client-ui-gpt-helper
 AprilCrystal/dsh-remote
+Arata08/dsh-vibe-study
 Arbeiter-bit/dsh-reedit
 Arcadia822/dsh-tmp-hook
 ArcaneOrion/dsh-model-channel-manager
@@ -875,6 +876,7 @@ Athosoo/dsh-git-graph-sidebar
 AtinyFurina/dsh-memory-triage
 AtlasCloudAI/atlas-cloud-skills
 AtomerCore/dsh-qq-agent-mail
+Atomheart-Father/BOXZ-Office
 AtropinolTT/dsh-guide-dog
 Au1314/dsh-style-hub
 Audrey-cn/dsh-bot-codex-ui
@@ -3422,6 +3424,7 @@ Motuo24/dsh-thinking-slider
 Movingtoleveltwo/dsh-revert
 MoyunLee/deepseek-ai-dsh-api-cost
 Mpaperlee/dsh-hub
+Mr-Bingoo/seeu-computeruse
 Mr-Luo0036/dsh-whale-greeting
 Mr-Neutr0n/dsh-medseek
 Mr-SYGao/dsh-feishu-reader
@@ -10510,6 +10513,7 @@ oxmumu3/dsh-project-companion
 oxmumu3/dsh-workproof
 oxygenforce/dsh-agent-activity
 oxygenforce/dsh-token-usage-badge
+oxylabs/web-api-mcp
 oybeestert-engsher/dsh-llm-audit
 ozjxnxh/dsh-prompt-enhance-keyless
 ozjxnxh/dsh-session-trash

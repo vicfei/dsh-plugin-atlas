@@ -1,7 +1,10 @@
-# Models & Providers — 1853 entries (part 3/3)
+# Models & Providers — 1856 entries (part 3/3)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [XiaoOu2024/dsh-self-review](https://github.com/XiaoOu2024/dsh-self-review) 💤 — Holds each DSH final answer before delivery, has an independent minimal-context model call verify it, and releases only the verified text. · ⭐0
+- [xiean676/dsh-freemodels-opencode](https://github.com/xiean676/dsh-freemodels-opencode) 💤 — DSH 插件：opencode Zen 免费车道模型的选择与连通性测试 · ⭐0
+- [xiex16070-jpg/dsh-prompt-enhance](https://github.com/xiex16070-jpg/dsh-prompt-enhance) 💤 — One-click prompt enhancement for the DeepSeek Harness composer: a chip beside the model selector rewrites the draft into a structured prompt · ⭐0
 - [xingzoudefengye/dsh-web-search-failover](https://github.com/xingzoudefengye/dsh-web-search-failover) — Ordered web-search failover provider for DeepSeek Harness: try backends in priority order, fall back automatically. · ⭐0
 - [xiyiyiru/dsh-mode](https://github.com/xiyiyiru/dsh-mode) 💤 — dsh plugin: switch_mode — five working modes, methodology injected at the moment of the switch (npm: @xiyiyiru/dsh-mode) · ⭐0
 - [XMeowchan/dsh-agent-team-model](https://github.com/XMeowchan/dsh-agent-team-model) 💤 — Visual provider, model and reasoning-effort defaults for DeepSeek Harness Agent Teams. · ⭐0
@@ -53,5 +56,5 @@
 - [zuojinxin/dsh-provider-switch](https://github.com/zuojinxin/dsh-provider-switch) — 为 DSH 模型选择器加供应商启停开关、模型搜索与重命名 / Provider on/off switches, model search, and inline provider renaming for DeepSeek Harness. · ⭐0
 - [zx06/dsh-tavily](https://github.com/zx06/dsh-tavily) — Tavily web search plugin for DeepSeek Harness (DSH): ctx.web search provider + search/extract/crawl/map/research tools + settings page (API  · ⭐0
 - [ZZJQ678/dsh-model-picker](https://github.com/ZZJQ678/dsh-model-picker) 💤 — 按渠道商（Provider）分组、可折叠的 DSH 模型选择器：替换聊天输入框右下角原生选择器。仅在 DSH 桌面版实测通过，Web 版未测试。 · ⭐0
-- [naili0712/dsh-gsv-local](https://github.com/naili0712/dsh-gsv-local) — 把本机 GPT-SoVITS 接进 DeepSeek Harness：随 DSH 启停引擎、只念该说出口的那一句；自带默认音色，只需填好本机 GPT-SoVITS 的 runtimeDir。 · ⭐0
+- [naili0712/dsh-gsv-local](https://github.com/naili0712/dsh-gsv-local) 💤 — 把本机 GPT-SoVITS 接进 DeepSeek Harness：随 DSH 启停引擎、只念该说出口的那一句；自带默认音色，只需填好本机 GPT-SoVITS 的 runtimeDir。 · ⭐0
 - [tttnny/my-dsh](https://github.com/tttnny/my-dsh) — DeepSeek Harness 插件/补丁/preset 合集 | DSH plugins, patches & presets · ⭐0

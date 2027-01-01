@@ -6452,6 +6452,7 @@ ccl4-56-23-5/DSH-Plugins
 ccll/dsh-activity-pane
 ccll/dsh-advisor-flow
 ccneedb/dsh-information-environment-governance
+ccoalm/ccl-skills
 ccq1/dsh-side-panel
 ccr-wer/dsh-devlog-auto
 ccsert/dsh-subagent-hub
@@ -7372,6 +7373,7 @@ evanfang0054/dsh-tailscale-console
 eve1329/dsh-shared-handoff
 everclear077/dsh-progressive-tools
 everettjf/dsh-ios
+everyinfra/everyinfra-agent-plugins
 evilevil/dsh-purge-021rc2
 evlon/dsh-codebuddy-models
 evlon/dsh-matrix-agent
@@ -8688,6 +8690,7 @@ jonah791/dsh-semantic-docs
 jonah791/dsh-video-studio
 jonestark12138/deepseek-harness-source-learning
 jony5933/codex-dsh-bridge
+joranemla/dsh-pojia
 jorinyang/dsh-clawshell
 jorinyang/dsh-doctor
 jorinyang/dsh-hermit
@@ -13340,6 +13343,7 @@ yxccai/dsh-desktop
 yxflc11/dsh-asciishark
 yxiaoy6/dsh-taskbar-alert
 yxie2/dsh-petrinet
+yxl826/dsh-tokenrs
 yxqfg/phone-lens
 yxv1203-collab/dsh-conversation-archive
 yxxbc/dsh-balance-plugin

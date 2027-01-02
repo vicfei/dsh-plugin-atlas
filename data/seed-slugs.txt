@@ -2120,6 +2120,7 @@ HaoyueQin/dsh-deepseek-monitor
 HaoyueQin/dsh-diff-stat
 HaoyueQin/dsh-git-review
 HaoyueQin/dsh-usage-statistics-panel
+Haozisa/dsh-body
 Happy2Git/dsh-compass
 HapyRain/dsh-router-laya
 HarcoChen/deepseek-harness-vscode
@@ -3590,6 +3591,7 @@ Nesarf/mega-index-map
 Nesarf/volcano-separator
 Nethur-auro/dsh-multi-root-explorer
 Neumannzc/dsh-archive-manager
+NeuroAIHub/BrainPilot
 Neutron3529/dsh-plugin-tool-gaming-host
 NevermindZZT/dsh-launcher
 NevermindZZT/dsh-manager
@@ -10094,6 +10096,7 @@ mtty-ai/mmx-quota-tool
 mu915275-cmd/dsh-boot-animation
 mubaid/dsh-fluent-korean
 mubaid/dsh-opencode-freeaccess
+muchengracedriver/awesome-requirements-writer
 mudden2380078550-creator/write-chinese-long-screenplay
 muen-collective/muen-plugins
 mugi995/DSH-forJP-TUI
@@ -11325,6 +11328,7 @@ simune/dsh-desktop
 sincerity711/dsh-ssh-workspace
 sindo-s/dsh-qq-bot
 singei8/DSH-TOKEN-feiyong
+sinogate-hq/dsh-plugin-shenkongdu
 siqyka/dsh-ssh-workspace
 siruignaw-sys/dsh-tool-bandit-search
 sitex/dsh-next-prompt
@@ -11989,6 +11993,7 @@ unStone/dsh-xray
 unStone/dsh-xray-plugin
 unclecode/toolshrink
 underworld-oddball/dsh-volume-knob
+unhuman1146/dsh-x
 uni-medical/Sage-Med-Harness
 unifilitence/dsh-notify-say
 universe-st/dsh-game-material-master
@@ -12212,6 +12217,7 @@ wbb316/dsh-comfyui-image
 wbb316/dsh-novel
 wbb316/dsh-profile-sync
 wbin0001/dsh-comfyui-canvas
+wbohui123-sys/blueprint
 wbushihenshuai-design/dsh-error-improvement
 wbycloud/dsh-composer-tokens
 wct-lab/dsh-docchain

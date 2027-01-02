@@ -2,6 +2,7 @@
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [FlowerWater1019/Angelina-dsh-plugin](https://github.com/FlowerWater1019/Angelina-dsh-plugin) 💤 — (no description) · ⭐2
 - [flyhigao/dsh-sticky-notes](https://github.com/flyhigao/dsh-sticky-notes) 💤 — (no description) · ⭐2
 - [fufengyuan/dsh-council](https://github.com/fufengyuan/dsh-council) 💤 — dsh-council — 高智议会（Council of High Intelligence）for DeepSeek Harness 在 dsh（DeepSeek Harness）里召集历史人物议会，对复杂问题进行多视角结构化辩论，最终由主席综合裁决。 · ⭐2
 - [Gastronomicluna/Matrix-code](https://github.com/Gastronomicluna/Matrix-code) 💤 — 我去！是代码领域大神！ DeepSeek Harness 矩阵思维插件：思考化作代码雨，CLI 风格对话页 · ⭐2
@@ -43,7 +44,7 @@
 - [JinPLu/dsh-plugin-discussion-intent](https://github.com/JinPLu/dsh-plugin-discussion-intent) 💤 — A DSH Discussion Mode that keeps complex AI conversations aligned with your goals and turns them into evidence-based next steps. · ⭐2
 - [John4874314/dsh-steward](https://github.com/John4874314/dsh-steward) — Conversation steward for DeepSeek Harness: one folder per conversation, recoverable delete, right-click file actions, and a three-rule safet · ⭐2
 - [JohnXu22786/hooks-adapter](https://github.com/JohnXu22786/hooks-adapter) 💤 — Universal hooks compatibility layer for DeepSeek Harness: run hooks declared in Claude Code / Codex / opencode configs on dsh · ⭐2
-- [jryang1997/dsh-ascii-whales](https://github.com/jryang1997/dsh-ascii-whales) — Top-down ASCII & shaded-cell whale school background for DeepSeek Harness with frosted glass, cursor/fish avoidance, wind & cloud shadows ·  · ⭐2
+- [jryang1997/dsh-ascii-whales](https://github.com/jryang1997/dsh-ascii-whales) 💤 — Top-down ASCII & shaded-cell whale school background for DeepSeek Harness with frosted glass, cursor/fish avoidance, wind & cloud shadows ·  · ⭐2
 - [kanneiren/dsh-windows-manager](https://github.com/kanneiren/dsh-windows-manager) 💤 — Lightweight DeepSeek Harness manager for Windows | 轻量级 DeepSeek Harness Windows 托盘管理器 | tray · ⭐2
 - [keatsyh/dsh-plugin-addir](https://github.com/keatsyh/dsh-plugin-addir) 💤 — Multi-directory workspaces for DeepSeek Harness. · ⭐2
 - [kedoupi/xiaotaozi-dsh](https://github.com/kedoupi/xiaotaozi-dsh) 💤 — xiaotaozi-dsh：小桃子 DeepSeek Harness 插件与 Mac 客户端 · ⭐2
@@ -140,7 +141,7 @@
 - [sunaono1/dsh-plugin-dual-brain](https://github.com/sunaono1/dsh-plugin-dual-brain) 💤 — DeepSeek-V4.1-Flash plans, MiMo-V2.6-Flash executes — dual-brain agent presets for DeepSeek Harness. · ⭐2
 - [super3ben/agent-feedback-loop](https://github.com/super3ben/agent-feedback-loop) — (no description) · ⭐2
 - [Tangcuyu4/dsh-zakou-pack](https://github.com/Tangcuyu4/dsh-zakou-pack) 💤 — DSH 杂口语言包：傲娇暴躁雌小鬼人格包，三层方言引擎（换骨架而非塞词）+ 脾气系统 + 斗嘴迎战 + 文件静默处理 · ⭐2
-- [Tansukii/dsh-screenshot](https://github.com/Tansukii/dsh-screenshot) — DSH 内置截图工具插件：框选、标注、取色，不联网、不上传。DSH plugin: screenshot / screen capture / snip tool for DeepSeek Harness on Windows. · ⭐2
+- [Tansukii/dsh-screenshot](https://github.com/Tansukii/dsh-screenshot) 💤 — DSH 内置截图工具插件：框选、标注、取色，不联网、不上传。DSH plugin: screenshot / screen capture / snip tool for DeepSeek Harness on Windows. · ⭐2
 - [tiger0012/dsh-we-wallpaper-sync](https://github.com/tiger0012/dsh-we-wallpaper-sync) 💤 — Reusable skill: browse/search/download Wallpaper Engine (Steam 431960) workshop wallpapers and wire them into the DSH skin center, bypassing · ⭐2
 - [tkliuxing/dsh-presets-hidden](https://github.com/tkliuxing/dsh-presets-hidden) — (no description) · ⭐2
 - [toujianjian/dsh-do](https://github.com/toujianjian/dsh-do) — (no description) · ⭐2
@@ -308,7 +309,6 @@
 - [dgadelha1/dsh-explorer-plugin](https://github.com/dgadelha1/dsh-explorer-plugin) 💤 — Light-weight explorer plugin for DeepSeek Harness · ⭐1
 - [diexianxiang/dsh-custom-splash](https://github.com/diexianxiang/dsh-custom-splash) 💤 — 一个为 DeepSeek Harness (DSH) 打造的自定义视频启动动画插件，支持替换为任意本地视频文件。 · ⭐1
 - [Diluka/dsh-afk](https://github.com/Diluka/dsh-afk) — DSH AFK 插件：全局或会话级自动应答、禁用提问与持久未读记录 · ⭐1
-- [DingL0312/dsh-long-input-window](https://github.com/DingL0312/dsh-long-input-window) — dsh 长内容输入插件 · ⭐1
 - [Dobo233/dsh-codex-pilot](https://github.com/Dobo233/dsh-codex-pilot) 💤 — DSH plugin: drive the Codex CLI from DeepSeek Harness (run/resume/queue/probe) + standalone bridge · ⭐1
 - [doitian/dsh-music](https://github.com/doitian/dsh-music) 💤 — NetEase Cloud Music (music.163.com) player and AI DJ bundle for DeepSeek Harness · ⭐1
 - [dongasai/dsh_editor](https://github.com/dongasai/dsh_editor) — dsh编辑器插件 · ⭐1
@@ -461,7 +461,7 @@
 - [LodyAI/acp-extension-dsh](https://github.com/LodyAI/acp-extension-dsh) — (no description) · ⭐1
 - [Lohaslee/dsh-super-pm](https://github.com/Lohaslee/dsh-super-pm) 💤 — Super PM product-thinking skill packaged as a DeepSeek Harness plugin · ⭐1
 - [Lostforest7/dsh-encoding](https://github.com/Lostforest7/dsh-encoding) 💤 — Correct-encoding command runner and mojibake recovery for DeepSeek Harness. 让 DeepSeek Harness 在 Windows 上不再乱码。 · ⭐1
-- [lov0vo/dsh-composer-autopair](https://github.com/lov0vo/dsh-composer-autopair) — DSH 聊天输入框的括号/引号自动配对插件 —— Auto-pair brackets and quotes in the DeepSeek Harness chat composer · ⭐1
+- [lov0vo/dsh-composer-autopair](https://github.com/lov0vo/dsh-composer-autopair) 💤 — DSH 聊天输入框的括号/引号自动配对插件 —— Auto-pair brackets and quotes in the DeepSeek Harness chat composer · ⭐1
 - [Lovepeace-art/dsh-android-phone](https://github.com/Lovepeace-art/dsh-android-phone) 💤 — DSH 插件：安卓真机镜像/控制/截图，下载即用 · ⭐1
 - [lovezi0/dsh-open-in-codebuddy](https://github.com/lovezi0/dsh-open-in-codebuddy) — DeepSeek Harness（DSH）第三方插件：注册 CodeBuddy CN 打开方式，一键用本机 CodeBuddy CN 打开当前会话的 workspace 目录。 · ⭐1
 - [Lry722/dsh-humanize](https://github.com/Lry722/dsh-humanize) 💤 — (no description) · ⭐1
@@ -652,7 +652,7 @@
 - [zengxiaolou/dsh-annotation](https://github.com/zengxiaolou/dsh-annotation) 💤 — DSH 插件：划选回答文字打注释，旁问一次性只读侧问 · ⭐1
 - [zengxiaolou/dsh-paste-chip](https://github.com/zengxiaolou/dsh-paste-chip) 💤 — DSH 插件 · 长文本粘贴自动折叠成可展开的胶囊：≥400 字或 ≥12 行即折叠，悬停/点击看正文与上下文，发送时按原位展开；也接管标注浏览器、划词注释等插件写入的长文本。 · ⭐1
 - [Zenjibad/dsh-plugin-toggle](https://github.com/Zenjibad/dsh-plugin-toggle) 💤 — Enable/disable DSH plugins directly from Settings → Plugins: an additive 'Enable/Disable' tab that stops/starts loader entries live and pers · ⭐1
-- [ZeroClave/zeroclave-dsh-privacy](https://github.com/ZeroClave/zeroclave-dsh-privacy) — Privacy firewall for DeepSeek Harness: detect and redact sensitive text before sending. · ⭐1
+- [ZeroClave/zeroclave-dsh-privacy](https://github.com/ZeroClave/zeroclave-dsh-privacy) 💤 — Privacy firewall for DeepSeek Harness: detect and redact sensitive text before sending. · ⭐1
 - [Zh0uHX/dsh-skills](https://github.com/Zh0uHX/dsh-skills) 💤 — 在 DSH 设置中搜索、安装和管理 Skills.sh 技能 · ⭐1
 - [zhangTELL/dsh-diagram](https://github.com/zhangTELL/dsh-diagram) — DSH 插件：聊天中的 mermaid 代码块原位渲染成示意图（流程图/时序图/类图等），辅助代码审查与架构分析 · ⭐1
 - [zhangzheng25/dsh-timeline](https://github.com/zhangzheng25/dsh-timeline) 💤 — DSH 插件：极简提问时间线——每条提问一个圆点，点击跳转，悬停预览。Minimal question timeline for DeepSeek Harness. · ⭐1

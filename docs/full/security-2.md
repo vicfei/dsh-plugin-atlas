@@ -1,7 +1,8 @@
-# Security & Permissions — 1181 entries (part 2/2)
+# Security & Permissions — 1182 entries (part 2/2)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [cwjechw98-lang/jev-gates](https://github.com/cwjechw98-lang/jev-gates) 💤 — Three gates for any coding agent: a deterministic approval gate before irreversible actions, a completion gate that demands evidence instead · ⭐0
 - [CyanoOrg/dsh-norm-spec](https://github.com/CyanoOrg/dsh-norm-spec) — plugin for norm-spec: session-scoped .norm convention injection, post-edit validation, and native norm tools. · ⭐0
 - [cyjyyd/dsh-llm-xai-oauth](https://github.com/cyjyyd/dsh-llm-xai-oauth) — Native SuperGrok / X Premium OAuth provider for DeepSeek Harness. Reuses local grok-bridge tokens; no xAI API key. · ⭐0
 - [DeLightor/dsh-depguard](https://github.com/DeLightor/dsh-depguard) 💤 — (no description) · ⭐0
@@ -215,7 +216,7 @@
 - [Very12345/dsh-computer-use-windows](https://github.com/Very12345/dsh-computer-use-windows) — Windows desktop computer use for DSH: bound windows, observations, verified input, native approvals and stop controls · ⭐0
 - [vinokok/dsh-external-access-guide](https://github.com/vinokok/dsh-external-access-guide) 💤 — 远程 VPS 上部署 DSH 并通过 HTTPS 安全开放外网访问 | Deploy DSH on a remote VPS and expose it securely over HTTPS · ⭐0
 - [Vladimir-Kryshchenko/dsh-route-fence-linter](https://github.com/Vladimir-Kryshchenko/dsh-route-fence-linter) 💤 — Static linter for DeepSeek Harness plugin HTTP routes: every webServer route bypasses the /api gateway's trust check and must pin the Host t · ⭐0
-- [wang678678/dsh-local-plugins](https://github.com/wang678678/dsh-local-plugins) — Local DSH plugins: knowledge-base picker, workspace directory flow, doc-routing guard, market autogroup · ⭐0
+- [wang678678/dsh-local-plugins](https://github.com/wang678678/dsh-local-plugins) 💤 — Local DSH plugins: knowledge-base picker, workspace directory flow, doc-routing guard, market autogroup · ⭐0
 - [Wang-Chuming/dsh-obsidian-file-opener](https://github.com/Wang-Chuming/dsh-obsidian-file-opener) 💤 — One-click Obsidian file opener for the DeepSeek Harness Web GUI: plain-clicking a vault file reference (chat links, tool-row paths, @file me · ⭐0
 - [Wang-Lin-Chang/dsh-cross-platform](https://github.com/Wang-Lin-Chang/dsh-cross-platform) 💤 — Linux backend for dsh-witness/dsh-anchor: chattr + bubblewrap sandbox recipes. Every claim carries an experiment number. · ⭐0
 - [Wang-Lin-Chang/dsh-macos](https://github.com/Wang-Lin-Chang/dsh-macos) 💤 — macOS backend for dsh-witness/dsh-anchor: uchg + sandbox-exec sandbox recipes. Every claim carries an experiment number. · ⭐0

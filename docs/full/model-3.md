@@ -1,7 +1,9 @@
-# Models & Providers — 1856 entries (part 3/3)
+# Models & Providers — 1858 entries (part 3/3)
 
 > live data · full category export · [back to atlas](../../README.md)
 
+- [xiangnan0811/dsh-clinepass](https://github.com/xiangnan0811/dsh-clinepass) 💤 — DeepSeek Harness plugin for ClinePass: models, API key, and usage limits. · ⭐0
+- [Xian-JL/Mouse-Keyboard-Plugin](https://github.com/Xian-JL/Mouse-Keyboard-Plugin) — Minimal Windows desktop tools for DeepSeek Harness: model-chosen foreground, observation, clicks and typing. · ⭐0
 - [XiaoOu2024/dsh-self-review](https://github.com/XiaoOu2024/dsh-self-review) 💤 — Holds each DSH final answer before delivery, has an independent minimal-context model call verify it, and releases only the verified text. · ⭐0
 - [xiean676/dsh-freemodels-opencode](https://github.com/xiean676/dsh-freemodels-opencode) 💤 — DSH 插件：opencode Zen 免费车道模型的选择与连通性测试 · ⭐0
 - [xiex16070-jpg/dsh-prompt-enhance](https://github.com/xiex16070-jpg/dsh-prompt-enhance) 💤 — One-click prompt enhancement for the DeepSeek Harness composer: a chip beside the model selector rewrites the draft into a structured prompt · ⭐0

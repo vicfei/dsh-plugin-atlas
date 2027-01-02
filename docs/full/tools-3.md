@@ -135,8 +135,8 @@
 - [m1452700576/dsh-app-updater](https://github.com/m1452700576/dsh-app-updater) 💤 — 更新dsh客户端 · ⭐0
 - [MacilyDots/dsh-prompt-inject](https://github.com/MacilyDots/dsh-prompt-inject) — DSH plugin: register a configurable prompt variable so agent presets that use complete:true personas can still receive an injected text bloc · ⭐0
 - [magian1127/deepseek-harness-hashline](https://github.com/magian1127/deepseek-harness-hashline) 💤 — DeepSeek Harness hashline - 哈希锚点编辑 · ⭐0
-- [MagneticLine/dsh-cyber-amber](https://github.com/MagneticLine/dsh-cyber-amber) — Download videos and create size-limited Gifski GIFs in DeepSeek Harness on Windows x64. · ⭐0
-- [maqian1632/dsh-tray-restart](https://github.com/maqian1632/dsh-tray-restart) — Adds a “Restart DeepSeek Harness” item to the Windows system tray menu. · ⭐0
+- [MagneticLine/dsh-cyber-amber](https://github.com/MagneticLine/dsh-cyber-amber) 💤 — Download videos and create size-limited Gifski GIFs in DeepSeek Harness on Windows x64. · ⭐0
+- [maqian1632/dsh-tray-restart](https://github.com/maqian1632/dsh-tray-restart) 💤 — Adds a “Restart DeepSeek Harness” item to the Windows system tray menu. · ⭐0
 - [Martlet-Tech/dsh-open-folder-fix](https://github.com/Martlet-Tech/dsh-open-folder-fix) 💤 — (no description) · ⭐0
 - [maryasov/dsh-plugins-hub](https://github.com/maryasov/dsh-plugins-hub) 💤 — (no description) · ⭐0
 - [MasterBenC/shangshi-dsh](https://github.com/MasterBenC/shangshi-dsh) 💤 — Shangshi DeepSeek Harness plugin for local Qimen business timing. · ⭐0
@@ -495,7 +495,7 @@
 - [zhongyichang1998/dsh-open-meadow](https://github.com/zhongyichang1998/dsh-open-meadow) 💤 — 海风与草甸：适用于官方 macOS DeepSeek Harness 0.2.0-rc.2 的动态海边主题，提供云层、局部海浪、前景花草摆动和中文设置。 · ⭐0
 - [zhouxin121/project-cross-migration](https://github.com/zhouxin121/project-cross-migration) 💤 — Agent 项目资料跨框架迁移：五层备份还原（对话/记忆/人格/工具/环境），Claude Code·Codex·pi·OpenClaw 实测 1418 条零丢失，纯 Python 标准库，MIT · ⭐0
 - [zhuziddl/my](https://github.com/zhuziddl/my) 💤 — (no description) · ⭐0
-- [zi7tian/dsh-keep-awake](https://github.com/zi7tian/dsh-keep-awake) — Keep the DeepSeek Harness host awake during active tasks with native power assertions. · ⭐0
+- [zi7tian/dsh-keep-awake](https://github.com/zi7tian/dsh-keep-awake) 💤 — Keep the DeepSeek Harness host awake during active tasks with native power assertions. · ⭐0
 - [Zimeng-Luo/dsh-source-fold](https://github.com/Zimeng-Luo/dsh-source-fold) 💤 — 列表模型按照来源进行折叠，便于多个接入的时候切换不同来源的模型 · ⭐0
 - [zirscard/dsh-workpaper-gate](https://github.com/zirscard/dsh-workpaper-gate) 💤 — Workpaper completeness gate for DeepSeek Harness: one workpaper_gate tool that audits a valuation workpaper set for completeness - both the  · ⭐0
 - [Zlyraz/dsh-ballute](https://github.com/Zlyraz/dsh-ballute) 💤 — (no description) · ⭐0
